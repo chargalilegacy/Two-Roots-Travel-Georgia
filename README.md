@@ -14,7 +14,7 @@
   * კატეგორიების ფილტრები (`All / ყველა`, `Georgia / საქართველო`, `Middle East & Africa / ახლო აღმოსავლეთი და აფრიკა`, `Private Aviation / კერძო ავიაცია`).
   * ლოკალური ჩანაწერების დამატება და წაშლა `localStorage`-ში (`twoRootsTravelNews_v2`), პლუს 6-საათიანი დისტანციური ფიდის ქეში (`twoRootsTravelNewsCache_6h_v1`).
 * **მოთხოვნები და დაჯავშნა (`#booking`):** მხარდაჭერა **Cloudflare Worker**-ის (`btnWorker`), **WhatsApp**-ის (`btnWhatsapp`) და **ელფოსტის** (`btnEmail`) გზით.
-* **ეკოსისტემა და პარტნიორები (`.ecosystem`):** ბმულები **Chargali Legacy**, **Two Roots Natakhtari**, **Chargali Select** და **Great Times Tours & Travel**-ის ლოგოთი (`great-times-logo.jpg`).
+* **ეკოსისტემა და პარტნიორები (`.ecosystem`):** ბმულები **Chargali Legacy**, **Two Roots Natakhtari**, **Chargali Select** და **Great Times Tours & Travel** (`Screenshot_20261211_005721_Chrome.jpg`).
 
 ## კონფიგურაცია (`ECOSYSTEM_INTEGRATION`)
 
