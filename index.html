@@ -8,7 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -37,10 +37,6 @@
 [lang="ka"] {
   --font-display: 'Noto Sans Georgian', 'Cormorant Garamond', sans-serif;
   --font-sans: 'Noto Sans Georgian', 'Plus Jakarta Sans', sans-serif;
-}
-
-[dir="rtl"] {
-  --font-sans: 'Tajawal', 'Plus Jakarta Sans', sans-serif;
 }
 
 * {
@@ -100,13 +96,13 @@ header {
   align-items: center;
   gap: 16px;
   padding: 15px 5%;
-  background: rgba(10, 31, 29, 0.92);
+  background: rgba(10, 31, 29, 0.94);
   border-bottom: 1px solid rgba(201, 166, 107, 0.22);
 }
 
 header.scrolled {
   padding: 11px 5%;
-  background: rgba(10, 31, 29, 0.97);
+  background: rgba(10, 31, 29, 0.98);
   border-bottom-color: rgba(201, 166, 107, 0.35);
 }
 
@@ -167,8 +163,7 @@ nav a {
   white-space: nowrap;
 }
 
-[lang="ka"] nav a,
-[dir="rtl"] nav a {
+[lang="ka"] nav a {
   text-transform: none;
   letter-spacing: 0;
   font-size: 13.5px;
@@ -283,8 +278,7 @@ nav a:hover {
   background: rgba(10, 31, 29, 0.55);
 }
 
-[lang="ka"] .eyebrow,
-[dir="rtl"] .eyebrow {
+[lang="ka"] .eyebrow {
   text-transform: none;
   letter-spacing: 0.4px;
   font-size: 13px;
@@ -380,8 +374,7 @@ nav a:hover {
   text-transform: uppercase;
 }
 
-[lang="ka"] .pillar-pill small,
-[dir="rtl"] .pillar-pill small {
+[lang="ka"] .pillar-pill small {
   text-transform: none;
   letter-spacing: 0;
 }
@@ -427,11 +420,7 @@ nav a:hover {
 [lang="ka"] .button,
 [lang="ka"] .button-outline,
 [lang="ka"] .button-whatsapp,
-[lang="ka"] .button-email,
-[dir="rtl"] .button,
-[dir="rtl"] .button-outline,
-[dir="rtl"] .button-whatsapp,
-[dir="rtl"] .button-email {
+[lang="ka"] .button-email {
   text-transform: none;
   letter-spacing: 0;
   font-size: 14px;
@@ -479,8 +468,7 @@ section {
   margin-bottom: 10px;
 }
 
-[lang="ka"] .section-heading small,
-[dir="rtl"] .section-heading small {
+[lang="ka"] .section-heading small {
   text-transform: none;
   letter-spacing: 0.4px;
   font-size: 12.5px;
@@ -657,8 +645,7 @@ section {
   align-self: flex-start;
 }
 
-[lang="ka"] .tour-link,
-[dir="rtl"] .tour-link {
+[lang="ka"] .tour-link {
   text-transform: none;
   letter-spacing: 0;
   font-size: 13.5px;
@@ -778,8 +765,7 @@ section {
   margin-bottom: 8px;
 }
 
-[lang="ka"] .outbound-pillar-badge,
-[dir="rtl"] .outbound-pillar-badge {
+[lang="ka"] .outbound-pillar-badge {
   text-transform: none;
   letter-spacing: 0;
   font-size: 12px;
@@ -860,8 +846,7 @@ section {
   z-index: 2;
 }
 
-[lang="ka"] .region-tag,
-[dir="rtl"] .region-tag {
+[lang="ka"] .region-tag {
   letter-spacing: 0;
   font-size: 11.5px;
 }
@@ -1284,6 +1269,13 @@ section {
   display: grid;
 }
 
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
 input,
 select,
 textarea {
@@ -1338,6 +1330,18 @@ textarea {
   display: block;
 }
 
+.form-feedback.error {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+.form-feedback.info {
+  background: #eff6ff;
+  color: #1e40af;
+  border-color: #93c5fd;
+}
+
 .contact {
   text-align: center;
   background: linear-gradient(135deg, var(--emerald-900), var(--emerald-950));
@@ -1377,8 +1381,7 @@ textarea {
   margin-bottom: 4px;
 }
 
-[lang="ka"] .contact-pill span,
-[dir="rtl"] .contact-pill span {
+[lang="ka"] .contact-pill span {
   text-transform: none;
   letter-spacing: 0;
   font-size: 12.5px;
@@ -1458,8 +1461,7 @@ textarea {
   box-shadow: var(--shadow-soft);
 }
 
-[lang="ka"] .ecosystem-links a,
-[dir="rtl"] .ecosystem-links a {
+[lang="ka"] .ecosystem-links a {
   letter-spacing: 0;
   font-size: 13.5px;
 }
@@ -1597,8 +1599,6 @@ footer strong {
     <div class="lang-switcher" aria-label="Language selector">
       <button type="button" class="lang-btn active" data-lang="ka">KA</button>
       <button type="button" class="lang-btn" data-lang="en">EN</button>
-      <button type="button" class="lang-btn" data-lang="ru">RU</button>
-      <button type="button" class="lang-btn" data-lang="ar">AR</button>
     </div>
 
     <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" class="partner">
@@ -2085,7 +2085,7 @@ footer strong {
     <div class="section-heading">
       <small data-i18n="bk_small">მოთხოვნა და დაჯავშნა</small>
       <h2 data-i18n="bk_h2">დაგეგმე მოგზაურობა</h2>
-      <p data-i18n="bk_p">შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.</p>
+      <p data-i18n="bk_p">შეავსეთ ფორმა და გაგზავნეთ მოთხოვნა Cloudflare Worker-ით, WhatsApp-ით ან ელფოსტით.</p>
     </div>
 
     <div class="booking-wrapper">
@@ -2093,19 +2093,25 @@ footer strong {
         <img src="file_0000000029c08211a896d6181f64331f.png" alt="Plan Your Journey — Two Roots Travel Georgia">
       </div>
 
-      <form class="booking-form" id="bookingForm" onsubmit="return false;">
+      <form class="booking-form" id="bookingForm" onsubmit="return false;" novalidate>
+        <!-- Anti-spam honeypot -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="websiteTrap">Website</label>
+          <input type="text" id="websiteTrap" name="websiteTrap" tabindex="-1" autocomplete="off">
+        </div>
+
         <div class="form-group">
-          <label for="f_name" data-i18n="f_name_lbl">სახელი და გვარი</label>
+          <label for="f_name" data-i18n="f_name_lbl">სახელი და გვარი *</label>
           <input id="f_name" type="text" data-ph="f_name_ph" placeholder="თქვენი სახელი">
         </div>
 
         <div class="form-group">
-          <label for="f_contact" data-i18n="f_contact_lbl">ტელეფონი ან ელფოსტა</label>
+          <label for="f_contact" data-i18n="f_contact_lbl">ტელეფონი ან ელფოსტა *</label>
           <input id="f_contact" type="text" data-ph="f_contact_ph" placeholder="+995 ... ან email@example.com">
         </div>
 
         <div class="form-group">
-          <label for="f_direction" data-i18n="f_dir_lbl">მიმართულება</label>
+          <label for="f_direction" data-i18n="f_dir_lbl">მიმართულება *</label>
           <select id="f_direction">
             <option value="" data-i18n="opt_0">აირჩიეთ მიმართულება</option>
             <option value="Georgia — Inbound" data-i18n="opt_geo">საქართველო</option>
@@ -2144,6 +2150,7 @@ footer strong {
         <div class="form-feedback" id="formFeedback" role="status"></div>
 
         <div class="form-actions">
+          <button type="button" class="button" id="btnWorker" data-i18n="send_worker">გაგზავნა (Worker)</button>
           <button type="button" class="button-whatsapp" id="btnWhatsapp" data-i18n="send_wa">გაგზავნა WhatsApp-ით</button>
           <button type="button" class="button-email" id="btnEmail" data-i18n="send_em">გაგზავნა ელფოსტით</button>
         </div>
@@ -2201,6 +2208,28 @@ footer strong {
 (function () {
   const TARGET_EMAIL = "tworoots.travel.georgia@gmail.com";
   const WA_NUMBER = "995599426782";
+
+  /**
+   * Cloudflare Worker & Feed Integration Configuration:
+   * - contactEndpoint: paste your deployed Cloudflare Worker URL here, e.g.:
+   *   "https://ecosystem-contact.your-subdomain.workers.dev"
+   * - newsFeedEndpoint: paste your approved JSON feed URL here when ready.
+   */
+  const ECOSYSTEM_INTEGRATION = {
+    contactEndpoint: "",
+    newsFeedEndpoint: "",
+    directionRouting: {
+      "Georgia — Inbound": "two-roots-georgia",
+      "Middle East & Africa — Outbound": "two-roots-outbound",
+      "Kenya": "two-roots-kenya",
+      "Uganda": "two-roots-uganda",
+      "Tanzania": "two-roots-tanzania",
+      "Egypt": "two-roots-egypt",
+      "Dubai": "two-roots-dubai",
+      "Jordan": "two-roots-jordan",
+      "Private Aviation Charter": "private-aviation"
+    }
+  };
 
   const header = document.getElementById("siteHeader");
   const scrollProgress = document.getElementById("scrollProgress");
@@ -2270,7 +2299,6 @@ footer strong {
 
   const UI_STRINGS = {
     ka: {
-      dir: "ltr",
       brand_eco: "ერთი ეკოსისტემა",
       partner_small: "პარტნიორი", partner_strong: "ნატახტარი",
       nav_home: "მთავარი", nav_tours: "საქართველო", nav_outbound: "საერთაშორისო",
@@ -2337,25 +2365,28 @@ footer strong {
       nw_small: "სიახლეები", nw_h2: "სიახლეების ფანჯარა", nw_p: "დაამატეთ ახალი განცხადება ან მარშრუტის განახლება.",
       nw_lbl_t: "სათაური", nw_ph_t: "სათაური...", nw_lbl_b: "ტექსტი", nw_ph_b: "ტექსტი...",
       nw_btn: "დამატება +", nw_del: "წაშლა",
-      bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.",
-      f_name_lbl: "სახელი და გვარი", f_name_ph: "თქვენი სახელი",
-      f_contact_lbl: "ტელეფონი ან ელფოსტა", f_contact_ph: "+995 ... ან name@example.com",
-      f_dir_lbl: "მიმართულება", opt_0: "აირჩიეთ მიმართულება",
+      bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გაგზავნეთ მოთხოვნა Cloudflare Worker-ით, WhatsApp-ით ან ელფოსტით.",
+      f_name_lbl: "სახელი და გვარი *", f_name_ph: "თქვენი სახელი",
+      f_contact_lbl: "ტელეფონი ან ელფოსტა *", f_contact_ph: "+995 ... ან name@example.com",
+      f_dir_lbl: "მიმართულება *", opt_0: "აირჩიეთ მიმართულება",
       opt_geo: "საქართველო", opt_out: "ახლო აღმოსავლეთი და აფრიკა", opt_ch: "კერძო ავიაცია",
       f_dates_lbl: "თარიღები", f_dates_ph: "მაგ.: მოქნილი ან კონკრეტული თარიღები",
       f_route_lbl: "ფრენის მარშრუტი", f_route_ph: "მაგ.: თბილისი – დუბაი",
       f_pax_lbl: "მგზავრები", f_pax_ph: "მაგ.: 4 მგზავრი",
       f_notes_lbl: "დამატებითი ინფორმაცია", f_notes_ph: "თქვენი სურვილები, ტემპი ან კითხვები...",
-      send_wa: "გაგზავნა WhatsApp-ით", send_em: "გაგზავნა ელფოსტით",
+      send_worker: "გაგზავნა (Worker)", send_wa: "გაგზავნა WhatsApp-ით", send_em: "გაგზავნა ელფოსტით",
       ct_small: "პირდაპირი კონტაქტი", ct_h2: "დაგვიკავშირდით", ct_p: "პირდაპირი კავშირი WhatsApp-ით, ტელეფონით ან ელფოსტით.",
       open_wa: "WhatsApp-ის გახსნა", open_em: "ელფოსტის გაგზავნა",
       eco_p: "ადგილობრივი ფესვებისა და საერთაშორისო მიმართულებების დაკავშირება.",
       eco_ea_partner: "პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours & Travel →",
+      fb_req: "გთხოვთ შეავსოთ სახელი, კონტაქტი და მიმართულება (*).",
+      fb_no_worker: "მოთხოვნა ვალიდირებულია, მაგრამ contactEndpoint ჯერ არ არის ჩასმული. შეგიძლიათ გაგზავნოთ WhatsApp-ით ან ელფოსტით.",
+      fb_worker_ok: "მადლობა! მოთხოვნა წარმატებით გაიგზავნა.",
+      fb_worker_err: "გაგზავნისას დაფიქსირდა შეცდომა. სცადეთ WhatsApp ან ელფოსტა.",
       fb_wa: "იხსნება WhatsApp...",
       fb_em: "იხსნება საფოსტო აპლიკაცია... (tworoots.travel.georgia@gmail.com)"
     },
     en: {
-      dir: "ltr",
       brand_eco: "ONE ECOSYSTEM",
       partner_small: "PARTNER", partner_strong: "NATAKHTARI",
       nav_home: "Home", nav_tours: "Georgia", nav_outbound: "International",
@@ -2422,198 +2453,33 @@ footer strong {
       nw_small: "NEWS", nw_h2: "News Window", nw_p: "Add a new announcement or route update.",
       nw_lbl_t: "Title", nw_ph_t: "Title...", nw_lbl_b: "Details", nw_ph_b: "Details...",
       nw_btn: "Add +", nw_del: "Delete",
-      bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via WhatsApp or email.",
-      f_name_lbl: "Full Name", f_name_ph: "Your name",
-      f_contact_lbl: "Phone or Email", f_contact_ph: "+995 ... or name@example.com",
-      f_dir_lbl: "Direction", opt_0: "Select direction",
+      bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via Cloudflare Worker, WhatsApp, or email.",
+      f_name_lbl: "Full Name *", f_name_ph: "Your name",
+      f_contact_lbl: "Phone or Email *", f_contact_ph: "+995 ... or name@example.com",
+      f_dir_lbl: "Direction *", opt_0: "Select direction",
       opt_geo: "Georgia", opt_out: "Middle East & Africa", opt_ch: "Private Aviation",
       f_dates_lbl: "Travel Dates", f_dates_ph: "e.g. Flexible or specific dates",
       f_route_lbl: "Flight Route", f_route_ph: "e.g. Tbilisi – Dubai",
       f_pax_lbl: "Passengers", f_pax_ph: "e.g. 4 passengers",
       f_notes_lbl: "Additional Notes", f_notes_ph: "Your preferences, pace, or questions...",
-      send_wa: "Send via WhatsApp", send_em: "Send via Email",
+      send_worker: "Send (Worker)", send_wa: "Send via WhatsApp", send_em: "Send via Email",
       ct_small: "DIRECT CONTACT", ct_h2: "Get in Touch", ct_p: "Reach us directly via WhatsApp, phone, or email.",
       open_wa: "Open WhatsApp", open_em: "Send Email",
       eco_p: "Connecting local roots with international destinations.",
       eco_ea_partner: "East Africa Partner: Great Times Tours & Travel →",
+      fb_req: "Please fill in Name, Contact, and Direction (*).",
+      fb_no_worker: "Inquiry validated, but no Cloudflare Worker contactEndpoint is set yet. You can send via WhatsApp or email.",
+      fb_worker_ok: "Thank you. Your inquiry has been submitted.",
+      fb_worker_err: "There was a problem sending your inquiry. Please try WhatsApp or email.",
       fb_wa: "Opening WhatsApp...",
       fb_em: "Opening email client... (tworoots.travel.georgia@gmail.com)"
-    },
-    ru: {
-      dir: "ltr",
-      brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
-      partner_small: "ПАРТНЁР", partner_strong: "НАТАХТАРИ",
-      nav_home: "Главная", nav_tours: "Грузия", nav_outbound: "Международные",
-      nav_charter: "Частная авиация", nav_news: "Новости", nav_about: "О нас", nav_contact: "Контакты",
-      hero_eyebrow: "Один бренд · Три направления",
-      hero_h1_main: "Two Roots Travel Georgia",
-      hero_h1_sub: "Въездной, выездной туризм и частная авиация",
-      hero_lead: "Из Грузии в мир — и из мира в Грузию.",
-      hero_desc: "Индивидуальные путешествия по Грузии, маршруты на Ближний Восток и в Африку, а также чартерные рейсы частной авиации.",
-      hero_desc_sec: "Каждый маршрут строится на гостеприимстве, чёткой логистике и внимательном сервисе.",
-      p1_small: "01 · ГРУЗИЯ", p1_title: "Грузия", p1_desc: "Горы, культура, вино и гостеприимство",
-      p2_small: "02 · МЕЖДУНАРОДНЫЕ", p2_title: "Ближний Восток и Африка", p2_desc: "Продуманные региональные и экзотические маршруты",
-      p3_small: "03 · АВИАЦИЯ", p3_title: "Частная авиация", p3_desc: "Чартерные рейсы и трансферы",
-      cta_book: "Запланировать поездку", cta_contact: "Контакты",
-      intro_quote: "«Опираясь на грузинское гостеприимство и надёжных партнёров — создаём поездки с заботой и конфиденциальностью.»",
-      lt1_t: "Местные гиды", lt1_d: "Исторический и культурный контекст по всей Грузии.",
-      lt2_t: "Опытные водители", lt2_d: "Безопасные поездки по горным и загородным дорогам.",
-      lt3_t: "Личный приём", lt3_d: "Тёплая встреча с прибытия до отъезда.",
-      lt4_t: "Индивидуальный план", lt4_d: "Маршрут под ваш темп и интересы.",
-      tours_small: "ГРУЗИЯ", tours_h2: "Откройте Грузию",
-      tours_p: "Частные маршруты в горных ущельях, литературное наследие и живые традиции.",
-      t1_pill: "ЧАРГАЛИ · ПШАВИ", t1_h3: "Чаргали и Важа Пшавела", t1_p: "Поездка на родину Важа Пшавела, спокойные тропы и знакомство с природой и культурой Пшави.",
-      t2_pill: "ВЫСОКОГОРЬЕ", t2_h3: "Казбеги и горные виды", t2_p: "Панорамные вершины, чистый горный воздух и спокойные маршруты.",
-      t3_pill: "СУПРА И КУЛЬТУРА", t3_h3: "Традиционная супра и культура", t3_p: "Местные блюда, традиционные тосты и тёплое гостеприимство.",
-      req_route: "Оставить заявку →", inquire_btn: "Запрос →", plan_trip: "Спланировать →",
-      sig_div: "Особые впечатления в Грузии",
-      s1_h3: "Конные прогулки", s1_p: "Индивидуальные прогулки по горным тропам в удобном темпе.",
-      s1_l1: "Опытные сопровождающие", s1_l2: "Живописные горные тропы",
-      s2_h3: "Рафтинг и ущелья", s2_p: "Сплавы по реке с соблюдением правил безопасности.",
-      s2_l1: "Опытные инструкторы", s2_l2: "Полное снаряжение безопасности",
-      s3_h3: "Индивидуальные маршруты", s3_p: "Сочетание природы, культуры и региональных точек под ваш график.",
-      s3_l1: "Гибкий дневной ритм", s3_l2: "Связь через WhatsApp и email",
-      out_small: "МЕЖДУНАРОДНЫЕ НАПРАВЛЕНИЯ", out_h2: "Ближний Восток и экзотическая Африка",
-      out_p: "Индивидуальные маршруты при местной поддержке или в сопровождении представителя.",
-      op1_badge: "ЭКЗОТИЧЕСКАЯ АФРИКА", op1_h3: "Сафари и природа", op1_p: "Маршруты в Кению, Уганду, Танзанию и Египет при надёжной поддержке.",
-      op2_badge: "БЛИЖНИЙ ВОСТОК", op2_h3: "Пустыня и современность", op2_p: "Маршруты в Дубай и Иорданию с сочетанием культуры, природы и комфорта.",
-      op3_badge: "КООРДИНАЦИЯ", op3_h3: "Местная поддержка", op3_p: "Продуманная логистика и прямая связь на каждом этапе.",
-      dest_h3: "Направления", dest_p: "Выберите страну, чтобы перейти к форме заявки.",
-      reg_ea: "ВОСТОЧНАЯ АФРИКА", reg_na: "СЕВЕРНАЯ АФРИКА", reg_me: "БЛИЖНИЙ ВОСТОК",
-      d_ken: "Кения", d_ken_p: "Дикая природа, сафари и индивидуальные маршруты.",
-      d_uga: "Уганда", d_uga_p: "Природные пейзажи, озёра и приключения.",
-      d_tan: "Танзания", d_tan_p: "Саванна, дикая природа и отдых на побережье.",
-      d_egy: "Египет", d_egy_p: "Древние памятники, Нил и Красное море.",
-      d_dub: "Дубай", d_dub_p: "Современный город, пустыня и удобные трансферы.",
-      d_jor: "Иордания", d_jor_p: "Пустынные пейзажи, исторические места и спокойный приём.",
-      out_statement: "При местной поддержке — или в сопровождении представителя.",
-      out_close_p: "Укажите даты и направление для индивидуального предложения.",
-      req_custom: "Индивидуальный запрос",
-      ch_small: "ЧАСТНАЯ АВИАЦИЯ", ch_h2: "Частная авиация и особые поездки",
-      ch_p: "Конфиденциальная координация перелётов и маршрутов.",
-      ch_intro: "Организуем координацию запросов частной авиации и индивидуальных маршрутов по Грузии, Ближнему Востоку и Африке.",
-      cs1_h3: "Координация чартера", cs1_p: "Подбор вариантов с учётом числа пассажиров, багажа и графика.",
-      cs2_h3: "Наземные трансферы", cs2_p: "Согласованные встречи, проводы и трансферы на месте.",
-      cs3_h3: "Составные маршруты", cs3_p: "Сочетание авиаперелётов и наземных поездок по региону.",
-      chw_h3: "Как работают запросы на рейс", chw_p: "Укажите маршрут, даты и данные пассажиров — проверим возможности и ответим.",
-      chw_l1: "Города вылета и прилёта", chw_l2: "Предпочтительные даты и время", chw_l3: "Число пассажиров и пожелания по багажу",
-      chd_h3: "Прямая связь", chd_p: "По вопросам перелётов и индивидуальных маршрутов:",
-      lbl_wa_short: "WhatsApp / Телефон", lbl_em_short: "Эл. почта",
-      ch_cta: "Запросить чартер", ch_tag: "Два корня. Один путь.",
-      ab_small: "НАШ СТАНДАРТ", ab_h2: "Как мы работаем", ab_p: "Ясность, личное внимание и надёжная координация.",
-      av1_h3: "Индивидуальное планирование", av1_p: "Каждая поездка планируется с учётом темпа гостя, интересов и потребностей группы",
-      av2_h3: "Надёжная сеть", av2_p: "Работаем с проверенными принимающими сторонами, водителями и партнёрами.",
-      av3_h3: "Прямая связь", av3_p: "Быстрые и понятные ответы через WhatsApp и электронную почту.",
-      nw_small: "НОВОСТИ", nw_h2: "Окно новостей", nw_p: "Добавьте новое объявление или обновление маршрута.",
-      nw_lbl_t: "Заголовок", nw_ph_t: "Заголовок...", nw_lbl_b: "Текст", nw_ph_b: "Текст...",
-      nw_btn: "Добавить +", nw_del: "Удалить",
-      bk_small: "ЗАЯВКА И БРОНИРОВАНИЕ", bk_h2: "Запланируйте поездку", bk_p: "Заполните форму и отправьте через WhatsApp или email.",
-      f_name_lbl: "Имя и фамилия", f_name_ph: "Ваше имя",
-      f_contact_lbl: "Телефон или email", f_contact_ph: "+995 ... или name@example.com",
-      f_dir_lbl: "Направление", opt_0: "Выберите направление",
-      opt_geo: "Грузия", opt_out: "Ближний Восток и Африка", opt_ch: "Частная авиация",
-      f_dates_lbl: "Даты поездки", f_dates_ph: "Напр.: гибкие или конкретные даты",
-      f_route_lbl: "Маршрут полёта", f_route_ph: "Напр.: Тбилиси – Дубай",
-      f_pax_lbl: "Пассажиры", f_pax_ph: "Напр.: 4 пассажира",
-      f_notes_lbl: "Дополнительная информация", f_notes_ph: "Ваши пожелания, темп или вопросы...",
-      send_wa: "Отправить в WhatsApp", send_em: "Отправить по Email",
-      ct_small: "ПРЯМЫЕ КОНТАКТЫ", ct_h2: "Свяжитесь с нами", ct_p: "Прямая связь через WhatsApp, телефон или электронную почту.",
-      open_wa: "Открыть WhatsApp", open_em: "Написать на Email",
-      eco_p: "Связываем локальные корни с международными направлениями.",
-      eco_ea_partner: "Партнёр в Восточной Африке: Great Times Tours & Travel →",
-      fb_wa: "Открывается WhatsApp...",
-      fb_em: "Открывается почтовый клиент... (tworoots.travel.georgia@gmail.com)"
-    },
-    ar: {
-      dir: "rtl",
-      brand_eco: "منظومة واحدة",
-      partner_small: "شريك", partner_strong: "ناتاختاري",
-      nav_home: "الرئيسية", nav_tours: "جورجيا", nav_outbound: "رحلات دولية",
-      nav_charter: "الطيران الخاص", nav_news: "الأخبار", nav_about: "من نحن", nav_contact: "تواصل معنا",
-      hero_eyebrow: "علامة واحدة · ثلاثة مسارات",
-      hero_h1_main: "Two Roots Travel Georgia",
-      hero_h1_sub: "السياحة الداخلية والخارجية والطيران الخاص",
-      hero_lead: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-      hero_desc: "رحلات خاصة في جورجيا، ومسارات مخططة إلى الشرق الأوسط وأفريقيا، ورحلات طيران خاص حسب الطلب.",
-      hero_desc_sec: "يُصمَّم كل برنامج حول الضيافة الأصيلة وتنسيق السفر السلس والخدمة الشخصية.",
-      p1_small: "01 · جورجيا", p1_title: "جورجيا", p1_desc: "الجبال والتراث والنبيذ والضيافة",
-      p2_small: "02 · دولية", p2_title: "الشرق الأوسط وأفريقيا", p2_desc: "مسارات إقليمية واستوائية مخططة بعناية",
-      p3_small: "03 · طيران", p3_title: "الطيران الخاص", p3_desc: "رحلات عارضة وتنقلات خاصة",
-      cta_book: "خطط لرحلتك", cta_contact: "تواصل معنا",
-      intro_quote: "«متجذرون في الضيافة الجورجية وشركاء موثوقين — نصمم رحلات تتسم بالاهتمام والوضوح والخصوصية.»",
-      lt1_t: "مرشدون محليون", lt1_d: "سياق تاريخي وثقافي في مختلف أنحاء جورجيا.",
-      lt2_t: "سائقون ذوو خبرة", lt2_d: "تنقل آمن ومريح في الطرق الجبلية والرئيسية.",
-      lt3_t: "استقبال شخصي", lt3_d: "ترحيب دافئ من لحظة الوصول حتى المغادرة.",
-      lt4_t: "تنسيق مخصص", lt4_d: "برنامج يلائم وتيرتك واهتماماتك.",
-      tours_small: "جورجيا", tours_h2: "اكتشف جورجيا",
-      tours_p: "مسارات خاصة بين الوديان الجبلية والتراث الأدبي والتقاليد الحية.",
-      t1_pill: "تشارغالي · بشافي", t1_h3: "تشارغالي وفاجا بشافيلا", t1_p: "زيارة موطن الشاعر فاجا بشافيلا ومسارات هادئة للتعرف على طبيعة وثقافة بشافي.",
-      t2_pill: "المرتفعات", t2_h3: "كازبيغي وإطلالات الجبال", t2_p: "قمم بانورامية وهواء جبلي نقي ومسارات هادئة في المرتفعات.",
-      t3_pill: "الضيافة والثقافة", t3_h3: "المائدة التقليدية والثقافة", t3_p: "أطباق موسمية وتقاليد ضيافة أصيلة.",
-      req_route: "إرسال طلب ←", inquire_btn: "استفسار ←", plan_trip: "تخطيط الرحلة ←",
-      sig_div: "تجارب مميزة في جورجيا",
-      s1_h3: "ركوب الخيل في الجبال", s1_p: "جولات خاصة بين الدروب والمروج الجبلية حسب خبرتك.",
-      s1_l1: "مرافقون ذوو خبرة", s1_l2: "دروب جبلية خلابة",
-      s2_h3: "التجديف والوديان", s2_p: "رحلات نهرية بإشراف والتزام كامل بمعايير السلامة.",
-      s2_l1: "مدربون محليون", s2_l2: "معدات سلامة كاملة",
-      s3_h3: "مسارات متعددة الأيام", s3_p: "دمج الطبيعة والثقافة والمحطات الإقليمية حسب جدولك.",
-      s3_l1: "إيقاع يومي مرن", s3_l2: "تواصل مباشر عبر واتساب والبريد",
-      out_small: "الوجهات الدولية", out_h2: "الشرق الأوسط وأفريقيا الاستوائية",
-      out_p: "مسارات مخططة شخصياً بدعم محلي أو برفقة ممثل سفر.",
-      op1_badge: "أفريقيا الاستوائية", op1_h3: "السفاري والطبيعة", op1_p: "مسارات في كينيا وأوغندا وتنزانيا ومصر بدعم محلي موثوق.",
-      op2_badge: "الشرق الأوسط", op2_h3: "الصحراء والحداثة", op2_p: "مسارات في دبي والأردن تجمع بين التراث والصحراء والراحة.",
-      op3_badge: "التنسيق", op3_h3: "دعم محلي", op3_p: "لوجستيات منظمة وتواصل مباشر في كل مرحلة.",
-      dest_h3: "الوجهات", dest_p: "اختر وجهة للانتقال إلى نموذج الاستفسار.",
-      reg_ea: "شرق أفريقيا", reg_na: "شمال أفريقيا", reg_me: "الشرق الأوسط",
-      d_ken: "كينيا", d_ken_p: "حياة برية وسفاري ومسارات مخصصة.",
-      d_uga: "أوغندا", d_uga_p: "مناظر طبيعية وبحيرات ومسارات مغامرة.",
-      d_tan: "تنزانيا", d_tan_p: "سافانا وحياة برية واستجمام ساحلي.",
-      d_egy: "مصر", d_egy_p: "آثار تاريخية والنيل والبحر الأحمر.",
-      d_dub: "دبي", d_dub_p: "مدينة عصرية وصحراء وتنقلات مريحة.",
-      d_jor: "الأردن", d_jor_p: "مناظر صحراوية ومواقع تراثية وضيافة هادئة.",
-      out_statement: "بدعم محلي — أو برفقة ممثل سفر.",
-      out_close_p: "أرسل مواعيدك ووجهتك للحصول على عرض مخصص.",
-      req_custom: "طلب مخصص",
-      ch_small: "الطيران الخاص", ch_h2: "الطيران الخاص والسفر الحصري",
-      ch_p: "تنسيق سري للرحلات ومسارات متكاملة.",
-      ch_intro: "ننسق طلبات الطيران الخاص والمسارات المخصصة بين جورجيا والشرق الأوسط وأفريقيا.",
-      cs1_h3: "تنسيق الرحلات العارضة", cs1_p: "خيارات مناسبة لعدد الركاب والأمتعة والجدول الزمني.",
-      cs2_h3: "النقل البري", cs2_p: "تنسيق الاستقبال والمغادرة والتنقلات المحلية.",
-      cs3_h3: "مسارات متعددة المحطات", cs3_p: "الجمع بين الرحلات الجوية والبرية عبر الوجهات.",
-      chw_h3: "كيف تعمل طلبات الرحلات", chw_p: "شاركنا المسار والتواريخ وبيانات الركاب وسنراجع الإمكانات ونرد عليك.",
-      chw_l1: "مدن المغادرة والوصول", chw_l2: "التواريخ والفترة الزمنية المفضلة", chw_l3: "عدد الركاب وملاحظات الأمتعة",
-      chd_h3: "تواصل مباشر", chd_p: "لاستفسارات الرحلات والمسارات المخصصة:",
-      lbl_wa_short: "واتساب / الهاتف", lbl_em_short: "البريد الإلكتروني",
-      ch_cta: "طلب رحلة خاصة", ch_tag: "جذران. رحلة واحدة.",
-      ab_small: "معيارنا", ab_h2: "كيف نعمل", ab_p: "وضوح واهتمام شخصي وتنسيق موثوق.",
-      av1_h3: "تخطيط فردي", av1_p: "يُخطط لكل رحلة وفق وتيرة الضيف واهتماماته واحتياجات المجموعة",
-      av2_h3: "شبكة موثوقة", av2_p: "نعمل مع مضيفين وسائقين وشركاء محليين ذوي خبرة.",
-      av3_h3: "تواصل مباشر", av3_p: "ردود سريعة وواضحة عبر واتساب والبريد الإلكتروني.",
-      nw_small: "الأخبار", nw_h2: "نافذة الأخبار", nw_p: "أضف إعلاناً جديداً أو تحديثاً للمسار.",
-      nw_lbl_t: "العنوان", nw_ph_t: "العنوان...", nw_lbl_b: "التفاصيل", nw_ph_b: "التفاصيل...",
-      nw_btn: "إضافة +", nw_del: "حذف",
-      bk_small: "الاستفسار والحجز", bk_h2: "خطط لرحلتك", bk_p: "املأ النموذج وأرسله عبر واتساب أو البريد الإلكتروني.",
-      f_name_lbl: "الاسم الكامل", f_name_ph: "اسمك",
-      f_contact_lbl: "الهاتف أو البريد الإلكتروني", f_contact_ph: "+995 ... أو name@example.com",
-      f_dir_lbl: "الوجهة / المسار", opt_0: "اختر الوجهة",
-      opt_geo: "جورجيا", opt_out: "الشرق الأوسط وأفريقيا", opt_ch: "الطيران الخاص",
-      f_dates_lbl: "تواريخ السفر", f_dates_ph: "مثال: مواعيد مرنة أو محددة",
-      f_route_lbl: "مسار الرحلة", f_route_ph: "مثال: تبليسي – دبي",
-      f_pax_lbl: "عدد الركاب", f_pax_ph: "مثال: 4 ركاب",
-      f_notes_lbl: "معلومات إضافية", f_notes_ph: "تفضيلاتك أو أسئلتك...",
-      send_wa: "إرسال عبر واتساب", send_em: "إرسال عبر البريد",
-      ct_small: "تواصل مباشر", ct_h2: "تواصل معنا", ct_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
-      open_wa: "فتح واتساب", open_em: "إرسال بريد إلكتروني",
-      eco_p: "ربط الجذور المحلية بالوجهات الدولية.",
-      eco_ea_partner: "شريك شرق أفريقيا: Great Times Tours & Travel ←",
-      fb_wa: "جارٍ فتح واتساب...",
-      fb_em: "جارٍ فتح البريد الإلكتروني... (tworoots.travel.georgia@gmail.com)"
     }
   };
 
   const NEWS_STORAGE_KEY = "twoRootsTravelNews_v2";
+  let remoteNewsItems = [];
 
-  function loadNews() {
+  function loadLocalNews() {
     try {
       const raw = localStorage.getItem(NEWS_STORAGE_KEY);
       if (raw) {
@@ -2624,7 +2490,7 @@ footer strong {
     return [];
   }
 
-  function saveNews(items) {
+  function saveLocalNews(items) {
     try {
       localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
     } catch (e) {}
@@ -2634,9 +2500,12 @@ footer strong {
     const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
     const listEl = document.getElementById("newsList");
     if (!listEl) return;
-    const items = loadNews();
+    const localItems = loadLocalNews();
+    const combined = [...remoteNewsItems, ...localItems];
     listEl.innerHTML = "";
-    items.forEach(item => {
+
+    combined.forEach(item => {
+      if (!item || item.approved === false) return;
       const card = document.createElement("article");
       card.className = "news-card";
 
@@ -2644,32 +2513,49 @@ footer strong {
       meta.className = "news-card-meta";
 
       const dateSpan = document.createElement("span");
-      dateSpan.textContent = item.date || "";
-
-      const delBtn = document.createElement("button");
-      delBtn.type = "button";
-      delBtn.className = "news-del-btn";
-      delBtn.textContent = strings.nw_del;
-      delBtn.addEventListener("click", () => {
-        const next = loadNews().filter(n => n.id !== item.id);
-        saveNews(next);
-        renderNews();
-      });
-
+      dateSpan.textContent = item.date || item.publishedAt || "";
       meta.appendChild(dateSpan);
-      meta.appendChild(delBtn);
+
+      if (!item._remote && item.id) {
+        const delBtn = document.createElement("button");
+        delBtn.type = "button";
+        delBtn.className = "news-del-btn";
+        delBtn.textContent = strings.nw_del;
+        delBtn.addEventListener("click", () => {
+          const next = loadLocalNews().filter(n => n.id !== item.id);
+          saveLocalNews(next);
+          renderNews();
+        });
+        meta.appendChild(delBtn);
+      }
 
       const h3 = document.createElement("h3");
-      h3.textContent = item.title;
+      h3.textContent = item["title_" + currentLang] || item.title || "";
 
       const p = document.createElement("p");
-      p.textContent = item.body;
+      p.textContent = item["body_" + currentLang] || item["summary_" + currentLang] || item.body || item.summary || "";
 
       card.appendChild(meta);
       card.appendChild(h3);
       card.appendChild(p);
       listEl.appendChild(card);
     });
+  }
+
+  async function loadRemoteNews() {
+    if (!ECOSYSTEM_INTEGRATION.newsFeedEndpoint) {
+      renderNews();
+      return;
+    }
+    try {
+      const res = await fetch(ECOSYSTEM_INTEGRATION.newsFeedEndpoint, { cache: "no-store" });
+      if (!res.ok) throw new Error("Feed error");
+      const data = await res.json();
+      if (Array.isArray(data.items)) {
+        remoteNewsItems = data.items.map(it => ({ ...it, _remote: true }));
+      }
+    } catch (e) {}
+    renderNews();
   }
 
   const newsForm = document.getElementById("newsForm");
@@ -2681,14 +2567,14 @@ footer strong {
       const body = (bodyInput?.value || "").trim();
       if (!title || !body) return;
 
-      const items = loadNews();
+      const items = loadLocalNews();
       items.unshift({
         id: "nw-" + Date.now(),
         title,
         body,
         date: new Date().toISOString().slice(0, 10)
       });
-      saveNews(items);
+      saveLocalNews(items);
       titleInput.value = "";
       bodyInput.value = "";
       renderNews();
@@ -2698,13 +2584,13 @@ footer strong {
   let currentLang = "ka";
 
   function setLanguage(lang) {
-    currentLang = lang;
-    const strings = UI_STRINGS[lang] || UI_STRINGS.ka;
-    document.documentElement.lang = lang;
-    document.documentElement.dir = strings.dir || "ltr";
+    currentLang = lang === "en" ? "en" : "ka";
+    const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = "ltr";
 
     document.querySelectorAll(".lang-btn").forEach(btn => {
-      btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
     });
 
     document.querySelectorAll("[data-i18n]").forEach(el => {
@@ -2725,8 +2611,10 @@ footer strong {
   });
 
   setLanguage("ka");
+  loadRemoteNews();
 
-  function collectInquiryText() {
+  function getFormValues() {
+    const honeypot = (document.getElementById("websiteTrap")?.value || "").trim();
     const name = (document.getElementById("f_name")?.value || "").trim();
     const contact = (document.getElementById("f_contact")?.value || "").trim();
     const direction = (document.getElementById("f_direction")?.value || "").trim();
@@ -2734,23 +2622,77 @@ footer strong {
     const route = (document.getElementById("f_route")?.value || "").trim();
     const pax = (document.getElementById("f_pax")?.value || "").trim();
     const notes = (document.getElementById("f_notes")?.value || "").trim();
+    const routeKey = ECOSYSTEM_INTEGRATION.directionRouting[direction] || "two-roots-general";
 
+    return { honeypot, name, contact, direction, routeKey, dates, route, pax, notes };
+  }
+
+  function collectInquiryText() {
+    const v = getFormValues();
     return [
       "Two Roots Travel Georgia",
-      name ? `Name: ${name}` : "",
-      contact ? `Contact: ${contact}` : "",
-      direction ? `Direction: ${direction}` : "",
-      dates ? `Dates: ${dates}` : "",
-      route ? `Flight Route: ${route}` : "",
-      pax ? `Passengers: ${pax}` : "",
-      notes ? `Notes: ${notes}` : ""
+      v.name ? `Name: ${v.name}` : "",
+      v.contact ? `Contact: ${v.contact}` : "",
+      v.direction ? `Direction: ${v.direction}` : "",
+      v.dates ? `Dates: ${v.dates}` : "",
+      v.route ? `Flight Route: ${v.route}` : "",
+      v.pax ? `Passengers: ${v.pax}` : "",
+      v.notes ? `Notes: ${v.notes}` : ""
     ].filter(Boolean).join("\n");
   }
 
-  function showFeedback(msg) {
+  function showFeedback(msg, type) {
     if (!feedbackEl) return;
     feedbackEl.textContent = msg;
-    feedbackEl.classList.add("show");
+    feedbackEl.className = "form-feedback show" + (type ? " " + type : "");
+  }
+
+  const btnWorker = document.getElementById("btnWorker");
+  if (btnWorker) {
+    btnWorker.addEventListener("click", async () => {
+      const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
+      const v = getFormValues();
+      if (v.honeypot !== "") return;
+
+      if (!v.name || !v.contact || !v.direction) {
+        showFeedback(strings.fb_req, "error");
+        return;
+      }
+
+      if (!ECOSYSTEM_INTEGRATION.contactEndpoint) {
+        showFeedback(strings.fb_no_worker, "info");
+        return;
+      }
+
+      btnWorker.disabled = true;
+      try {
+        const res = await fetch(ECOSYSTEM_INTEGRATION.contactEndpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sourceSite: "Two Roots Travel Georgia",
+            fullName: v.name,
+            contact: v.contact,
+            project: v.direction,
+            routeKey: v.routeKey,
+            dates: v.dates,
+            flightRoute: v.route,
+            passengers: v.pax,
+            message: v.notes || collectInquiryText(),
+            language: currentLang,
+            submittedAt: new Date().toISOString()
+          })
+        });
+        if (!res.ok) throw new Error("Worker error");
+        showFeedback(strings.fb_worker_ok, "");
+        document.getElementById("bookingForm")?.reset();
+        syncCharterFields();
+      } catch (e) {
+        showFeedback(strings.fb_worker_err, "error");
+      } finally {
+        btnWorker.disabled = false;
+      }
+    });
   }
 
   const btnWhatsapp = document.getElementById("btnWhatsapp");
@@ -2758,7 +2700,7 @@ footer strong {
     btnWhatsapp.addEventListener("click", () => {
       const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
       const text = collectInquiryText();
-      showFeedback(strings.fb_wa);
+      showFeedback(strings.fb_wa, "");
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
     });
   }
@@ -2770,7 +2712,7 @@ footer strong {
       const text = collectInquiryText();
       const subject = encodeURIComponent("Two Roots Travel Georgia — Inquiry");
       const body = encodeURIComponent(text);
-      showFeedback(strings.fb_em);
+      showFeedback(strings.fb_em, "");
       window.location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
     });
   }
