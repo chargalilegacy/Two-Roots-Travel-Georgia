@@ -1583,12 +1583,16 @@ textarea {
 .ecosystem-links {
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 14px;
   flex-wrap: wrap;
   margin-top: 10px;
 }
 
 .ecosystem-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   padding: 11px 22px;
   border-radius: 50px;
   border: 1px solid var(--border);
@@ -1598,6 +1602,16 @@ textarea {
   font-weight: 700;
   letter-spacing: 1px;
   box-shadow: var(--shadow-soft);
+}
+
+.ea-partner-logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--gold-500);
+  background: var(--emerald-950);
+  flex-shrink: 0;
 }
 
 [lang="ka"] .ecosystem-links a {
@@ -2207,7 +2221,7 @@ footer strong {
       <div class="news-hub-topbar">
         <span class="news-standby-badge" data-i18n="nw_badge">Unified Feed Stand-By · 6h Cycle</span>
         <div class="news-sync-meta">
-          <span id="newsSyncStatus" data-i18n="nw_sync_default">6-საათიანი არხი მზადყოფნაშია</span>
+          <span id="newsSyncStatus" data-i18n="nw_sync_default">6-საათიანი არხი Stand-By რეჟიმშია</span>
           <button type="button" class="news-sync-btn" id="newsSyncBtn" data-i18n="nw_sync_btn">განახლება (6h Sync)</button>
         </div>
       </div>
@@ -2362,7 +2376,10 @@ footer strong {
         <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
         <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
         <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener">Chargali Select</a>
-        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" data-i18n="eco_ea_partner">პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours &amp; Travel →</a>
+        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">
+          <img src="great-times-logo.jpg" alt="Great Times Tours &amp; Travel Logo" class="ea-partner-logo" onerror="this.onerror=null;this.src='Screenshot_20261130_091925_ChatGPT.jpg';">
+          <span data-i18n="eco_ea_partner">პარტნიორი აღმოსავლეთ აფრიკაში: Great Times Tours &amp; Travel →</span>
+        </a>
       </div>
     </div>
   </section>
