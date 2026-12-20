@@ -643,6 +643,12 @@ section {
   border-bottom: 1.5px solid var(--gold-500);
   padding-bottom: 4px;
   align-self: flex-start;
+  background: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  cursor: pointer;
+  font-family: inherit;
 }
 
 [lang="ka"] .tour-link {
@@ -1130,7 +1136,7 @@ section {
   color: var(--muted);
 }
 
-/* 6-Hour Tourism & Ecosystem News Window */
+/* Editorial Travel Selection (#news) */
 .news-section {
   background: radial-gradient(circle at 15% 15%, var(--emerald-800), var(--emerald-950));
   color: #ffffff;
@@ -1148,197 +1154,224 @@ section {
   color: rgba(255, 255, 255, 0.82);
 }
 
-.news-box {
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
   max-width: 960px;
   margin: 0 auto;
+}
+
+.editorial-card {
   background: rgba(10, 31, 29, 0.88);
-  padding: 32px 28px;
   border-radius: var(--radius-lg);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
-  border: 1px solid rgba(201, 166, 107, 0.42);
-}
-
-.news-hub-topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding-bottom: 18px;
-  margin-bottom: 18px;
-  border-bottom: 1px solid rgba(201, 166, 107, 0.25);
-}
-
-.news-standby-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(37, 92, 87, 0.65);
-  color: var(--gold-400);
+  overflow: hidden;
   border: 1px solid rgba(201, 166, 107, 0.45);
-  padding: 6px 14px;
-  border-radius: 50px;
-  font-size: 12px;
-  font-weight: 700;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
 }
 
-.news-sync-meta {
+.editorial-card-media {
+  position: relative;
+  min-height: 290px;
+  overflow: hidden;
+  background: var(--emerald-900);
+}
+
+.editorial-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.editorial-card-body {
+  padding: 28px 30px;
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  font-size: 12.5px;
-  color: rgba(255, 255, 255, 0.8);
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
 }
 
-.news-sync-btn {
-  background: rgba(201, 166, 107, 0.16);
-  color: var(--gold-400);
-  border: 1px solid rgba(201, 166, 107, 0.5);
-  padding: 6px 14px;
-  border-radius: 50px;
-  font-size: 12px;
+.editorial-kicker {
+  display: inline-block;
+  font-size: 11px;
   font-weight: 700;
-  cursor: pointer;
-  font-family: inherit;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  margin-bottom: 6px;
 }
 
-.news-sync-btn:hover {
-  background: var(--gold-500);
-  color: var(--emerald-950);
+[lang="ka"] .editorial-kicker {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 12px;
 }
 
-.news-standby-panel {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(201, 166, 107, 0.28);
-  border-radius: var(--radius-md);
-  padding: 20px 22px;
-  margin-bottom: 20px;
-}
-
-.news-standby-panel h3 {
-  font-size: 22px;
+.editorial-card-body h3 {
+  font-size: 28px;
   color: #ffffff;
-  margin-bottom: 8px;
-  line-height: 1.3;
+  line-height: 1.2;
+  margin-bottom: 6px;
 }
 
-.news-standby-panel p {
+.editorial-subtitle {
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.82);
+  font-weight: 600;
+  color: var(--gold-400);
   margin-bottom: 10px;
 }
 
-.news-cat-pills {
+.editorial-excerpt {
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.65;
+}
+
+.editorial-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
+  gap: 10px;
+  align-items: center;
 }
 
-.news-cat-btn {
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(255, 255, 255, 0.85);
-  border: 1px solid rgba(201, 166, 107, 0.32);
-  padding: 7px 14px;
-  border-radius: 50px;
-  font-size: 12.5px;
-  font-weight: 600;
-  cursor: pointer;
-  font-family: inherit;
+.editorial-drawer {
+  max-width: 960px;
+  margin: 22px auto 0;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--gold-500);
+  box-shadow: var(--shadow-hover);
+  padding: 28px 30px;
+  display: none;
 }
 
-.news-cat-btn.active {
-  background: var(--gold-500);
-  color: var(--emerald-950);
-  border-color: var(--gold-500);
-  font-weight: 700;
+.editorial-drawer.open {
+  display: block;
 }
 
-.news-form-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  margin-bottom: 22px;
-  padding-top: 18px;
-  border-top: 1px solid rgba(201, 166, 107, 0.22);
-}
-
-.news-form-grid .form-group label {
-  color: var(--gold-400);
-}
-
-.news-form-grid input,
-.news-form-grid select,
-.news-form-grid textarea {
-  background: rgba(255, 255, 255, 0.07);
-  color: #ffffff;
-  border-color: rgba(201, 166, 107, 0.35);
-}
-
-.news-form-grid input::placeholder,
-.news-form-grid textarea::placeholder {
-  color: rgba(255, 255, 255, 0.55);
-}
-
-.news-form-grid select option {
-  background: var(--emerald-950);
-  color: #ffffff;
-}
-
-.news-form-grid .full-span {
-  grid-column: 1 / -1;
-}
-
-.news-list-wrap {
-  display: grid;
-  gap: 12px;
-}
-
-.news-card {
-  padding: 16px 18px;
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(201, 166, 107, 0.28);
-  border-inline-start: 4px solid var(--gold-500);
-}
-
-.news-card-meta {
+.editorial-drawer-head {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  font-size: 12px;
-  color: var(--gold-400);
-  margin-bottom: 6px;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border);
 }
 
-.news-card h3 {
-  font-size: 21px;
-  color: #ffffff;
-  margin-bottom: 6px;
+.editorial-drawer-head h3 {
+  font-size: 28px;
+  color: var(--emerald-900);
+  line-height: 1.2;
 }
 
-.news-card p {
-  font-size: 14px;
-  color: rgba(255, 255, 255, 0.84);
-}
-
-.news-del-btn {
-  background: transparent;
-  border: 1px solid rgba(201, 166, 107, 0.45);
-  color: var(--gold-400);
-  font-size: 12px;
-  font-weight: 600;
-  padding: 3px 10px;
+.editorial-drawer-close {
+  background: var(--sand);
+  color: var(--emerald-900);
+  border: 1px solid var(--border);
   border-radius: 50px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
   cursor: pointer;
   font-family: inherit;
+  flex-shrink: 0;
 }
 
-.news-del-btn:hover {
-  background: var(--gold-500);
-  color: var(--emerald-950);
+.editorial-drawer-content p {
+  font-size: 15px;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.75;
+}
+
+.editorial-drawer-content h4 {
+  font-size: 21px;
+  color: var(--emerald-900);
+  margin: 18px 0 8px;
+}
+
+.editorial-drawer-content ul {
+  padding-inline-start: 20px;
+  margin-bottom: 14px;
+  display: grid;
+  gap: 6px;
+}
+
+.editorial-drawer-content li {
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.editorial-drawer-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* Detail Modal */
+.detail-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(10, 31, 29, 0.78);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.detail-modal-backdrop.open {
+  display: flex;
+}
+
+.detail-modal-dialog {
+  width: 100%;
+  max-width: 740px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--gold-500);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  padding: 28px 30px;
+}
+
+.detail-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-modal-head h3 {
+  font-size: 28px;
+  color: var(--emerald-900);
+  line-height: 1.2;
+}
+
+.detail-modal-close {
+  background: var(--sand);
+  color: var(--emerald-900);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  flex-shrink: 0;
 }
 
 .booking {
@@ -1699,6 +1732,14 @@ footer strong {
   .about-values-grid {
     grid-template-columns: 1fr;
   }
+
+  .editorial-card {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-card-media {
+    min-height: 220px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1708,14 +1749,15 @@ footer strong {
 
   .local-team-grid,
   .booking-form,
-  .charter-fields,
-  .news-form-grid {
+  .charter-fields {
     grid-template-columns: 1fr;
   }
 
   .booking-form,
-  .news-box {
-    padding: 26px 20px;
+  .editorial-card-body,
+  .editorial-drawer,
+  .detail-modal-dialog {
+    padding: 24px 18px;
   }
 
   .intro-card,
@@ -2209,60 +2251,29 @@ footer strong {
     </div>
   </section>
 
-  <!-- 6-HOUR TOURISM & ECOSYSTEM NEWS WINDOW -->
+  <!-- EDITORIAL TRAVEL SELECTION (#news) -->
   <section class="news-section" id="news">
     <div class="section-heading">
-      <small data-i18n="nw_small">6-საათიანი სინქრონიზაცია</small>
-      <h2 data-i18n="nw_h2">ტურიზმის სიახლეების ფანჯარა</h2>
-      <p data-i18n="nw_p">ავტომატური 6-საათიანი განახლების სტატუსი, კატეგორიები და სწრაფი ჩანაწერები.</p>
+      <small data-i18n="ed_small">ავტორისეული პოსტები</small>
+      <h2 data-i18n="ed_h2">Editor's Travel Selection</h2>
+      <p data-i18n="ed_p">რჩეული პუბლიკაციები და მარშრუტების მიმოხილვები Two Roots Travel Georgia-ს რედაქციისგან.</p>
     </div>
 
-    <div class="news-box">
-      <div class="news-hub-topbar">
-        <span class="news-standby-badge" data-i18n="nw_badge">Unified Feed Stand-By · 6h Cycle</span>
-        <div class="news-sync-meta">
-          <span id="newsSyncStatus" data-i18n="nw_sync_default">6-საათიანი არხი Stand-By რეჟიმშია</span>
-          <button type="button" class="news-sync-btn" id="newsSyncBtn" data-i18n="nw_sync_btn">განახლება (6h Sync)</button>
-        </div>
-      </div>
+    <div class="editorial-grid" id="editorialGrid"></div>
 
-      <div class="news-standby-panel">
-        <h3 data-i18n="nw_sb_title">ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული.</h3>
-        <p data-i18n="nw_sb_body">
-          სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.
-        </p>
-        <p data-i18n="nw_sb_cats">Categories: A. Global Economy &amp; Business · B. Tourism &amp; Travel · C. East Africa &amp; Georgia</p>
+    <div class="editorial-drawer" id="eastAfricaArticleDrawer" aria-live="polite">
+      <div class="editorial-drawer-head">
+        <div>
+          <span class="editorial-kicker" id="drawerKicker"></span>
+          <h3 id="drawerTitle"></h3>
+        </div>
+        <button type="button" class="editorial-drawer-close" id="drawerCloseBtn" data-i18n="ed_close">დახურვა ✕</button>
       </div>
-
-      <div class="news-cat-pills" role="tablist" aria-label="News categories">
-        <button type="button" class="news-cat-btn active" data-cat="all" data-i18n="cat_all">ყველა</button>
-        <button type="button" class="news-cat-btn" data-cat="georgia" data-i18n="cat_geo">საქართველო</button>
-        <button type="button" class="news-cat-btn" data-cat="mea" data-i18n="cat_mea">ახლო აღმოსავლეთი და აფრიკა</button>
-        <button type="button" class="news-cat-btn" data-cat="aviation" data-i18n="cat_avi">კერძო ავიაცია</button>
+      <div class="editorial-drawer-content" id="drawerBody"></div>
+      <div class="editorial-drawer-footer">
+        <a href="#booking" class="button" id="drawerBookBtn" data-i18n="ed_book_route">მარშრუტის დაჯავშნა</a>
+        <button type="button" class="button-outline" style="color:var(--emerald-900);border-color:var(--border);background:var(--sand);" id="drawerOpenModalBtn" data-i18n="ed_open_modal">მოდალში გახსნა</button>
       </div>
-
-      <form class="news-form-grid" id="newsForm" onsubmit="return false;">
-        <div class="form-group">
-          <label for="newsCatSelect" data-i18n="nw_lbl_c">კატეგორია</label>
-          <select id="newsCatSelect">
-            <option value="georgia" data-i18n="cat_geo">საქართველო</option>
-            <option value="mea" data-i18n="cat_mea">ახლო აღმოსავლეთი და აფრიკა</option>
-            <option value="aviation" data-i18n="cat_avi">კერძო ავიაცია</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="newsTitleInput" data-i18n="nw_lbl_t">სათაური</label>
-          <input type="text" id="newsTitleInput" data-ph="nw_ph_t" placeholder="სათაური...">
-        </div>
-        <div class="form-group full-span">
-          <label for="newsBodyInput" data-i18n="nw_lbl_b">ტექსტი</label>
-          <textarea id="newsBodyInput" data-ph="nw_ph_b" placeholder="ტექსტი..."></textarea>
-        </div>
-        <div class="form-actions full-span">
-          <button type="submit" class="button" id="newsSubmitBtn" data-i18n="nw_btn">დამატება +</button>
-        </div>
-      </form>
-      <div class="news-list-wrap" id="newsList"></div>
     </div>
   </section>
 
@@ -2386,6 +2397,23 @@ footer strong {
 
 </main>
 
+<!-- Detail Modal (#detailModal) -->
+<div class="detail-modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+  <div class="detail-modal-dialog">
+    <div class="detail-modal-head">
+      <div>
+        <span class="editorial-kicker" id="detailModalKicker"></span>
+        <h3 id="detailModalTitle"></h3>
+      </div>
+      <button type="button" class="detail-modal-close" id="detailModalClose" data-i18n="ed_close">დახურვა ✕</button>
+    </div>
+    <div class="editorial-drawer-content" id="detailModalBody"></div>
+    <div class="editorial-drawer-footer">
+      <a href="#booking" class="button" id="detailModalBookBtn" data-i18n="ed_book_route">მარშრუტის დაჯავშნა</a>
+    </div>
+  </div>
+</div>
+
 <footer>
   <strong>TWO ROOTS TRAVEL GEORGIA</strong> · +995 599 42 67 82 · tworoots.travel.georgia@gmail.com
 </footer>
@@ -2396,16 +2424,9 @@ footer strong {
 (function () {
   const TARGET_EMAIL = "tworoots.travel.georgia@gmail.com";
   const WA_NUMBER = "995599426782";
-  const SIX_HOURS_MS = 6 * 60 * 60 * 1000;
 
-  /**
-   * Cloudflare Worker & 6-Hour Feed Integration Configuration:
-   * - contactEndpoint: paste your deployed Cloudflare Worker URL here.
-   * - newsFeedEndpoint: paste your approved 6h JSON feed URL here when ready.
-   */
   const ECOSYSTEM_INTEGRATION = {
     contactEndpoint: "",
-    newsFeedEndpoint: "",
     directionRouting: {
       "Georgia — Inbound": "two-roots-georgia",
       "Middle East & Africa — Outbound": "two-roots-outbound",
@@ -2418,6 +2439,67 @@ footer strong {
       "Private Aviation Charter": "private-aviation"
     }
   };
+
+  const EDITORIAL_FEATURES = [
+    {
+      id: "great-experience-east-africa",
+      preset: "Middle East & Africa — Outbound",
+      image: "file_0000000077b482118434acc202ad1e5d.png",
+      imageAlt: "Great Experience East Africa",
+      ka: {
+        kicker: "რჩეული პუბლიკაცია · აღმოსავლეთ აფრიკა",
+        title: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
+        subtitle: "კენია • უგანდა • ტანზანია • ზანზიბარი",
+        excerpt: "საავტორო მარშრუტი სავანის საფარიდან პრიმატების ხეობებამდე და ინდოეთის ოკეანის სანაპირომდე — ადგილობრივი პარტნიორის (Great Times Tours & Travel) კოორდინაციით.",
+        readFull: "სრული ტექსტის წაკითხვა",
+        readDrawer: "გვერდზე გაშლა",
+        bookLabel: "მარშრუტის დაჯავშნა",
+        sections: [
+          {
+            p: "აღმოსავლეთ აფრიკა ერთი მოგზაურობის ფარგლებში აერთიანებს ველური ბუნების ყველაზე მკვეთრ კონტრასტებს: მასაი-მარასა და სერენგეტის უსასრულო სავანებს, უგანდის ტროპიკულ მთებსა და ზანზიბარის ფირუზისფერ სანაპიროს."
+          },
+          {
+            h4: "მარშრუტის ძირითადი ეტაპები",
+            ul: [
+              "კენია: ნაირობი, მასაი-მარა და ამბოსელი — კერძო საფარი და ფოტო-ექსპედიციები.",
+              "უგანდა: ბუნებრივი ნაკრძალები, ტბები და ინდივიდუალური ლოგისტიკა.",
+              "ტანზანია: სერენგეტი, ნგორონგორო და კულტურული გაჩერებები.",
+              "ზანზიბარი: მშვიდი დასვენება ინდოეთის ოკეანის სანაპიროზე."
+            ]
+          },
+          {
+            p: "მარშრუტი იგეგმება ინდივიდუალურად — როგორც ადგილობრივი პარტნიორის მხარდაჭერით, ისე Two Roots Travel Georgia-ს წარმომადგენლის თანხლებით."
+          }
+        ]
+      },
+      en: {
+        kicker: "FEATURED DISPATCH · EAST AFRICA",
+        title: "GREAT EXPERIENCE EAST AFRICA",
+        subtitle: "Kenya • Uganda • Tanzania • Zanzibar",
+        excerpt: "An editorial route from open savanna safaris and highland reserves to the Indian Ocean coast — coordinated with regional partner Great Times Tours & Travel.",
+        readFull: "Read Full Story",
+        readDrawer: "Expand on Page",
+        bookLabel: "Book This Route",
+        sections: [
+          {
+            p: "East Africa brings together some of the most vivid contrasts in global travel within a single journey: the savannas of Maasai Mara and Serengeti, lush Ugandan landscapes, and the shores of Zanzibar."
+          },
+          {
+            h4: "Route Highlights",
+            ul: [
+              "Kenya: Nairobi, Maasai Mara, and Amboseli with private game drives.",
+              "Uganda: Lakes, highland scenery, and tailored regional transfers.",
+              "Tanzania: Serengeti, Ngorongoro, and curated lodges.",
+              "Zanzibar: Coastal recovery along the Indian Ocean."
+            ]
+          },
+          {
+            p: "Planned to order with local ground support or accompanied by a Two Roots Travel Georgia representative."
+          }
+        ]
+      }
+    }
+  ];
 
   const header = document.getElementById("siteHeader");
   const scrollProgress = document.getElementById("scrollProgress");
@@ -2463,27 +2545,224 @@ footer strong {
     syncCharterFields();
   }
 
-  document.querySelectorAll("[data-preset]").forEach(el => {
-    el.addEventListener("click", () => {
-      const preset = el.getAttribute("data-preset");
-      if (directionSelect && preset) {
-        const optionExists = Array.from(directionSelect.options).some(opt => opt.value === preset);
-        if (optionExists) {
-          directionSelect.value = preset;
-          syncCharterFields();
-        } else {
-          const notes = document.getElementById("f_notes");
-          if (notes && !notes.value.includes(preset)) {
-            notes.value = notes.value ? `${preset}\n${notes.value}` : preset;
-          }
+  function applyPresetToBooking(preset) {
+    if (!preset) return;
+    if (directionSelect) {
+      const optionExists = Array.from(directionSelect.options).some(opt => opt.value === preset);
+      if (optionExists) {
+        directionSelect.value = preset;
+        syncCharterFields();
+      } else {
+        const notes = document.getElementById("f_notes");
+        if (notes && !notes.value.includes(preset)) {
+          notes.value = notes.value ? `${preset}\n${notes.value}` : preset;
         }
       }
-      const nameInput = document.getElementById("f_name");
-      if (nameInput) {
-        setTimeout(() => nameInput.focus({ preventScroll: true }), 180);
+    }
+    const nameInput = document.getElementById("f_name");
+    if (nameInput) {
+      setTimeout(() => nameInput.focus({ preventScroll: true }), 180);
+    }
+  }
+
+  document.querySelectorAll("[data-preset]").forEach(el => {
+    el.addEventListener("click", () => applyPresetToBooking(el.getAttribute("data-preset")));
+  });
+
+  /* Editorial Renderer + Drawer + Modal */
+  let currentLang = "ka";
+  let activeFeatureId = EDITORIAL_FEATURES[0].id;
+
+  const editorialGrid = document.getElementById("editorialGrid");
+  const drawerEl = document.getElementById("eastAfricaArticleDrawer");
+  const drawerKicker = document.getElementById("drawerKicker");
+  const drawerTitle = document.getElementById("drawerTitle");
+  const drawerBody = document.getElementById("drawerBody");
+  const drawerCloseBtn = document.getElementById("drawerCloseBtn");
+  const drawerBookBtn = document.getElementById("drawerBookBtn");
+  const drawerOpenModalBtn = document.getElementById("drawerOpenModalBtn");
+
+  const detailModal = document.getElementById("detailModal");
+  const detailModalKicker = document.getElementById("detailModalKicker");
+  const detailModalTitle = document.getElementById("detailModalTitle");
+  const detailModalBody = document.getElementById("detailModalBody");
+  const detailModalClose = document.getElementById("detailModalClose");
+  const detailModalBookBtn = document.getElementById("detailModalBookBtn");
+
+  function buildSectionsNodes(sections) {
+    const frag = document.createDocumentFragment();
+    (sections || []).forEach(sec => {
+      if (sec.p) {
+        const p = document.createElement("p");
+        p.textContent = sec.p;
+        frag.appendChild(p);
+      }
+      if (sec.h4) {
+        const h4 = document.createElement("h4");
+        h4.textContent = sec.h4;
+        frag.appendChild(h4);
+      }
+      if (Array.isArray(sec.ul) && sec.ul.length) {
+        const ul = document.createElement("ul");
+        sec.ul.forEach(item => {
+          const li = document.createElement("li");
+          li.textContent = item;
+          ul.appendChild(li);
+        });
+        frag.appendChild(ul);
       }
     });
-  });
+    return frag;
+  }
+
+  function populateDrawer(feature) {
+    const loc = feature[currentLang] || feature.ka;
+    if (drawerKicker) drawerKicker.textContent = loc.kicker;
+    if (drawerTitle) drawerTitle.textContent = loc.title;
+    if (drawerBody) {
+      drawerBody.innerHTML = "";
+      drawerBody.appendChild(buildSectionsNodes(loc.sections));
+    }
+    if (drawerBookBtn) {
+      drawerBookBtn.setAttribute("data-preset", feature.preset);
+      drawerBookBtn.textContent = loc.bookLabel;
+    }
+  }
+
+  function openDrawer(featureId) {
+    const feature = EDITORIAL_FEATURES.find(f => f.id === featureId) || EDITORIAL_FEATURES[0];
+    activeFeatureId = feature.id;
+    populateDrawer(feature);
+    if (drawerEl) {
+      drawerEl.classList.add("open");
+      drawerEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }
+
+  function openModal(featureId) {
+    const feature = EDITORIAL_FEATURES.find(f => f.id === featureId) || EDITORIAL_FEATURES[0];
+    const loc = feature[currentLang] || feature.ka;
+    activeFeatureId = feature.id;
+    if (detailModalKicker) detailModalKicker.textContent = loc.kicker;
+    if (detailModalTitle) detailModalTitle.textContent = loc.title;
+    if (detailModalBody) {
+      detailModalBody.innerHTML = "";
+      detailModalBody.appendChild(buildSectionsNodes(loc.sections));
+    }
+    if (detailModalBookBtn) {
+      detailModalBookBtn.setAttribute("data-preset", feature.preset);
+      detailModalBookBtn.textContent = loc.bookLabel;
+    }
+    if (detailModal) detailModal.classList.add("open");
+  }
+
+  function closeModal() {
+    if (detailModal) detailModal.classList.remove("open");
+  }
+
+  function renderEditorialSection() {
+    if (!editorialGrid) return;
+    editorialGrid.innerHTML = "";
+
+    EDITORIAL_FEATURES.forEach(feature => {
+      const loc = feature[currentLang] || feature.ka;
+      const card = document.createElement("article");
+      card.className = "editorial-card";
+
+      const media = document.createElement("div");
+      media.className = "editorial-card-media";
+      const img = document.createElement("img");
+      img.src = feature.image;
+      img.alt = feature.imageAlt;
+      media.appendChild(img);
+
+      const body = document.createElement("div");
+      body.className = "editorial-card-body";
+
+      const top = document.createElement("div");
+      const kicker = document.createElement("span");
+      kicker.className = "editorial-kicker";
+      kicker.textContent = loc.kicker;
+
+      const h3 = document.createElement("h3");
+      h3.textContent = loc.title;
+
+      const sub = document.createElement("div");
+      sub.className = "editorial-subtitle";
+      sub.textContent = loc.subtitle;
+
+      const excerpt = document.createElement("p");
+      excerpt.className = "editorial-excerpt";
+      excerpt.textContent = loc.excerpt;
+
+      top.appendChild(kicker);
+      top.appendChild(h3);
+      top.appendChild(sub);
+      top.appendChild(excerpt);
+
+      const actions = document.createElement("div");
+      actions.className = "editorial-actions";
+
+      const modalBtn = document.createElement("button");
+      modalBtn.type = "button";
+      modalBtn.className = "button";
+      modalBtn.textContent = loc.readFull;
+      modalBtn.addEventListener("click", () => openModal(feature.id));
+
+      const drawerBtn = document.createElement("button");
+      drawerBtn.type = "button";
+      drawerBtn.className = "button-outline";
+      drawerBtn.textContent = loc.readDrawer;
+      drawerBtn.addEventListener("click", () => openDrawer(feature.id));
+
+      const bookLink = document.createElement("a");
+      bookLink.href = "#booking";
+      bookLink.className = "tour-link";
+      bookLink.textContent = `${loc.bookLabel} →`;
+      bookLink.addEventListener("click", () => applyPresetToBooking(feature.preset));
+
+      actions.appendChild(modalBtn);
+      actions.appendChild(drawerBtn);
+      actions.appendChild(bookLink);
+
+      body.appendChild(top);
+      body.appendChild(actions);
+
+      card.appendChild(media);
+      card.appendChild(body);
+      editorialGrid.appendChild(card);
+    });
+
+    if (drawerEl && drawerEl.classList.contains("open")) {
+      const currentFeature = EDITORIAL_FEATURES.find(f => f.id === activeFeatureId) || EDITORIAL_FEATURES[0];
+      populateDrawer(currentFeature);
+    }
+  }
+
+  if (drawerCloseBtn && drawerEl) {
+    drawerCloseBtn.addEventListener("click", () => drawerEl.classList.remove("open"));
+  }
+  if (drawerBookBtn) {
+    drawerBookBtn.addEventListener("click", () => applyPresetToBooking(drawerBookBtn.getAttribute("data-preset")));
+  }
+  if (drawerOpenModalBtn) {
+    drawerOpenModalBtn.addEventListener("click", () => openModal(activeFeatureId));
+  }
+  if (detailModalClose) {
+    detailModalClose.addEventListener("click", closeModal);
+  }
+  if (detailModal) {
+    detailModal.addEventListener("click", e => {
+      if (e.target === detailModal) closeModal();
+    });
+  }
+  if (detailModalBookBtn) {
+    detailModalBookBtn.addEventListener("click", () => {
+      const preset = detailModalBookBtn.getAttribute("data-preset");
+      closeModal();
+      applyPresetToBooking(preset);
+    });
+  }
 
   const UI_STRINGS = {
     ka: {
@@ -2550,20 +2829,12 @@ footer strong {
       av1_h3: "ინდივიდუალური დაგეგმვა", av1_p: "თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით",
       av2_h3: "სანდო ქსელი", av2_p: "ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.",
       av3_h3: "პირდაპირი კომუნიკაცია", av3_p: "სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.",
-      nw_small: "6-საათიანი სინქრონიზაცია",
-      nw_h2: "ტურიზმის სიახლეების ფანჯარა",
-      nw_p: "ავტომატური 6-საათიანი განახლების სტატუსი, კატეგორიები და სწრაფი ჩანაწერები.",
-      nw_badge: "Unified Feed Stand-By · 6h Cycle",
-      nw_sync_default: "6-საათიანი არხი Stand-By რეჟიმშია",
-      nw_sync_btn: "განახლება (6h Sync)",
-      nw_synced_at: "ბოლო სინქრონიზაცია: ",
-      nw_next_in: " · შემდეგი 6h ციკლი: ",
-      nw_sb_title: "ამჟამად დამტკიცებული ჩანაწერები არ არის დატვირთული.",
-      nw_sb_body: "სერვერული წყაროების (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC და ოფიციალური ტურიზმის უწყებები) 6-საათიანი არხის მიერთების შემდეგ დადასტურებული პუბლიკაციები აქ გამოჩნდება.",
-      nw_sb_cats: "Categories: A. Global Economy & Business · B. Tourism & Travel · C. East Africa & Georgia",
-      cat_all: "ყველა", cat_geo: "საქართველო", cat_mea: "ახლო აღმოსავლეთი და აფრიკა", cat_avi: "კერძო ავიაცია",
-      nw_lbl_c: "კატეგორია", nw_lbl_t: "სათაური", nw_ph_t: "სათაური...", nw_lbl_b: "ტექსტი", nw_ph_b: "ტექსტი...",
-      nw_btn: "დამატება +", nw_del: "წაშლა",
+      ed_small: "ავტორისეული პოსტები",
+      ed_h2: "Editor's Travel Selection",
+      ed_p: "რჩეული პუბლიკაციები და მარშრუტების მიმოხილვები Two Roots Travel Georgia-ს რედაქციისგან.",
+      ed_close: "დახურვა ✕",
+      ed_book_route: "მარშრუტის დაჯავშნა",
+      ed_open_modal: "მოდალში გახსნა",
       bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გაგზავნეთ მოთხოვნა Cloudflare Worker-ით, WhatsApp-ით ან ელფოსტით.",
       f_name_lbl: "სახელი და გვარი *", f_name_ph: "თქვენი სახელი",
       f_contact_lbl: "ტელეფონი ან ელფოსტა *", f_contact_ph: "+995 ... ან name@example.com",
@@ -2649,20 +2920,12 @@ footer strong {
       av1_h3: "Personal Planning", av1_p: "Every trip is planned around guest pace, interests, and group needs",
       av2_h3: "Trusted Network", av2_p: "Working with experienced local hosts, drivers, and partners.",
       av3_h3: "Direct Communication", av3_p: "Fast, clear replies via WhatsApp and email.",
-      nw_small: "6-HOUR SYNC",
-      nw_h2: "Tourism & Travel News Window",
-      nw_p: "Automatic 6-hour refresh status, category filters, and quick entries.",
-      nw_badge: "Unified Feed Stand-By · 6h Cycle",
-      nw_sync_default: "6h feed on Stand-By",
-      nw_sync_btn: "Refresh (6h Sync)",
-      nw_synced_at: "Last sync: ",
-      nw_next_in: " · Next 6h cycle: ",
-      nw_sb_title: "No approved entries are currently loaded.",
-      nw_sb_body: "Once the 6-hour feed from server sources (UN Tourism, World Bank, AfDB, UNCTAD, UN, ITC, and official tourism bodies) is connected, verified items will appear here.",
-      nw_sb_cats: "Categories: A. Global Economy & Business · B. Tourism & Travel · C. East Africa & Georgia",
-      cat_all: "All", cat_geo: "Georgia", cat_mea: "Middle East & Africa", cat_avi: "Private Aviation",
-      nw_lbl_c: "Category", nw_lbl_t: "Title", nw_ph_t: "Title...", nw_lbl_b: "Details", nw_ph_b: "Details...",
-      nw_btn: "Add +", nw_del: "Delete",
+      ed_small: "EDITORIAL FEATURES",
+      ed_h2: "Editor's Travel Selection",
+      ed_p: "Curated features and route notes from the Two Roots Travel Georgia editorial desk.",
+      ed_close: "Close ✕",
+      ed_book_route: "Book This Route",
+      ed_open_modal: "Open in Modal",
       bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via Cloudflare Worker, WhatsApp, or email.",
       f_name_lbl: "Full Name *", f_name_ph: "Your name",
       f_contact_lbl: "Phone or Email *", f_contact_ph: "+995 ... or name@example.com",
@@ -2686,184 +2949,6 @@ footer strong {
     }
   };
 
-  const NEWS_STORAGE_KEY = "twoRootsTravelNews_v2";
-  const NEWS_CACHE_KEY = "twoRootsTravelNewsCache_6h_v1";
-  let remoteNewsItems = [];
-  let activeNewsCat = "all";
-
-  function loadLocalNews() {
-    try {
-      const raw = localStorage.getItem(NEWS_STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)) return parsed;
-      }
-    } catch (e) {}
-    return [];
-  }
-
-  function saveLocalNews(items) {
-    try {
-      localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
-    } catch (e) {}
-  }
-
-  function loadNewsCache() {
-    try {
-      const raw = localStorage.getItem(NEWS_CACHE_KEY);
-      if (raw) return JSON.parse(raw);
-    } catch (e) {}
-    return { items: [], lastSync: 0 };
-  }
-
-  function saveNewsCache(items, lastSync) {
-    try {
-      localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify({ items, lastSync }));
-    } catch (e) {}
-  }
-
-  function updateSyncLabel(lastSync) {
-    const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
-    const statusEl = document.getElementById("newsSyncStatus");
-    if (!statusEl) return;
-    if (!lastSync) {
-      statusEl.textContent = strings.nw_sync_default;
-      return;
-    }
-    const lastDate = new Date(lastSync);
-    const nextDate = new Date(lastSync + SIX_HOURS_MS);
-    const fmt = d => d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-    statusEl.textContent = `${strings.nw_synced_at}${fmt(lastDate)}${strings.nw_next_in}${fmt(nextDate)}`;
-  }
-
-  function renderNews() {
-    const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
-    const listEl = document.getElementById("newsList");
-    if (!listEl) return;
-    const localItems = loadLocalNews();
-    const combined = [...remoteNewsItems, ...localItems].filter(item => {
-      if (!item || item.approved === false) return false;
-      if (activeNewsCat === "all") return true;
-      return (item.category || "georgia") === activeNewsCat;
-    });
-
-    listEl.innerHTML = "";
-
-    combined.forEach(item => {
-      const card = document.createElement("article");
-      card.className = "news-card";
-
-      const meta = document.createElement("div");
-      meta.className = "news-card-meta";
-
-      const catLabel = item.category === "mea" ? strings.cat_mea : item.category === "aviation" ? strings.cat_avi : strings.cat_geo;
-      const dateSpan = document.createElement("span");
-      dateSpan.textContent = `${catLabel}${item.date || item.publishedAt ? " · " + (item.date || item.publishedAt) : ""}`;
-      meta.appendChild(dateSpan);
-
-      if (!item._remote && item.id) {
-        const delBtn = document.createElement("button");
-        delBtn.type = "button";
-        delBtn.className = "news-del-btn";
-        delBtn.textContent = strings.nw_del;
-        delBtn.addEventListener("click", () => {
-          const next = loadLocalNews().filter(n => n.id !== item.id);
-          saveLocalNews(next);
-          renderNews();
-        });
-        meta.appendChild(delBtn);
-      }
-
-      const h3 = document.createElement("h3");
-      h3.textContent = item["title_" + currentLang] || item.title || "";
-
-      const p = document.createElement("p");
-      p.textContent = item["body_" + currentLang] || item["summary_" + currentLang] || item.body || item.summary || "";
-
-      card.appendChild(meta);
-      card.appendChild(h3);
-      card.appendChild(p);
-      listEl.appendChild(card);
-    });
-  }
-
-  async function syncSixHourNews(force) {
-    const cache = loadNewsCache();
-    const now = Date.now();
-    const isStale = !cache.lastSync || (now - cache.lastSync >= SIX_HOURS_MS);
-
-    if (!ECOSYSTEM_INTEGRATION.newsFeedEndpoint) {
-      remoteNewsItems = [];
-      updateSyncLabel(cache.lastSync || now);
-      renderNews();
-      return;
-    }
-
-    if (!force && !isStale && Array.isArray(cache.items) && cache.items.length > 0) {
-      remoteNewsItems = cache.items.map(it => ({ ...it, _remote: true }));
-      updateSyncLabel(cache.lastSync);
-      renderNews();
-      return;
-    }
-
-    try {
-      const res = await fetch(ECOSYSTEM_INTEGRATION.newsFeedEndpoint, { cache: "no-store" });
-      if (!res.ok) throw new Error("Feed error");
-      const data = await res.json();
-      const items = Array.isArray(data.items) ? data.items : [];
-      remoteNewsItems = items.map(it => ({ ...it, _remote: true }));
-      saveNewsCache(items, now);
-      updateSyncLabel(now);
-    } catch (e) {
-      if (Array.isArray(cache.items)) {
-        remoteNewsItems = cache.items.map(it => ({ ...it, _remote: true }));
-      }
-      updateSyncLabel(cache.lastSync);
-    }
-    renderNews();
-  }
-
-  document.querySelectorAll(".news-cat-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      activeNewsCat = btn.getAttribute("data-cat") || "all";
-      document.querySelectorAll(".news-cat-btn").forEach(b => b.classList.toggle("active", b === btn));
-      renderNews();
-    });
-  });
-
-  const newsSyncBtn = document.getElementById("newsSyncBtn");
-  if (newsSyncBtn) {
-    newsSyncBtn.addEventListener("click", () => syncSixHourNews(true));
-  }
-
-  const newsForm = document.getElementById("newsForm");
-  if (newsForm) {
-    newsForm.addEventListener("submit", () => {
-      const catSelect = document.getElementById("newsCatSelect");
-      const titleInput = document.getElementById("newsTitleInput");
-      const bodyInput = document.getElementById("newsBodyInput");
-      const category = (catSelect?.value || "georgia").trim();
-      const title = (titleInput?.value || "").trim();
-      const body = (bodyInput?.value || "").trim();
-      if (!title || !body) return;
-
-      const items = loadLocalNews();
-      items.unshift({
-        id: "nw-" + Date.now(),
-        category,
-        title,
-        body,
-        date: new Date().toISOString().slice(0, 10)
-      });
-      saveLocalNews(items);
-      titleInput.value = "";
-      bodyInput.value = "";
-      renderNews();
-    });
-  }
-
-  let currentLang = "ka";
-
   function setLanguage(lang) {
     currentLang = lang === "en" ? "en" : "ka";
     const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
@@ -2884,8 +2969,7 @@ footer strong {
       if (strings[key] !== undefined) el.placeholder = strings[key];
     });
 
-    updateSyncLabel(loadNewsCache().lastSync);
-    renderNews();
+    renderEditorialSection();
   }
 
   document.querySelectorAll(".lang-btn").forEach(btn => {
@@ -2893,8 +2977,6 @@ footer strong {
   });
 
   setLanguage("ka");
-  syncSixHourNews(false);
-  setInterval(() => syncSixHourNews(false), SIX_HOURS_MS);
 
   function getFormValues() {
     const honeypot = (document.getElementById("websiteTrap")?.value || "").trim();
