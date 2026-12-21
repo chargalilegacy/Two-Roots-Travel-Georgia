@@ -148,7 +148,7 @@ header.scrolled {
 
 nav {
   display: flex;
-  gap: 18px;
+  gap: 16px;
   align-items: center;
 }
 
@@ -1237,143 +1237,6 @@ section {
   align-items: center;
 }
 
-.editorial-drawer {
-  max-width: 960px;
-  margin: 22px auto 0;
-  background: var(--surface);
-  color: var(--ink);
-  border-radius: var(--radius-lg);
-  border: 1.5px solid var(--gold-500);
-  box-shadow: var(--shadow-hover);
-  padding: 28px 30px;
-  display: none;
-}
-
-.editorial-drawer.open {
-  display: block;
-}
-
-.editorial-drawer-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 16px;
-  padding-bottom: 14px;
-  margin-bottom: 18px;
-  border-bottom: 1px solid var(--border);
-}
-
-.editorial-drawer-head h3 {
-  font-size: 28px;
-  color: var(--emerald-900);
-  line-height: 1.2;
-}
-
-.editorial-drawer-close {
-  background: var(--sand);
-  color: var(--emerald-900);
-  border: 1px solid var(--border);
-  border-radius: 50px;
-  padding: 6px 14px;
-  font-size: 12.5px;
-  font-weight: 700;
-  cursor: pointer;
-  font-family: inherit;
-  flex-shrink: 0;
-}
-
-.editorial-drawer-content p {
-  font-size: 15px;
-  color: var(--ink);
-  margin-bottom: 12px;
-  line-height: 1.75;
-}
-
-.editorial-drawer-content h4 {
-  font-size: 21px;
-  color: var(--emerald-900);
-  margin: 18px 0 8px;
-}
-
-.editorial-drawer-content ul {
-  padding-inline-start: 20px;
-  margin-bottom: 14px;
-  display: grid;
-  gap: 6px;
-}
-
-.editorial-drawer-content li {
-  font-size: 14.5px;
-  color: var(--ink);
-}
-
-.editorial-drawer-footer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
-}
-
-/* Detail Modal */
-.detail-modal-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  background: rgba(10, 31, 29, 0.78);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-}
-
-.detail-modal-backdrop.open {
-  display: flex;
-}
-
-.detail-modal-dialog {
-  width: 100%;
-  max-width: 740px;
-  max-height: 88vh;
-  overflow-y: auto;
-  background: var(--surface);
-  color: var(--ink);
-  border-radius: var(--radius-lg);
-  border: 1.5px solid var(--gold-500);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-  padding: 28px 30px;
-}
-
-.detail-modal-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 16px;
-  padding-bottom: 14px;
-  margin-bottom: 18px;
-  border-bottom: 1px solid var(--border);
-}
-
-.detail-modal-head h3 {
-  font-size: 28px;
-  color: var(--emerald-900);
-  line-height: 1.2;
-}
-
-.detail-modal-close {
-  background: var(--sand);
-  color: var(--emerald-900);
-  border: 1px solid var(--border);
-  border-radius: 50px;
-  padding: 6px 14px;
-  font-size: 12.5px;
-  font-weight: 700;
-  cursor: pointer;
-  font-family: inherit;
-  flex-shrink: 0;
-}
-
 .booking {
   background: var(--sand);
 }
@@ -1692,7 +1555,7 @@ footer strong {
 
 @media (max-width: 1120px) {
   nav {
-    gap: 12px;
+    gap: 10px;
   }
   nav a {
     font-size: 11.5px;
@@ -1754,9 +1617,7 @@ footer strong {
   }
 
   .booking-form,
-  .editorial-card-body,
-  .editorial-drawer,
-  .detail-modal-dialog {
+  .editorial-card-body {
     padding: 24px 18px;
   }
 
@@ -1785,6 +1646,7 @@ footer strong {
     <a href="#home" data-i18n="nav_home">მთავარი</a>
     <a href="#tours" data-i18n="nav_tours">საქართველო</a>
     <a href="#outbound" data-i18n="nav_outbound">საერთაშორისო</a>
+    <a href="great-experience-east-africa.html" data-i18n="nav_ea">აღმოსავლეთ აფრიკა</a>
     <a href="#charter" data-i18n="nav_charter">კერძო ავიაცია</a>
     <a href="#news" data-i18n="nav_news">სიახლეები</a>
     <a href="#about" data-i18n="nav_about">ჩვენ შესახებ</a>
@@ -2260,21 +2122,6 @@ footer strong {
     </div>
 
     <div class="editorial-grid" id="editorialGrid"></div>
-
-    <div class="editorial-drawer" id="eastAfricaArticleDrawer" aria-live="polite">
-      <div class="editorial-drawer-head">
-        <div>
-          <span class="editorial-kicker" id="drawerKicker"></span>
-          <h3 id="drawerTitle"></h3>
-        </div>
-        <button type="button" class="editorial-drawer-close" id="drawerCloseBtn" data-i18n="ed_close">დახურვა ✕</button>
-      </div>
-      <div class="editorial-drawer-content" id="drawerBody"></div>
-      <div class="editorial-drawer-footer">
-        <a href="#booking" class="button" id="drawerBookBtn" data-i18n="ed_book_route">მარშრუტის დაჯავშნა</a>
-        <button type="button" class="button-outline" style="color:var(--emerald-900);border-color:var(--border);background:var(--sand);" id="drawerOpenModalBtn" data-i18n="ed_open_modal">მოდალში გახსნა</button>
-      </div>
-    </div>
   </section>
 
   <section class="booking" id="booking">
@@ -2290,7 +2137,6 @@ footer strong {
       </div>
 
       <form class="booking-form" id="bookingForm" onsubmit="return false;" novalidate>
-        <!-- Anti-spam honeypot -->
         <div class="hp-field" aria-hidden="true">
           <label for="websiteTrap">Website</label>
           <input type="text" id="websiteTrap" name="websiteTrap" tabindex="-1" autocomplete="off">
@@ -2397,23 +2243,6 @@ footer strong {
 
 </main>
 
-<!-- Detail Modal (#detailModal) -->
-<div class="detail-modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
-  <div class="detail-modal-dialog">
-    <div class="detail-modal-head">
-      <div>
-        <span class="editorial-kicker" id="detailModalKicker"></span>
-        <h3 id="detailModalTitle"></h3>
-      </div>
-      <button type="button" class="detail-modal-close" id="detailModalClose" data-i18n="ed_close">დახურვა ✕</button>
-    </div>
-    <div class="editorial-drawer-content" id="detailModalBody"></div>
-    <div class="editorial-drawer-footer">
-      <a href="#booking" class="button" id="detailModalBookBtn" data-i18n="ed_book_route">მარშრუტის დაჯავშნა</a>
-    </div>
-  </div>
-</div>
-
 <footer>
   <strong>TWO ROOTS TRAVEL GEORGIA</strong> · +995 599 42 67 82 · tworoots.travel.georgia@gmail.com
 </footer>
@@ -2424,6 +2253,7 @@ footer strong {
 (function () {
   const TARGET_EMAIL = "tworoots.travel.georgia@gmail.com";
   const WA_NUMBER = "995599426782";
+  const EAST_AFRICA_PAGE = "great-experience-east-africa.html";
 
   const ECOSYSTEM_INTEGRATION = {
     contactEndpoint: "",
@@ -2444,6 +2274,7 @@ footer strong {
     {
       id: "great-experience-east-africa",
       preset: "Middle East & Africa — Outbound",
+      url: EAST_AFRICA_PAGE,
       image: "file_0000000077b482118434acc202ad1e5d.png",
       imageAlt: "Great Experience East Africa",
       ka: {
@@ -2453,24 +2284,7 @@ footer strong {
         excerpt: "საავტორო მარშრუტი სავანის საფარიდან პრიმატების ხეობებამდე და ინდოეთის ოკეანის სანაპირომდე — ადგილობრივი პარტნიორის (Great Times Tours & Travel) კოორდინაციით.",
         readFull: "სრული ტექსტის წაკითხვა",
         readDrawer: "გვერდზე გაშლა",
-        bookLabel: "მარშრუტის დაჯავშნა",
-        sections: [
-          {
-            p: "აღმოსავლეთ აფრიკა ერთი მოგზაურობის ფარგლებში აერთიანებს ველური ბუნების ყველაზე მკვეთრ კონტრასტებს: მასაი-მარასა და სერენგეტის უსასრულო სავანებს, უგანდის ტროპიკულ მთებსა და ზანზიბარის ფირუზისფერ სანაპიროს."
-          },
-          {
-            h4: "მარშრუტის ძირითადი ეტაპები",
-            ul: [
-              "კენია: ნაირობი, მასაი-მარა და ამბოსელი — კერძო საფარი და ფოტო-ექსპედიციები.",
-              "უგანდა: ბუნებრივი ნაკრძალები, ტბები და ინდივიდუალური ლოგისტიკა.",
-              "ტანზანია: სერენგეტი, ნგორონგორო და კულტურული გაჩერებები.",
-              "ზანზიბარი: მშვიდი დასვენება ინდოეთის ოკეანის სანაპიროზე."
-            ]
-          },
-          {
-            p: "მარშრუტი იგეგმება ინდივიდუალურად — როგორც ადგილობრივი პარტნიორის მხარდაჭერით, ისე Two Roots Travel Georgia-ს წარმომადგენლის თანხლებით."
-          }
-        ]
+        bookLabel: "მარშრუტის დაჯავშნა"
       },
       en: {
         kicker: "FEATURED DISPATCH · EAST AFRICA",
@@ -2479,24 +2293,7 @@ footer strong {
         excerpt: "An editorial route from open savanna safaris and highland reserves to the Indian Ocean coast — coordinated with regional partner Great Times Tours & Travel.",
         readFull: "Read Full Story",
         readDrawer: "Expand on Page",
-        bookLabel: "Book This Route",
-        sections: [
-          {
-            p: "East Africa brings together some of the most vivid contrasts in global travel within a single journey: the savannas of Maasai Mara and Serengeti, lush Ugandan landscapes, and the shores of Zanzibar."
-          },
-          {
-            h4: "Route Highlights",
-            ul: [
-              "Kenya: Nairobi, Maasai Mara, and Amboseli with private game drives.",
-              "Uganda: Lakes, highland scenery, and tailored regional transfers.",
-              "Tanzania: Serengeti, Ngorongoro, and curated lodges.",
-              "Zanzibar: Coastal recovery along the Indian Ocean."
-            ]
-          },
-          {
-            p: "Planned to order with local ground support or accompanied by a Two Roots Travel Georgia representative."
-          }
-        ]
+        bookLabel: "Book This Route"
       }
     }
   ];
@@ -2569,96 +2366,8 @@ footer strong {
     el.addEventListener("click", () => applyPresetToBooking(el.getAttribute("data-preset")));
   });
 
-  /* Editorial Renderer + Drawer + Modal */
   let currentLang = "ka";
-  let activeFeatureId = EDITORIAL_FEATURES[0].id;
-
   const editorialGrid = document.getElementById("editorialGrid");
-  const drawerEl = document.getElementById("eastAfricaArticleDrawer");
-  const drawerKicker = document.getElementById("drawerKicker");
-  const drawerTitle = document.getElementById("drawerTitle");
-  const drawerBody = document.getElementById("drawerBody");
-  const drawerCloseBtn = document.getElementById("drawerCloseBtn");
-  const drawerBookBtn = document.getElementById("drawerBookBtn");
-  const drawerOpenModalBtn = document.getElementById("drawerOpenModalBtn");
-
-  const detailModal = document.getElementById("detailModal");
-  const detailModalKicker = document.getElementById("detailModalKicker");
-  const detailModalTitle = document.getElementById("detailModalTitle");
-  const detailModalBody = document.getElementById("detailModalBody");
-  const detailModalClose = document.getElementById("detailModalClose");
-  const detailModalBookBtn = document.getElementById("detailModalBookBtn");
-
-  function buildSectionsNodes(sections) {
-    const frag = document.createDocumentFragment();
-    (sections || []).forEach(sec => {
-      if (sec.p) {
-        const p = document.createElement("p");
-        p.textContent = sec.p;
-        frag.appendChild(p);
-      }
-      if (sec.h4) {
-        const h4 = document.createElement("h4");
-        h4.textContent = sec.h4;
-        frag.appendChild(h4);
-      }
-      if (Array.isArray(sec.ul) && sec.ul.length) {
-        const ul = document.createElement("ul");
-        sec.ul.forEach(item => {
-          const li = document.createElement("li");
-          li.textContent = item;
-          ul.appendChild(li);
-        });
-        frag.appendChild(ul);
-      }
-    });
-    return frag;
-  }
-
-  function populateDrawer(feature) {
-    const loc = feature[currentLang] || feature.ka;
-    if (drawerKicker) drawerKicker.textContent = loc.kicker;
-    if (drawerTitle) drawerTitle.textContent = loc.title;
-    if (drawerBody) {
-      drawerBody.innerHTML = "";
-      drawerBody.appendChild(buildSectionsNodes(loc.sections));
-    }
-    if (drawerBookBtn) {
-      drawerBookBtn.setAttribute("data-preset", feature.preset);
-      drawerBookBtn.textContent = loc.bookLabel;
-    }
-  }
-
-  function openDrawer(featureId) {
-    const feature = EDITORIAL_FEATURES.find(f => f.id === featureId) || EDITORIAL_FEATURES[0];
-    activeFeatureId = feature.id;
-    populateDrawer(feature);
-    if (drawerEl) {
-      drawerEl.classList.add("open");
-      drawerEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    }
-  }
-
-  function openModal(featureId) {
-    const feature = EDITORIAL_FEATURES.find(f => f.id === featureId) || EDITORIAL_FEATURES[0];
-    const loc = feature[currentLang] || feature.ka;
-    activeFeatureId = feature.id;
-    if (detailModalKicker) detailModalKicker.textContent = loc.kicker;
-    if (detailModalTitle) detailModalTitle.textContent = loc.title;
-    if (detailModalBody) {
-      detailModalBody.innerHTML = "";
-      detailModalBody.appendChild(buildSectionsNodes(loc.sections));
-    }
-    if (detailModalBookBtn) {
-      detailModalBookBtn.setAttribute("data-preset", feature.preset);
-      detailModalBookBtn.textContent = loc.bookLabel;
-    }
-    if (detailModal) detailModal.classList.add("open");
-  }
-
-  function closeModal() {
-    if (detailModal) detailModal.classList.remove("open");
-  }
 
   function renderEditorialSection() {
     if (!editorialGrid) return;
@@ -2703,17 +2412,15 @@ footer strong {
       const actions = document.createElement("div");
       actions.className = "editorial-actions";
 
-      const modalBtn = document.createElement("button");
-      modalBtn.type = "button";
-      modalBtn.className = "button";
-      modalBtn.textContent = loc.readFull;
-      modalBtn.addEventListener("click", () => openModal(feature.id));
+      const fullLink = document.createElement("a");
+      fullLink.href = feature.url;
+      fullLink.className = "button";
+      fullLink.textContent = loc.readFull;
 
-      const drawerBtn = document.createElement("button");
-      drawerBtn.type = "button";
-      drawerBtn.className = "button-outline";
-      drawerBtn.textContent = loc.readDrawer;
-      drawerBtn.addEventListener("click", () => openDrawer(feature.id));
+      const expandLink = document.createElement("a");
+      expandLink.href = feature.url;
+      expandLink.className = "button-outline";
+      expandLink.textContent = loc.readDrawer;
 
       const bookLink = document.createElement("a");
       bookLink.href = "#booking";
@@ -2721,8 +2428,8 @@ footer strong {
       bookLink.textContent = `${loc.bookLabel} →`;
       bookLink.addEventListener("click", () => applyPresetToBooking(feature.preset));
 
-      actions.appendChild(modalBtn);
-      actions.appendChild(drawerBtn);
+      actions.appendChild(fullLink);
+      actions.appendChild(expandLink);
       actions.appendChild(bookLink);
 
       body.appendChild(top);
@@ -2732,36 +2439,6 @@ footer strong {
       card.appendChild(body);
       editorialGrid.appendChild(card);
     });
-
-    if (drawerEl && drawerEl.classList.contains("open")) {
-      const currentFeature = EDITORIAL_FEATURES.find(f => f.id === activeFeatureId) || EDITORIAL_FEATURES[0];
-      populateDrawer(currentFeature);
-    }
-  }
-
-  if (drawerCloseBtn && drawerEl) {
-    drawerCloseBtn.addEventListener("click", () => drawerEl.classList.remove("open"));
-  }
-  if (drawerBookBtn) {
-    drawerBookBtn.addEventListener("click", () => applyPresetToBooking(drawerBookBtn.getAttribute("data-preset")));
-  }
-  if (drawerOpenModalBtn) {
-    drawerOpenModalBtn.addEventListener("click", () => openModal(activeFeatureId));
-  }
-  if (detailModalClose) {
-    detailModalClose.addEventListener("click", closeModal);
-  }
-  if (detailModal) {
-    detailModal.addEventListener("click", e => {
-      if (e.target === detailModal) closeModal();
-    });
-  }
-  if (detailModalBookBtn) {
-    detailModalBookBtn.addEventListener("click", () => {
-      const preset = detailModalBookBtn.getAttribute("data-preset");
-      closeModal();
-      applyPresetToBooking(preset);
-    });
   }
 
   const UI_STRINGS = {
@@ -2769,7 +2446,7 @@ footer strong {
       brand_eco: "ერთი ეკოსისტემა",
       partner_small: "პარტნიორი", partner_strong: "ნატახტარი",
       nav_home: "მთავარი", nav_tours: "საქართველო", nav_outbound: "საერთაშორისო",
-      nav_charter: "კერძო ავიაცია", nav_news: "სიახლეები", nav_about: "ჩვენ შესახებ", nav_contact: "კონტაქტი",
+      nav_ea: "აღმოსავლეთ აფრიკა", nav_charter: "კერძო ავიაცია", nav_news: "სიახლეები", nav_about: "ჩვენ შესახებ", nav_contact: "კონტაქტი",
       hero_eyebrow: "ერთი ბრენდი · სამი მიმართულება",
       hero_h1_main: "Two Roots Travel Georgia",
       hero_h1_sub: "შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია",
@@ -2832,12 +2509,9 @@ footer strong {
       ed_small: "ავტორისეული პოსტები",
       ed_h2: "Editor's Travel Selection",
       ed_p: "რჩეული პუბლიკაციები და მარშრუტების მიმოხილვები Two Roots Travel Georgia-ს რედაქციისგან.",
-      ed_close: "დახურვა ✕",
-      ed_book_route: "მარშრუტის დაჯავშნა",
-      ed_open_modal: "მოდალში გახსნა",
       bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გაგზავნეთ მოთხოვნა Cloudflare Worker-ით, WhatsApp-ით ან ელფოსტით.",
       f_name_lbl: "სახელი და გვარი *", f_name_ph: "თქვენი სახელი",
-      f_contact_lbl: "ტელეფონი ან ელფოსტა *", f_contact_ph: "+995 ... ან name@example.com",
+      f_contact_lbl: "ტელეფონი ან ელფოსტა *", f_contact_ph: "+995 ... ან email@example.com",
       f_dir_lbl: "მიმართულება *", opt_0: "აირჩიეთ მიმართულება",
       opt_geo: "საქართველო", opt_out: "ახლო აღმოსავლეთი და აფრიკა", opt_ch: "კერძო ავიაცია",
       f_dates_lbl: "თარიღები", f_dates_ph: "მაგ.: მოქნილი ან კონკრეტული თარიღები",
@@ -2860,7 +2534,7 @@ footer strong {
       brand_eco: "ONE ECOSYSTEM",
       partner_small: "PARTNER", partner_strong: "NATAKHTARI",
       nav_home: "Home", nav_tours: "Georgia", nav_outbound: "International",
-      nav_charter: "Private Aviation", nav_news: "News", nav_about: "About", nav_contact: "Contact",
+      nav_ea: "East Africa", nav_charter: "Private Aviation", nav_news: "News", nav_about: "About", nav_contact: "Contact",
       hero_eyebrow: "One Brand · Three Directions",
       hero_h1_main: "Two Roots Travel Georgia",
       hero_h1_sub: "Inbound, Outbound & Private Aviation",
@@ -2923,9 +2597,6 @@ footer strong {
       ed_small: "EDITORIAL FEATURES",
       ed_h2: "Editor's Travel Selection",
       ed_p: "Curated features and route notes from the Two Roots Travel Georgia editorial desk.",
-      ed_close: "Close ✕",
-      ed_book_route: "Book This Route",
-      ed_open_modal: "Open in Modal",
       bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via Cloudflare Worker, WhatsApp, or email.",
       f_name_lbl: "Full Name *", f_name_ph: "Your name",
       f_contact_lbl: "Phone or Email *", f_contact_ph: "+995 ... or name@example.com",
