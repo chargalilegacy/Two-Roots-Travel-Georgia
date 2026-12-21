@@ -1,30 +1,41 @@
 # Two Roots Travel Georgia
 
-ვებ-პლატფორმა **Two Roots Travel Georgia**-სთვის (`index.html`) და აღმოსავლეთ აფრიკის დამოუკიდებელი მარშრუტის გვერდი (`great-experience-east-africa.html`) — მოიცავს შემომყვან ტურიზმს საქართველოში (`#tours`), საერთაშორისო მიმართულებებს ახლო აღმოსავლეთსა და აფრიკაში (`#outbound`), აღმოსავლეთ აფრიკის სრულ პროგრამას (`great-experience-east-africa.html`), კერძო ავიაციას (`#charter`), ავტორისეული პოსტების სექციას (`#news`), მოთხოვნისა და დაჯავშნის ფორმას (`#booking`) და პირდაპირ კონტაქტს (`#contact`).
+Two Roots Travel Georgia-ს ოფიციალური ვებგვერდი — ერთიანი ბრენდი სამი ძირითადი მიმართულებით: შემომყვანი ტურიზმი საქართველოში, გამყვანი ტურიზმი ახლო აღმოსავლეთსა და აფრიკაში და კერძო ავიაციის ჩარტერული რეისები.
 
-- **Live Site:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/
-- **East Africa Page:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/great-experience-east-africa.html
-- **Repository:** https://github.com/chargalilegacy/Two-Roots-Travel-Georgia
+## ძირითადი მიმართულებები
 
-## ძირითადი გვერდები და ფუნქციონალი
+- **საქართველო (შემომყვანი ტურიზმი):** ინდივიდუალური და ჯგუფური მარშრუტები (ჩარგალი და ვაჟა-ფშაველა, ყაზბეგი, ტრადიციული სუფრა), ცხენებით გასეირნება, ჯომარდობა და მრავალდღიანი პროგრამები.
+- **საერთაშორისო (გამყვანი ტურიზმი):** დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და აფრიკაში (კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი, იორდანია) ადგილობრივი მხარდაჭერით ან თანმხლები წარმომადგენლით.
+- **კერძო ავიაცია:** ჩარტერული ფრენების კოორდინაცია, სახმელეთო ტრანსფერები და მრავალპუნქტიანი რეგიონული მარშრუტები.
+- **Editor's Travel Selection (`#news`):** საავტორო პუბლიკაციებისა და მარშრუტების მიმოხილვების განყოფილება (მაგ.: *Great Experience East Africa*).
 
-- **ორენოვანი ინტერფეისი (`index.html` — KA / EN):** სრული გადართვა ქართულ და ინგლისურ ენებს შორის (`setLanguage()`), მათ შორის მთავარ ნავიგაციაზე, `#news` სექციასა და ბარათის ღილაკებზე.
-- **საქართველო (`#tours`):** ინდივიდუალური მარშრუტების (ჩარგალი და ვაჟა-ფშაველა, ყაზბეგი და მთის ხედები, ტრადიციული სუფრა და კულტურა) და გამორჩეული აქტივობების (ცხენებით გასეირნება, ჯომარდობა და ხეობები, ინდივიდუალური მარშრუტები) ბარათები დაჯავშნის ფორმაში ავტომატური ჩასმით (`data-preset`).
-- **საერთაშორისო მიმართულებები (`#outbound`):** 3 საყრდენი ბლოკი (საფარი და ბუნება, უდაბნო და თანამედროვეობა, ადგილობრივი მხარდაჭერა) და 6 მიმართულების ბარათი (კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი, იორდანია).
-- **აღმოსავლეთ აფრიკა (`great-experience-east-africa.html`):**
-  - დამოუკიდებელი ოთხენოვანი გვერდი (ქარ / EN / РУС / عربي RTL მხარდაჭერით).
-  - სექციები: Hero, **Kenya** (10-დღიანი საორიენტაციო მარშრუტი), **Uganda**, **Tanzania**, **Zanzibar**, ადგილობრივი პარტნიორი (**Great Times Tours & Travel**), FAQ და მრავალეტაპიანი მოთხოვნის ფორმა WhatsApp/Email გაგზავნით.
-  - პირდაპირი ბმული დამატებულია როგორც `index.html`-ის მთავარ მენიუში (`#mainNav`), ისე `#news` სექციის ბარათზე.
-- **კერძო ავიაცია (`#charter`):** ჩარტერის კოორდინაცია, სახმელეთო ტრანსფერები და მრავალპუნქტიანი მარშრუტები პირდაპირი საკონტაქტო ბლოკით.
-- **ავტორისეული პოსტები / Editor's Travel Selection (`#news`):**
-  - რჩეული პუბლიკაცია: **აღმოსავლეთ აფრიკის დიდი თავგადასავალი (GREAT EXPERIENCE EAST AFRICA)** — კენია • უგანდა • ტანზანია • ზანზიბარი.
-  - ბარათის ღილაკები (**„სრული ტექსტის წაკითხვა“** და **„გვერდზე გაშლა“**) პირდაპირ გადადიან `great-experience-east-africa.html`-ზე.
-  - **„მარშრუტის დაჯავშნა“** ბმული ავტომატურად ავსებს მიმართულებას `#booking` ფორმაში (`applyPresetToBooking()`).
-- **მოთხოვნა და დაჯავშნა (`#booking`):** Cloudflare Worker-ის (`ECOSYSTEM_INTEGRATION.contactEndpoint`), WhatsApp-ისა (`#btnWhatsapp`) და ელფოსტის (`#btnEmail`) ინტეგრაცია ანტი-სპამ honeypot ველით (`#websiteTrap`).
-- **ეკოსისტემა და პარტნიორები:** ბმულები **Chargali Legacy**, **Two Roots Natakhtari**, **Chargali Select** და **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`) გვერდებზე.
+## ტექნიკური მახასიათებლები
 
-## ცვლილებების ისტორია
+- **ორენოვანი ინტერფეისი:** ქართული (`KA`, ნაგულისხმევი) და ინგლისური (`EN`) ენების მყისიერი გადამრთველი.
+- **მოთხოვნის ფორმა და როუტინგი:**
+  - დინამიკური ველები კერძო ავიაციის ჩარტერის არჩევისას (ფრენის მარშრუტი, მგზავრები).
+  - სპამისგან დაცვა (`honeypot` ველი).
+  - გაგზავნის სამი არხი: Cloudflare Worker (`ECOSYSTEM_INTEGRATION.contactEndpoint`), WhatsApp და ელფოსტა.
+- **ადაპტური დიზაინი:** სრულად მორგებულია დესკტოპის, პლანშეტისა და მობილური მოწყობილობების ეკრანებზე.
+- **სტრუქტურა:** სუფთა HTML, CSS და JavaScript — გარე ფრეიმვორკების გარეშე, იდეალურია GitHub Pages-ზე განსათავსებლად.
 
-- `index.html`-ის მთავარ მენიუში (`#mainNav`) დაემატა **„აღმოსავლეთ აფრიკა“ / “East Africa”** ბმული, რომელიც გადადის `great-experience-east-africa.html`-ზე.
-- `#news` (**Editor's Travel Selection**) სექციიდან ამოღებულია მოდალი (`#detailModal`) და გვერდზე გასაშლელი ბლოკი (`#eastAfricaArticleDrawer`); ბარათის **„სრული ტექსტის წაკითხვა“** და **„გვერდზე გაშლა“** ღილაკები გადაკეთდა პირდაპირ ბმულებად (`<a href="great-experience-east-africa.html">`).
-- `UI_STRINGS`-ში (KA / EN) დაემატა `nav_ea` თარგმანი და `EDITORIAL_FEATURES`-ში მიეთითა `url: EAST_AFRICA_PAGE`.
+## კონფიგურაცია
+
+`index.html`-ის `<script>` ბლოკში შეგიძლიათ განაახლოთ:
+
+- `ECOSYSTEM_INTEGRATION.contactEndpoint` — Cloudflare Worker-ის URL ფორმის სერვერული გაგზავნისთვის.
+- `TARGET_EMAIL` — ელფოსტის მისამართი (`tworoots.travel.georgia@gmail.com`).
+- `WA_NUMBER` — WhatsApp ნომერი (`995599426782`).
+- `EDITORIAL_FEATURES` — რედაქციის რჩეული პუბლიკაციების სია.
+
+## ეკოსისტემის პარტნიორები
+
+- [Chargali Legacy](https://chargali-legacy.blogspot.com/?m=1)
+- [Two Roots Natakhtari](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+- [Chargali Select](https://chargalilegacy.github.io/chargali-select/)
+- [Great Times Tours & Travel](https://greattimestravel.co.ke/)
+
+## კონტაქტი
+
+- **WhatsApp / ტელეფონი:** +995 599 42 67 82
+- **ელფოსტა:** tworoots.travel.georgia@gmail.com
