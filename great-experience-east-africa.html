@@ -136,7 +136,6 @@ nav a:hover { color: var(--gold-400); }
   justify-content: center;
 }
 
-/* SECTION 01: HERO */
 .hero {
   position: relative;
   min-height: 86vh;
@@ -224,7 +223,6 @@ section.dark { background: linear-gradient(135deg, var(--emerald-900), var(--eme
 .sec-head p { color: var(--muted); font-size: 15.5px; }
 .dark .sec-head p { color: rgba(255, 255, 255, 0.82); }
 
-/* KENYA 10-DAY TIMELINE */
 .timeline {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -299,7 +297,6 @@ section.dark { background: linear-gradient(135deg, var(--emerald-900), var(--eme
   color: var(--emerald-900);
 }
 
-/* TWO COLUMN INFO CARDS (UGANDA, TANZANIA, ZANZIBAR) */
 .two-col {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -331,7 +328,6 @@ section.dark { background: linear-gradient(135deg, var(--emerald-900), var(--eme
 }
 .info-card p { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
 
-/* PARTNER CARD */
 .partner-card {
   max-width: 820px;
   margin: 0 auto;
@@ -367,7 +363,6 @@ section.dark { background: linear-gradient(135deg, var(--emerald-900), var(--eme
   font-size: 14px;
 }
 
-/* FAQ */
 .faq-list { display: grid; gap: 12px; max-width: 880px; margin: 0 auto; }
 details {
   background: var(--surface);
@@ -379,7 +374,6 @@ details {
 summary { font-weight: 700; color: var(--emerald-900); cursor: pointer; font-size: 15px; }
 details p { margin-top: 10px; color: var(--muted); font-size: 14.5px; }
 
-/* MULTI-STEP INQUIRY FORM */
 .wizard-card {
   max-width: 780px;
   margin: 0 auto;
@@ -558,7 +552,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </header>
 
-<!-- SECTION 01 · HERO -->
 <section class="hero" id="top">
   <div class="hero-inner">
     <span class="section-badge" data-i18n="hero_badge">SECTION 01 · Two Roots Travel Georgia</span>
@@ -576,7 +569,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- SECTION 02 · KENYA EXPERIENCE -->
 <section class="band ivory" id="kenya">
   <div class="container">
     <div class="sec-head">
@@ -609,7 +601,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- SECTION 03 · UGANDA EXPERIENCE -->
 <section class="band sand" id="uganda">
   <div class="container">
     <div class="sec-head">
@@ -644,7 +635,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- SECTION 04 · TANZANIA EXPERIENCE -->
 <section class="band ivory" id="tanzania">
   <div class="container">
     <div class="sec-head">
@@ -678,7 +668,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- SECTION 05 · ZANZIBAR EXTENSION -->
 <section class="band sand" id="zanzibar">
   <div class="container">
     <div class="sec-head">
@@ -708,12 +697,11 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- LOCAL OPERATING PARTNER -->
 <section class="band dark" id="partner">
   <div class="container">
     <div class="sec-head">
-      <small>LOCAL OPERATING PARTNER</small>
-      <h2>LOCAL OPERATING PARTNER</h2>
+      <small data-i18n="pt_small">LOCAL OPERATING PARTNER</small>
+      <h2 data-i18n="pt_h2">LOCAL OPERATING PARTNER</h2>
     </div>
     <div class="partner-card">
       <img
@@ -732,7 +720,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- FAQ -->
 <section class="band ivory" id="faq">
   <div class="container">
     <div class="sec-head">
@@ -753,7 +740,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   </div>
 </section>
 
-<!-- INQUIRY (4-STEP WIZARD) -->
 <section class="band sand" id="inquiry">
   <div class="container">
     <div class="sec-head">
@@ -770,75 +756,71 @@ footer a { color: var(--gold-400); font-weight: 600; }
       <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 
       <div class="step-tabs">
-        <div class="step-tab active" data-tab="1">1. კონტაქტი</div>
-        <div class="step-tab" data-tab="2">2. პერიოდი და სტუმრები</div>
-        <div class="step-tab" data-tab="3">3. მიმართულებები</div>
-        <div class="step-tab" data-tab="4">4. გადამოწმება და გაგზავნა</div>
+        <div class="step-tab active" data-tab="1" data-i18n="tab1">1. კონტაქტი</div>
+        <div class="step-tab" data-tab="2" data-i18n="tab2">2. პერიოდი და სტუმრები</div>
+        <div class="step-tab" data-tab="3" data-i18n="tab3">3. მიმართულებები</div>
+        <div class="step-tab" data-tab="4" data-i18n="tab4">4. გადამოწმება და გაგზავნა</div>
       </div>
 
       <div class="feedback" id="wizFeedback"></div>
 
-      <!-- STEP 1 -->
       <div class="wizard-step active" data-step="1">
         <div class="form-grid">
           <div class="form-group full">
-            <label for="w_name">სახელი და გვარი *</label>
-            <input id="w_name" type="text" placeholder="თქვენი სახელი და გვარი">
+            <label for="w_name" data-i18n="lbl_name">სახელი და გვარი *</label>
+            <input id="w_name" type="text" data-ph="ph_name" placeholder="თქვენი სახელი და გვარი">
           </div>
           <div class="form-group">
-            <label for="w_email">ელფოსტა *</label>
+            <label for="w_email" data-i18n="lbl_email">ელფოსტა *</label>
             <input id="w_email" type="email" placeholder="name@example.com">
           </div>
           <div class="form-group">
-            <label for="w_phone">ტელეფონი / WhatsApp *</label>
+            <label for="w_phone" data-i18n="lbl_phone">ტელეფონი / WhatsApp *</label>
             <input id="w_phone" type="text" placeholder="+995 ...">
           </div>
         </div>
       </div>
 
-      <!-- STEP 2 -->
       <div class="wizard-step" data-step="2">
         <div class="form-grid">
           <div class="form-group">
-            <label for="w_dates">სასურველი პერიოდი / თარიღები</label>
-            <input id="w_dates" type="text" placeholder="მაგ.: ოქტომბერი ან მოქნილი">
+            <label for="w_dates" data-i18n="lbl_dates">სასურველი პერიოდი / თარიღები</label>
+            <input id="w_dates" type="text" data-ph="ph_dates" placeholder="მაგ.: ოქტომბერი ან მოქნილი">
           </div>
           <div class="form-group">
-            <label for="w_guests">სტუმრების რაოდენობა</label>
+            <label for="w_guests" data-i18n="lbl_guests">სტუმრების რაოდენობა</label>
             <input id="w_guests" type="number" min="1" value="2">
           </div>
           <div class="form-group full">
-            <label for="w_notes">დამატებითი სურვილები</label>
-            <textarea id="w_notes" placeholder="სასტუმროს კატეგორია, ტემპი, კითხვები..."></textarea>
+            <label for="w_notes" data-i18n="lbl_notes">დამატებითი სურვილები</label>
+            <textarea id="w_notes" data-ph="ph_notes" placeholder="სასტუმროს კატეგორია, ტემპი, კითხვები..."></textarea>
           </div>
         </div>
       </div>
 
-      <!-- STEP 3 -->
       <div class="wizard-step" data-step="3">
         <div class="check-grid">
-          <label class="check-item"><input type="checkbox" name="dest" value="Kenya" checked> Kenya (Safari &amp; Coast)</label>
-          <label class="check-item"><input type="checkbox" name="dest" value="Uganda"> Uganda (Gorilla &amp; Wildlife)</label>
-          <label class="check-item"><input type="checkbox" name="dest" value="Tanzania"> Tanzania (Safari &amp; Kilimanjaro)</label>
-          <label class="check-item"><input type="checkbox" name="dest" value="Zanzibar"> Zanzibar (Island &amp; Beach)</label>
+          <label class="check-item"><input type="checkbox" name="dest" value="Kenya" checked> <span data-i18n="chk_ke">Kenya (Safari &amp; Coast)</span></label>
+          <label class="check-item"><input type="checkbox" name="dest" value="Uganda"> <span data-i18n="chk_ug">Uganda (Gorilla &amp; Wildlife)</span></label>
+          <label class="check-item"><input type="checkbox" name="dest" value="Tanzania"> <span data-i18n="chk_tz">Tanzania (Safari &amp; Kilimanjaro)</span></label>
+          <label class="check-item"><input type="checkbox" name="dest" value="Zanzibar"> <span data-i18n="chk_zn">Zanzibar (Island &amp; Beach)</span></label>
         </div>
         <label class="check-item" style="margin-top:4px;">
-          <input type="checkbox" id="w_multi"> რამდენიმე მიმართულება ერთად
+          <input type="checkbox" id="w_multi"> <span data-i18n="chk_multi">რამდენიმე მიმართულება ერთად</span>
         </label>
       </div>
 
-      <!-- STEP 4 -->
       <div class="wizard-step" data-step="4">
         <div class="review-box" id="reviewSummary"></div>
         <div class="btn-row">
-          <button type="button" class="btn-wa" id="btnSendWa">WhatsApp-ით გაგზავნა</button>
-          <button type="button" class="btn-em" id="btnSendEm">ელფოსტით გაგზავნა</button>
+          <button type="button" class="btn-wa" id="btnSendWa" data-i18n="send_wa">WhatsApp-ით გაგზავნა</button>
+          <button type="button" class="btn-em" id="btnSendEm" data-i18n="send_em">ელფოსტით გაგზავნა</button>
         </div>
       </div>
 
       <div class="wizard-nav">
-        <button type="button" class="btn-secondary" id="prevBtn" disabled>← უკან</button>
-        <button type="button" class="btn" id="nextBtn">შემდეგი →</button>
+        <button type="button" class="btn-secondary" id="prevBtn" disabled data-i18n="btn_prev">← უკან</button>
+        <button type="button" class="btn" id="nextBtn" data-i18n="btn_next">შემდეგი →</button>
       </div>
 
       <p style="margin-top:20px;font-size:13px;color:var(--muted);text-align:center;">
@@ -849,7 +831,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
 </section>
 
 <footer>
-  © 2026 Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA ·
+  <span data-i18n="footer_copy">© 2026 Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA</span> ·
   <a href="index.html">← index.html</a> ·
   <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">Great Times Tours &amp; Travel</a>
 </footer>
@@ -866,53 +848,291 @@ footer a { color: var(--gold-400); font-weight: 600; }
     navMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navMenu.classList.remove("open")));
   }
 
-  // Language switcher
+  let currentLang = "ka";
+
   const I18N = {
     ka: {
       nav_home: "მთავარი", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
       nav_zanzibar: "Zanzibar", nav_partner: "პარტნიორი", nav_inquiry: "მოთხოვნა",
+      hero_badge: "SECTION 01 · Two Roots Travel Georgia",
       hero_sub: "აღმოსავლეთ აფრიკის დიდი თავგადასავალი",
       hero_lead: "ერთი მოგზაურობა — სამი ქვეყანა და ოთხი განსხვავებული სამყარო.",
-      cta_inquiry: "ინდივიდუალური მოთხოვნა", cta_kenya: "კენიის პროგრამა"
+      hero_desc: "Two Roots Travel Georgia-ს დამოუკიდებელი ტურისტული პროდუქტი, რომელიც აერთიანებს კენიის ძირითად პროგრამას და დამატებით მიმართულებებს უგანდაში, ტანზანიასა და ზანზიბარში.",
+      cta_inquiry: "ინდივიდუალური მოთხოვნა", cta_kenya: "კენიის პროგრამა",
+      ke_p: "მთავარი და ყველაზე დეტალურად წარმოდგენილი პროგრამა. საორიენტაციო ხანგრძლივობა: 10 დღე / 9 ღამე.",
+      d1_t: "თბილისი — ნაირობი", d1_p: "გამგზავრება და ჩასვლა კენიის დედაქალაქში.",
+      d2_t: "ნაირობი — ჟირაფების ცენტრი", d2_p: "ქალაქის გაცნობა და ჟირაფების ცენტრის მონახულება.",
+      d3_t: "ნაკურუს ტბა — ფლამინგოები და ველური ბუნება", d3_p: "რიფტის ხეობის ტბა, ფრინველები და ბუნებრივი ლანდშაფტები.",
+      d4_t: "ნაკურუ — მასაი მარა", d4_p: "გადასვლა სავანის ცნობილ ნაკრძალში.",
+      d5_t: "მასაი მარას საფარი", d5_p: "დღის საფარი ადგილობრივი რეინჯერების თანხლებით.",
+      d6_t: "მასაი მარა — დამატებითი საფარი ან სურვილისამებრ საჰაერო ბურთით ფრენა", d6_p: "სურვილისამებრ დამატებითი საფარი ან საჰაერო ბურთით ფრენა (ხელმისაწვდომობისა და ცალკე დადასტურების პირობით).",
+      d7_t: "დაბრუნება ნაირობიში", d7_p: "გზა უკან დედაქალაქისკენ.",
+      d8_t: "ნაირობი — მომბასა — დიანი", d8_p: "ტრანსფერი ინდოეთის ოკეანის სანაპიროზე.",
+      d9_t: "დიანი — დასვენება და სანაპირო გამოცდილება", d9_p: "თავისუფალი დრო სანაპიროზე.",
+      d10_t: "დაბრუნება", d10_p: "გამგზავრება უკან დაგეგმილი კავშირებით.",
+      op_lbl: "ადგილობრივი ოპერაციული ფოტო",
+      op_title: "Great Times Tours & Travel-ის Safari ავტომობილი (ორიგინალი ფოტო).",
+      op_note: "ეს მარშრუტი საორიენტაციო პროგრამაა. ტრანსპორტი, მგზავრობის დრო, სასტუმროები და სხვა ოპერაციული დეტალები პარტნიორთან დადასტურებას საჭიროებს.",
+      ug_p: "ცალკე ტურისტული პროგრამა უგანდაში.",
+      ug_h3_1: "ძირითადი წერტილები და გამოცდილება",
+      ug_l1: "ენტებე", ug_l2: "კამპალა", ug_l3: "ბვინდის ტყე", ug_l4: "მთის გორილების მონახულება",
+      ug_l5: "შიმპანზეებზე დაკვირვება", ug_l6: "ვიქტორიას ტბა", ug_l7: "ბუნება და ველური ბუნება",
+      ug_note: "მთის გორილების მონახულებისთვის საჭიროა სპეციალური ნებართვა და მისი ხელმისაწვდომობა წინასწარ უნდა დადასტურდეს.",
+      ug_h3_2: "დაგეგმვა და სტატუსი",
+      ug_s1: "უგანდის პროგრამა შეიძლება დაიგეგმოს კენიის მარშრუტთან ერთად ან ცალკე მოთხოვნით.",
+      ug_s2: "დაუდასტურებელი მარშრუტი ან ნებართვა არ წარმოადგენს გარანტირებულ მომსახურებას.",
+      tz_p: "ცალკე ტურისტული პროგრამა ტანზანიაში.",
+      tz_h3_1: "ძირითადი წერტილები და გამოცდილება",
+      tz_l1: "არუშა", tz_l2: "სერენგეტი", tz_l3: "ნგორონგორო", tz_l4: "დარ-ეს-სალამი", tz_l5: "კილიმანჯაროს ხედები", tz_l6: "საფარი და ბუნების გამოცდილება",
+      tz_note: "კილიმანჯაროს ხედებით ტკბობა განსხვავდება მწვერვალზე ასვლისგან. მწვერვალზე ასვლა ცალკე მრავალდღიანი ექსპედიციაა და ცალკე დაგეგმვას მოითხოვს.",
+      tz_h3_2: "კოორდინაცია",
+      tz_s1: "საფარი-მარშრუტები და ლოგისტიკა თანხმდება პარტნიორთან.",
+      tz_s2: "ყველა მომსახურება, განთავსება და ნებართვა ექვემდებარება ინდივიდუალურ დადასტურებას.",
+      zn_p: "ტანზანიის დამატებითი სანაპირო მიმართულება.",
+      zn_h3_1: "კუნძულის გამოცდილება",
+      zn_l1: "თეთრი ქვიშიანი სანაპიროები", zn_l2: "ინდოეთის ოკეანე", zn_l3: "ნავით გასეირნება",
+      zn_l4: "სნორკელინგი", zn_l5: "მზის ჩასვლის კრუიზი", zn_l6: "დასვენება",
+      zn_h3_2: "დამატებითი გაფართოების პირობები",
+      zn_s1: "ზანზიბარი არის დამატებითი ტურისტული გაფართოება და მისი პირობები ცალკე დადასტურებას საჭიროებს.",
+      pt_small: "LOCAL OPERATING PARTNER", pt_h2: "LOCAL OPERATING PARTNER",
+      pt_p1: "ადგილობრივი ოპერაციული პარტნიორი კენიაში, უგანდასა და ტანზანიაში.",
+      pt_p2: "Great Times Tours & Travel უზრუნველყოფს ადგილობრივ საოპერაციო მხარდაჭერას რეგიონში (დამოუკიდებელი კომერციული პარტნიორობა).",
+      faq_h2: "ხშირად დასმული კითხვები",
+      fq1: "რა შედის ტურის პროგრამაში?", fa1: "საორიენტაციო მარშრუტი მოიცავს შერჩეული მიმართულებების მონახულებას; საბოლოო ჩამონათვალი ინდივიდუალურად განისაზღვრება.",
+      fq2: "როგორ ხდება საბოლოო ფასის დადგენა?", fa2: "ფასი განისაზღვრება მგზავრების რაოდენობის, პერიოდის, განთავსების, ტრანსპორტისა და ნებართვების მიხედვით.",
+      fq3: "შესაძლებელია თუ არა მხოლოდ ერთი ქვეყნის არჩევა?", fa3: "დიახ, ფორმაში შეგიძლიათ აირჩიოთ როგორც ერთი მიმართულება, ისე კომბინაცია.",
+      fq4: "შესაძლებელია თუ არა რამდენიმე ქვეყნის გაერთიანება?", fa4: "დიახ, ხელმისაწვდომია „რამდენიმე მიმართულება ერთად“ არჩევანი.",
+      fq5: "როგორ ხდება გორილების ნებართვების დადასტურება?", fa5: "ნებართვების ხელმისაწვდომობა და ღირებულება წინასწარ უნდა გადამოწმდეს და დადასტურდეს.",
+      fq6: "როგორ ხდება სასტუმროებისა და ტრანსპორტის შერჩევა?", fa6: "სასტუმროები და ტრანსპორტი შეირჩევა თქვენი მოთხოვნებისა და პარტნიორის ხელმისაწვდომობის მიხედვით.",
+      fq7: "არის თუ არა ზანზიბარი ცალკე დამატებითი მიმართულება?", fa7: "დიახ, ზანზიბარი წარმოადგენს დამატებით სანაპირო გაფართოებას ცალკე დადასტურებით.",
+      fq8: "როგორ იგზავნება მოთხოვნა?", fa8: "ფორმა აგენერირებს შეტყობინებას და ხსნის თქვენს WhatsApp-ს ან ელფოსტის აპლიკაციას.",
+      in_h2: "საერთო მოთხოვნის ფორმა",
+      in_p: "მრავალეტაპიანი ფორმა მონაცემების გადამოწმებით. მოთხოვნა არ ინახება სერვერზე ან მონაცემთა ბაზაში.",
+      tab1: "1. კონტაქტი", tab2: "2. პერიოდი და სტუმრები", tab3: "3. მიმართულებები", tab4: "4. გადამოწმება და გაგზავნა",
+      lbl_name: "სახელი და გვარი *", ph_name: "თქვენი სახელი და გვარი",
+      lbl_email: "ელფოსტა *", lbl_phone: "ტელეფონი / WhatsApp *",
+      lbl_dates: "სასურველი პერიოდი / თარიღები", ph_dates: "მაგ.: ოქტომბერი ან მოქნილი",
+      lbl_guests: "სტუმრების რაოდენობა", lbl_notes: "დამატებითი სურვილები", ph_notes: "სასტუმროს კატეგორია, ტემპი, კითხვები...",
+      chk_ke: "Kenya (Safari & Coast)", chk_ug: "Uganda (Gorilla & Wildlife)",
+      chk_tz: "Tanzania (Safari & Kilimanjaro)", chk_zn: "Zanzibar (Island & Beach)",
+      chk_multi: "რამდენიმე მიმართულება ერთად",
+      send_wa: "WhatsApp-ით გაგზავნა", send_em: "ელფოსტით გაგზავნა",
+      btn_prev: "← უკან", btn_next: "შემდეგი →",
+      err_req: "გთხოვთ შეავსოთ სავალდებულო ველები: სახელი, ელფოსტა და ტელეფონი / WhatsApp (*).",
+      footer_copy: "© 2026 Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA"
     },
     en: {
       nav_home: "Home", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
       nav_zanzibar: "Zanzibar", nav_partner: "Partner", nav_inquiry: "Inquiry",
+      hero_badge: "SECTION 01 · Two Roots Travel Georgia",
       hero_sub: "Grand East Africa Experience",
       hero_lead: "One journey — three countries and four distinct worlds.",
-      cta_inquiry: "Custom Inquiry", cta_kenya: "Kenya Program"
+      hero_desc: "An independent travel product by Two Roots Travel Georgia combining the core Kenya program with extensions in Uganda, Tanzania, and Zanzibar.",
+      cta_inquiry: "Custom Inquiry", cta_kenya: "Kenya Program",
+      ke_p: "Primary and most detailed program. Indicative duration: 10 days / 9 nights.",
+      d1_t: "Tbilisi — Nairobi", d1_p: "Departure and arrival in Kenya's capital.",
+      d2_t: "Nairobi — Giraffe Centre", d2_p: "City orientation and visit to the Giraffe Centre.",
+      d3_t: "Lake Nakuru — Flamingos & Wildlife", d3_p: "Rift Valley lake, birdlife, and natural landscapes.",
+      d4_t: "Nakuru — Maasai Mara", d4_p: "Transfer to the renowned savanna reserve.",
+      d5_t: "Maasai Mara Safari", d5_p: "Day game drive accompanied by local rangers.",
+      d6_t: "Maasai Mara — Extra Safari or Optional Hot Air Balloon", d6_p: "Optional extra game drive or hot air balloon flight (subject to availability and separate confirmation).",
+      d7_t: "Return to Nairobi", d7_p: "Journey back to the capital.",
+      d8_t: "Nairobi — Mombasa — Diani", d8_p: "Transfer to the Indian Ocean coast.",
+      d9_t: "Diani — Rest & Beach Experience", d9_p: "Free time on the coast.",
+      d10_t: "Return", d10_p: "Departure on scheduled connections.",
+      op_lbl: "LOCAL OPERATIONS PHOTO",
+      op_title: "Great Times Tours & Travel Safari Vehicle (original photo).",
+      op_note: "This itinerary is indicative. Transport, travel times, hotels, and operational details require partner confirmation.",
+      ug_p: "Standalone travel program in Uganda.",
+      ug_h3_1: "Key Stops & Experiences",
+      ug_l1: "Entebbe", ug_l2: "Kampala", ug_l3: "Bwindi Forest", ug_l4: "Mountain Gorilla Trekking",
+      ug_l5: "Chimpanzee Tracking", ug_l6: "Lake Victoria", ug_l7: "Nature & Wildlife",
+      ug_note: "Mountain gorilla trekking requires a special permit and advance availability confirmation.",
+      ug_h3_2: "Planning & Status",
+      ug_s1: "Uganda can be planned together with Kenya or as a standalone request.",
+      ug_s2: "Unconfirmed routes or permits do not constitute a guaranteed service.",
+      tz_p: "Standalone travel program in Tanzania.",
+      tz_h3_1: "Key Stops & Experiences",
+      tz_l1: "Arusha", tz_l2: "Serengeti", tz_l3: "Ngorongoro", tz_l4: "Dar es Salaam", tz_l5: "Kilimanjaro Views", tz_l6: "Safari & Nature Experience",
+      tz_note: "Viewing Kilimanjaro differs from summiting. Climbing the peak is a separate multi-day expedition requiring dedicated planning.",
+      tz_h3_2: "Coordination",
+      tz_s1: "Safari routes and logistics are coordinated with the partner.",
+      tz_s2: "All services, accommodation, and permits are subject to individual confirmation.",
+      zn_p: "Additional coastal extension from Tanzania.",
+      zn_h3_1: "Island Experience",
+      zn_l1: "White Sand Beaches", zn_l2: "Indian Ocean", zn_l3: "Boat Excursions",
+      zn_l4: "Snorkeling", zn_l5: "Sunset Cruise", zn_l6: "Relaxation",
+      zn_h3_2: "Extension Terms",
+      zn_s1: "Zanzibar is an optional travel extension and its terms require separate confirmation.",
+      pt_small: "LOCAL OPERATING PARTNER", pt_h2: "LOCAL OPERATING PARTNER",
+      pt_p1: "Local operating partner in Kenya, Uganda, and Tanzania.",
+      pt_p2: "Great Times Tours & Travel provides local operational support across the region (independent commercial partnership).",
+      faq_h2: "Frequently Asked Questions",
+      fq1: "What is included in the tour program?", fa1: "The indicative itinerary covers visits to selected destinations; the final list is defined individually.",
+      fq2: "How is final pricing determined?", fa2: "Pricing depends on passenger count, dates, accommodation, transport, and permits.",
+      fq3: "Can I select only one country?", fa3: "Yes, you can choose either a single destination or a combination in the form.",
+      fq4: "Can multiple countries be combined?", fa4: "Yes, the 'Multiple destinations together' option is available.",
+      fq5: "How are gorilla permits confirmed?", fa5: "Permit availability and cost must be verified and confirmed in advance.",
+      fq6: "How are hotels and transport selected?", fa6: "Hotels and transport are chosen based on your requests and partner availability.",
+      fq7: "Is Zanzibar a separate add-on destination?", fa7: "Yes, Zanzibar is an optional coastal extension with separate confirmation.",
+      fq8: "How is the inquiry sent?", fa8: "The form generates a message and opens your WhatsApp or email client.",
+      in_h2: "General Inquiry Form",
+      in_p: "Multi-step form with validation. Requests are not stored on a server or database.",
+      tab1: "1. Contact", tab2: "2. Dates & Guests", tab3: "3. Destinations", tab4: "4. Review & Send",
+      lbl_name: "Full Name *", ph_name: "Your full name",
+      lbl_email: "Email *", lbl_phone: "Phone / WhatsApp *",
+      lbl_dates: "Preferred Period / Dates", ph_dates: "e.g. October or flexible",
+      lbl_guests: "Number of Guests", lbl_notes: "Additional Notes", ph_notes: "Hotel category, pace, questions...",
+      chk_ke: "Kenya (Safari & Coast)", chk_ug: "Uganda (Gorilla & Wildlife)",
+      chk_tz: "Tanzania (Safari & Kilimanjaro)", chk_zn: "Zanzibar (Island & Beach)",
+      chk_multi: "Multiple destinations together",
+      send_wa: "Send via WhatsApp", send_em: "Send via Email",
+      btn_prev: "← Back", btn_next: "Next →",
+      err_req: "Please fill in required fields: Name, Email, and Phone / WhatsApp (*).",
+      footer_copy: "© 2026 Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA"
     },
     ru: {
       nav_home: "Главная", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
       nav_zanzibar: "Zanzibar", nav_partner: "Партнёр", nav_inquiry: "Заявка",
+      hero_badge: "SECTION 01 · Two Roots Travel Georgia",
       hero_sub: "Большое путешествие по Восточной Африке",
       hero_lead: "Одно путешествие — три страны и четыре разных мира.",
-      cta_inquiry: "Индивидуальный запрос", cta_kenya: "Программа Кении"
+      hero_desc: "Независимый туристический продукт Two Roots Travel Georgia, объединяющий базовую программу по Кении и дополнительные направления в Уганде, Танзании и на Занзибаре.",
+      cta_inquiry: "Индивидуальный запрос", cta_kenya: "Программа Кении",
+      ke_p: "Основная и наиболее подробная программа. Ориентировочная длительность: 10 дней / 9 ночей.",
+      d1_t: "Тбилиси — Найроби", d1_p: "Вылет и прибытие в столицу Кении.",
+      d2_t: "Найроби — Центр жирафов", d2_p: "Знакомство с городом и посещение Центра жирафов.",
+      d3_t: "Озеро Накуру — фламинго и дикая природа", d3_p: "Озеро Рифтовой долины, птицы и природные ландшафты.",
+      d4_t: "Накуру — Масаи-Мара", d4_p: "Переезд в известный заповедник саванны.",
+      d5_t: "Сафари в Масаи-Мара", d5_p: "Дневное сафари в сопровождении местных рейнджеров.",
+      d6_t: "Масаи-Мара — доп. сафари или полёт на воздушном шаре", d6_p: "Дополнительное сафари или полёт на воздушном шаре по желанию (при наличии мест и отдельном подтверждении).",
+      d7_t: "Возвращение в Найроби", d7_p: "Обратный путь в столицу.",
+      d8_t: "Найроби — Момбаса — Диани", d8_p: "Трансфер к побережью Индийского океана.",
+      d9_t: "Диани — отдых на побережье", d9_p: "Свободное время на океане.",
+      d10_t: "Возвращение", d10_p: "Обратный вылет по согласованным стыковкам.",
+      op_lbl: "ФОТО МЕСТНЫХ ОПЕРАЦИЙ",
+      op_title: "Сафари-автомобиль Great Times Tours & Travel (оригинальное фото).",
+      op_note: "Маршрут является ориентировочным. Транспорт, время в пути, отели и операционные детали требуют подтверждения партнёра.",
+      ug_p: "Отдельная туристическая программа в Уганде.",
+      ug_h3_1: "Ключевые точки и впечатления",
+      ug_l1: "Энтеббе", ug_l2: "Кампала", ug_l3: "Лес Бвинди", ug_l4: "Треккинг к горным гориллам",
+      ug_l5: "Наблюдение за шимпанзе", ug_l6: "Озеро Виктория", ug_l7: "Природа и дикая фауна",
+      ug_note: "Для посещения горных горилл требуется специальное разрешение с предварительным подтверждением наличия.",
+      ug_h3_2: "Планирование и статус",
+      ug_s1: "Программу по Уганде можно совместить с Кенией или запросить отдельно.",
+      ug_s2: "Неподтверждённый маршрут или разрешение не является гарантированной услугой.",
+      tz_p: "Отдельная туристическая программа в Танзании.",
+      tz_h3_1: "Ключевые точки и впечатления",
+      tz_l1: "Аруша", tz_l2: "Серенгети", tz_l3: "Нгоронгоро", tz_l4: "Дар-эс-Салам", tz_l5: "Виды на Килиманджаро", tz_l6: "Сафари и природа",
+      tz_note: "Виды на Килиманджаро отличаются от восхождения. Подъём на вершину — отдельная многодневная экспедиция.",
+      tz_h3_2: "Координация",
+      tz_s1: "Сафари-маршруты и логистика согласуются с партнёром.",
+      tz_s2: "Все услуги, размещение и разрешения подлежат индивидуальному подтверждению.",
+      zn_p: "Дополнительное пляжное направление от Танзании.",
+      zn_h3_1: "Впечатления на острове",
+      zn_l1: "Белоснежные пляжи", zn_l2: "Индийский океан", zn_l3: "Прогулки на лодке",
+      zn_l4: "Снорклинг", zn_l5: "Круиз на закате", zn_l6: "Отдых",
+      zn_h3_2: "Условия расширения",
+      zn_s1: "Занзибар является дополнительным расширением и требует отдельного подтверждения.",
+      pt_small: "LOCAL OPERATING PARTNER", pt_h2: "МЕСТНЫЙ ОПЕРАЦИОННЫЙ ПАРТНЁР",
+      pt_p1: "Местный операционный партнёр в Кении, Уганде и Танзании.",
+      pt_p2: "Great Times Tours & Travel обеспечивает местную операционную поддержку в регионе (независимое коммерческое партнёрство).",
+      faq_h2: "Частые вопросы",
+      fq1: "Что входит в программу тура?", fa1: "Ориентировочный маршрут включает посещение выбранных направлений; финальный состав уточняется индивидуально.",
+      fq2: "Как формируется итоговая стоимость?", fa2: "Стоимость зависит от числа гостей, периода, размещения, транспорта и разрешений.",
+      fq3: "Можно ли выбрать только одну страну?", fa3: "Да, в форме доступно как одно направление, так и комбинация.",
+      fq4: "Можно ли объединить несколько стран?", fa4: "Да, доступен вариант «Несколько направлений вместе».",
+      fq5: "Как подтверждаются разрешения на горилл?", fa5: "Наличие и стоимость разрешений проверяются и подтверждаются заранее.",
+      fq6: "Как подбираются отели и транспорт?", fa6: "Отели и транспорт подбираются под ваши запросы и наличие у партнёра.",
+      fq7: "Является ли Занзибар отдельным расширением?", fa7: "Да, Занзибар — дополнительное прибрежное расширение с отдельным подтверждением.",
+      fq8: "Как отправляется заявка?", fa8: "Форма формирует сообщение и открывает WhatsApp или почтовый клиент.",
+      in_h2: "Общая форма заявки",
+      in_p: "Многошаговая форма с проверкой данных. Заявка не сохраняется на сервере или в базе данных.",
+      tab1: "1. Контакты", tab2: "2. Период и гости", tab3: "3. Направления", tab4: "4. Проверка и отправка",
+      lbl_name: "Имя и фамилия *", ph_name: "Ваше имя и фамилия",
+      lbl_email: "Email *", lbl_phone: "Телефон / WhatsApp *",
+      lbl_dates: "Желаемый период / даты", ph_dates: "Напр.: октябрь или гибко",
+      lbl_guests: "Количество гостей", lbl_notes: "Дополнительные пожелания", ph_notes: "Категория отелей, темп, вопросы...",
+      chk_ke: "Kenya (Safari & Coast)", chk_ug: "Uganda (Gorilla & Wildlife)",
+      chk_tz: "Tanzania (Safari & Kilimanjaro)", chk_zn: "Zanzibar (Island & Beach)",
+      chk_multi: "Несколько направлений вместе",
+      send_wa: "Отправить в WhatsApp", send_em: "Отправить по Email",
+      btn_prev: "← Назад", btn_next: "Далее →",
+      err_req: "Пожалуйста, заполните обязательные поля: Имя, Email и Телефон / WhatsApp (*).",
+      footer_copy: "© 2026 Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA"
     },
     ar: {
       nav_home: "الرئيسية", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
       nav_zanzibar: "Zanzibar", nav_partner: "الشريك", nav_inquiry: "طلب",
+      hero_badge: "SECTION 01 · Two Roots Travel Georgia",
       hero_sub: "رحلة شرق أفريقيا الكبرى",
       hero_lead: "رحلة واحدة — ثلاث دول وأربعة عوالم مختلفة.",
-      cta_inquiry: "طلب خاص", cta_kenya: "برنامج كينيا"
+      hero_desc: "منتج سياحي مستقل من Two Roots Travel Georgia يجمع بين برنامج كينيا الأساسي ووجهات إضافية في أوغندا وتنزانيا وزنجبار.",
+      cta_inquiry: "طلب مخصص", cta_kenya: "برنامج كينيا",
+      ke_p: "البرنامج الرئيسي والأكثر تفصيلاً. المدة الاسترشادية: 10 أيام / 9 ليالٍ.",
+      d1_t: "تبليسي — نيروبي", d1_p: "المغادرة والوصول إلى عاصمة كينيا.",
+      d2_t: "نيروبي — مركز الزرافات", d2_p: "التعرف على المدينة وزيارة مركز الزرافات.",
+      d3_t: "بحيرة ناكورو — الفلامنغو والحياة البرية", d3_p: "بحيرة الوادي المتصدع والطيور والمناظر الطبيعية.",
+      d4_t: "ناكورو — ماساي مارا", d4_p: "الانتقال إلى محمية السافانا الشهيرة.",
+      d5_t: "سفاري ماساي مارا", d5_p: "رحلة سفاري نهارية برفقة الحراس المحليين.",
+      d6_t: "ماساي مارا — سفاري إضافي أو منطاد اختياري", d6_p: "رحلة سفاري إضافية أو تحليق بالمنطاد حسب الرغبة (رهن بالتوافر والتأكيد المستقل).",
+      d7_t: "العودة إلى نيروبي", d7_p: "العودة إلى العاصمة.",
+      d8_t: "نيروبي — مومباسا — دياني", d8_p: "الانتقال إلى ساحل المحيط الهندي.",
+      d9_t: "دياني — استجمام وشاطئ", d9_p: "وقت حر على الساحل.",
+      d10_t: "العودة", d10_p: "المغادرة عبر الرحلات المجدولة.",
+      op_lbl: "صورة تشغيلية محلية",
+      op_title: "مركبة السفاري التابعة لـ Great Times Tours & Travel (صورة أصلية).",
+      op_note: "هذا المسار استرشادي؛ وتحتاج وسائل النقل وأوقات السفر والفنادق والتفاصيل التشغيلية إلى تأكيد الشريك.",
+      ug_p: "برنامج سياحي مستقل في أوغندا.",
+      ug_h3_1: "المحطات والتجارب الرئيسية",
+      ug_l1: "عنتيبي", ug_l2: "كمبالا", ug_l3: "غابة بويندي", ug_l4: "مشاهدة غوريلا الجبال",
+      ug_l5: "تتبع الشمبانزي", ug_l6: "بحيرة فيكتوريا", ug_l7: "الطبيعة والحياة البرية",
+      ug_note: "تتطلب زيارة غوريلا الجبال تصريحاً خاصاً وتأكيد التوافر مسبقاً.",
+      ug_h3_2: "التخطيط والحالة",
+      ug_s1: "يمكن تنسيق برنامج أوغندا مع كينيا أو كطلب مستقل.",
+      ug_s2: "المسار أو التصريح غير المؤكد لا يُعد خدمة مضمونة.",
+      tz_p: "برنامج سياحي مستقل في تنزانيا.",
+      tz_h3_1: "المحطات والتجارب الرئيسية",
+      tz_l1: "أروشا", tz_l2: "سيرينغيتي", tz_l3: "نغورونغورو", tz_l4: "دار السلام", tz_l5: "إطلالات كليمنجارو", tz_l6: "السفاري والطبيعة",
+      tz_note: "الاستمتاع بإطلالات كليمنجارو يختلف عن تسلق القمة؛ فالتسلق رحلة متعددة الأيام تتطلب تخطيطاً مستقلاً.",
+      tz_h3_2: "التنسيق",
+      tz_s1: "يتم تنسيق مسارات السفاري واللوجستيات مع الشريك.",
+      tz_s2: "جميع الخدمات والإقامة والتصاريح تخضع للتأكيد الفردي.",
+      zn_p: "امتداد ساحلي إضافي من تنزانيا.",
+      zn_h3_1: "تجربة الجزيرة",
+      zn_l1: "شواطئ الرمال البيضاء", zn_l2: "المحيط الهندي", zn_l3: "رحلات القوارب",
+      zn_l4: "الغطس السطحي", zn_l5: "رحلة الغروب", zn_l6: "الاسترخاء",
+      zn_h3_2: "شروط الامتداد الإضافي",
+      zn_s1: "زنجبار امتداد سياحي إضافي وتخضع شروطه لتأكيد مستقل.",
+      pt_small: "LOCAL OPERATING PARTNER", pt_h2: "الشريك التشغيلي المحلي",
+      pt_p1: "الشريك التشغيلي المحلي في كينيا وأوغندا وتنزانيا.",
+      pt_p2: "توفر Great Times Tours & Travel الدعم التشغيلي المحلي في المنطقة (شراكة تجارية مستقلة).",
+      faq_h2: "الأسئلة الشائعة",
+      fq1: "ماذا يشمل برنامج الرحلة؟", fa1: "يشمل المسار الاسترشادي زيارة الوجهات المختارة؛ وتُحدد القائمة النهائية بشكل فردي.",
+      fq2: "كيف يتم تحديد السعر النهائي؟", fa2: "يُحدد السعر حسب عدد المسافرين والفترة والإقامة والنقل والتصاريح.",
+      fq3: "هل يمكن اختيار دولة واحدة فقط؟", fa3: "نعم، يمكنك اختيار وجهة واحدة أو مجموعة وجهات في النموذج.",
+      fq4: "هل يمكن دمج عدة دول؟", fa4: "نعم، يتوفر خيار «عدة وجهات معاً».",
+      fq5: "كيف يتم تأكيد تصاريح الغوريلا؟", fa5: "يجب التحقق من توافر التصاريح وتكلفتها وتأكيدها مسبقاً.",
+      fq6: "كيف يتم اختيار الفنادق والنقل؟", fa6: "يتم اختيار الفنادق والنقل وفق متطلباتك وتوافر الشريك.",
+      fq7: "هل زنجبار وجهة إضافية مستقلة؟", fa7: "نعم، زنجبار امتداد ساحلي إضافي بتأكيد مستقل.",
+      fq8: "كيف يتم إرسال الطلب؟", fa8: "يولّد النموذج رسالة ويفتح تطبيق واتساب أو البريد الإلكتروني.",
+      in_h2: "نموذج الطلب العام",
+      in_p: "نموذج متعدد الخطوات مع التحقق من البيانات. لا يتم حفظ الطلب على خادم أو قاعدة بيانات.",
+      tab1: "1. التواصل", tab2: "2. الفترة والضيوف", tab3: "3. الوجهات", tab4: "4. المراجعة والإرسال",
+      lbl_name: "الاسم الكامل *", ph_name: "الاسم الكامل",
+      lbl_email: "البريد الإلكتروني *", lbl_phone: "الهاتف / واتساب *",
+      lbl_dates: "الفترة أو التواريخ المفضلة", ph_dates: "مثال: أكتوبر أو مرن",
+      lbl_guests: "عدد الضيوف", lbl_notes: "ملاحظات إضافية", ph_notes: "فئة الفندق، الإيقاع، الأسئلة...",
+      chk_ke: "Kenya (Safari & Coast)", chk_ug: "Uganda (Gorilla & Wildlife)",
+      chk_tz: "Tanzania (Safari & Kilimanjaro)", chk_zn: "Zanzibar (Island & Beach)",
+      chk_multi: "عدة وجهات معاً",
+      send_wa: "إرسال عبر واتساب", send_em: "إرسال عبر البريد",
+      btn_prev: "→ السابق", btn_next: "التالي ←",
+      err_req: "يرجى تعبئة الحقول الإلزامية: الاسم، البريد الإلكتروني، والهاتف / واتساب (*).",
+      footer_copy: "© 2026 Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA"
     }
   };
 
-  document.querySelectorAll(".lang-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const lang = btn.dataset.lang;
-      document.documentElement.lang = lang;
-      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b === btn));
-      const dict = I18N[lang] || I18N.ka;
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        const k = el.dataset.i18n;
-        if (dict[k]) el.textContent = dict[k];
-      });
-    });
-  });
-
-  // 4-step wizard
   let currentStep = 1;
   const totalSteps = 4;
   const steps = document.querySelectorAll(".wizard-step");
@@ -926,6 +1146,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
   const reviewSummary = document.getElementById("reviewSummary");
 
   function collectSummary() {
+    const dict = I18N[currentLang] || I18N.ka;
     const name = document.getElementById("w_name").value.trim();
     const email = document.getElementById("w_email").value.trim();
     const phone = document.getElementById("w_phone").value.trim();
@@ -933,18 +1154,25 @@ footer a { color: var(--gold-400); font-weight: 600; }
     const guests = document.getElementById("w_guests").value.trim();
     const notes = document.getElementById("w_notes").value.trim();
     const dests = Array.from(document.querySelectorAll('input[name="dest"]:checked')).map(i => i.value);
-    const multi = document.getElementById("w_multi").checked ? "დიახ (რამდენიმე მიმართულება ერთად)" : "არა";
+    const multiChecked = document.getElementById("w_multi").checked;
+
+    const labels = {
+      ka: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "სახელი", email: "ელფოსტა", phone: "ტელეფონი / WhatsApp", dates: "პერიოდი", guests: "სტუმრები", dest: "მიმართულებები", none: "არ არის არჩეული", multi: "კომბინირებული ტური", yes: "დიახ", no: "არა", notes: "შენიშვნა" },
+      en: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "Name", email: "Email", phone: "Phone / WhatsApp", dates: "Dates", guests: "Guests", dest: "Destinations", none: "None selected", multi: "Combined tour", yes: "Yes", no: "No", notes: "Notes" },
+      ru: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "Имя", email: "Email", phone: "Телефон / WhatsApp", dates: "Период", guests: "Гости", dest: "Направления", none: "Не выбрано", multi: "Комбинированный тур", yes: "Да", no: "Нет", notes: "Примечание" },
+      ar: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "الاسم", email: "البريد الإلكتروني", phone: "الهاتف / واتساب", dates: "الفترة", guests: "الضيوف", dest: "الوجهات", none: "لم يتم الاختيار", multi: "رحلة مدمجة", yes: "نعم", no: "لا", notes: "ملاحظات" }
+    }[currentLang] || {};
 
     return [
-      "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA",
-      `სახელი: ${name}`,
-      `ელფოსტა: ${email}`,
-      `ტელეფონი / WhatsApp: ${phone}`,
-      dates ? `პერიოდი: ${dates}` : "",
-      guests ? `სტუმრები: ${guests}` : "",
-      `მიმართულებები: ${dests.length ? dests.join(", ") : "არ არის არჩეული"}`,
-      `კომბინირებული ტური: ${multi}`,
-      notes ? `შენიშვნა: ${notes}` : ""
+      labels.title,
+      `${labels.name}: ${name}`,
+      `${labels.email}: ${email}`,
+      `${labels.phone}: ${phone}`,
+      dates ? `${labels.dates}: ${dates}` : "",
+      guests ? `${labels.guests}: ${guests}` : "",
+      `${labels.dest}: ${dests.length ? dests.join(", ") : labels.none}`,
+      `${labels.multi}: ${multiChecked ? labels.yes : labels.no}`,
+      notes ? `${labels.notes}: ${notes}` : ""
     ].filter(Boolean).join("\n");
   }
 
@@ -962,6 +1190,28 @@ footer a { color: var(--gold-400); font-weight: 600; }
     }
   }
 
+  function applyLang(lang) {
+    currentLang = I18N[lang] ? lang : "ka";
+    const dict = I18N[currentLang];
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const k = el.dataset.i18n;
+      if (dict[k] !== undefined) el.textContent = dict[k];
+    });
+    document.querySelectorAll("[data-ph]").forEach(el => {
+      const k = el.dataset.ph;
+      if (dict[k] !== undefined) el.placeholder = dict[k];
+    });
+    if (currentStep === 4) {
+      reviewSummary.textContent = collectSummary();
+    }
+  }
+
+  document.querySelectorAll(".lang-btn").forEach(btn => btn.addEventListener("click", () => applyLang(btn.dataset.lang)));
+  applyLang("ka");
+
   prevBtn.addEventListener("click", () => {
     wizFeedback.className = "feedback";
     if (currentStep > 1) { currentStep--; renderStep(); }
@@ -974,7 +1224,8 @@ footer a { color: var(--gold-400); font-weight: 600; }
       const e = document.getElementById("w_email").value.trim();
       const p = document.getElementById("w_phone").value.trim();
       if (!n || !e || !p) {
-        wizFeedback.textContent = "გთხოვთ შეავსოთ სავალდებულო ველები: სახელი, ელფოსტა და ტელეფონი / WhatsApp (*).";
+        const dict = I18N[currentLang] || I18N.ka;
+        wizFeedback.textContent = dict.err_req;
         wizFeedback.className = "feedback show err";
         return;
       }
