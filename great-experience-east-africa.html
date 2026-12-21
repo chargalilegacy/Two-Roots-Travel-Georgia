@@ -1146,7 +1146,6 @@ footer a { color: var(--gold-400); font-weight: 600; }
   const reviewSummary = document.getElementById("reviewSummary");
 
   function collectSummary() {
-    const dict = I18N[currentLang] || I18N.ka;
     const name = document.getElementById("w_name").value.trim();
     const email = document.getElementById("w_email").value.trim();
     const phone = document.getElementById("w_phone").value.trim();
@@ -1161,7 +1160,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
       en: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "Name", email: "Email", phone: "Phone / WhatsApp", dates: "Dates", guests: "Guests", dest: "Destinations", none: "None selected", multi: "Combined tour", yes: "Yes", no: "No", notes: "Notes" },
       ru: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "Имя", email: "Email", phone: "Телефон / WhatsApp", dates: "Период", guests: "Гости", dest: "Направления", none: "Не выбрано", multi: "Комбинированный тур", yes: "Да", no: "Нет", notes: "Примечание" },
       ar: { title: "Two Roots Travel Georgia — GREAT EXPERIENCE EAST AFRICA", name: "الاسم", email: "البريد الإلكتروني", phone: "الهاتف / واتساب", dates: "الفترة", guests: "الضيوف", dest: "الوجهات", none: "لم يتم الاختيار", multi: "رحلة مدمجة", yes: "نعم", no: "لا", notes: "ملاحظات" }
-    }[currentLang] || {};
+    }[currentLang];
 
     return [
       labels.title,
@@ -1198,11 +1197,11 @@ footer a { color: var(--gold-400); font-weight: 600; }
     document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === currentLang));
     document.querySelectorAll("[data-i18n]").forEach(el => {
       const k = el.dataset.i18n;
-      if (dict[k] !== undefined) el.textContent = dict[k];
+      if (Object.prototype.hasOwnProperty.call(dict, k)) el.textContent = dict[k];
     });
     document.querySelectorAll("[data-ph]").forEach(el => {
       const k = el.dataset.ph;
-      if (dict[k] !== undefined) el.placeholder = dict[k];
+      if (Object.prototype.hasOwnProperty.call(dict, k)) el.placeholder = dict[k];
     });
     if (currentStep === 4) {
       reviewSummary.textContent = collectSummary();
@@ -1224,8 +1223,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
       const e = document.getElementById("w_email").value.trim();
       const p = document.getElementById("w_phone").value.trim();
       if (!n || !e || !p) {
-        const dict = I18N[currentLang] || I18N.ka;
-        wizFeedback.textContent = dict.err_req;
+        wizFeedback.textContent = (I18N[currentLang] || I18N.ka).err_req;
         wizFeedback.className = "feedback show err";
         return;
       }
