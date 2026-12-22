@@ -830,7 +830,8 @@ section {
   background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
 }
 
-.destination-media img {
+.destination-media img,
+.destination-media video {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1136,7 +1137,6 @@ section {
   color: var(--muted);
 }
 
-/* Editorial Travel Selection (#news) */
 .news-section {
   background: radial-gradient(circle at 15% 15%, var(--emerald-800), var(--emerald-950));
   color: #ffffff;
@@ -1924,7 +1924,9 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
-          <img src="file_0000000077b482118434acc202ad1e5d.png" alt="Kenya">
+          <video controls playsinline preload="metadata" poster="file_0000000077b482118434acc202ad1e5d.png">
+            <source src="Greattimes-Travel_20261222_3.mp4" type="video/mp4">
+          </video>
         </div>
         <div class="destination-body">
           <div>
