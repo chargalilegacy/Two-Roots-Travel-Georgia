@@ -260,6 +260,20 @@
     .card li { margin-bottom: 0.45rem; }
 
     /* Partner Section */
+    .partner-video-wrap {
+      margin-bottom: 1.5rem;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--tr-border);
+      background: var(--tr-navy);
+    }
+    .partner-video {
+      width: 100%;
+      max-height: 460px;
+      display: block;
+      object-fit: cover;
+      background: var(--tr-navy);
+    }
     .partner-box {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -411,11 +425,16 @@
   <section class="section section-dark" id="partner">
     <div class="section-inner">
       <h2 class="section-title" data-i18n="partnerTitle">ადგილობრივი საოპერაციო პარტნიორი</h2>
+      <div class="partner-video-wrap">
+        <video class="partner-video" controls playsinline preload="metadata" poster="IMG-20260624-WA0010.jpg">
+          <source src="Greattimes-Travel_20261223_3.mp4" type="video/mp4" />
+        </video>
+      </div>
       <div class="partner-box">
         <div>
           <h3 style="margin-bottom:0.6rem; color:var(--tr-gold-soft);">Great Times Tours &amp; Travel</h3>
           <p data-i18n="partnerDesc">
-            Great Times Tours &amp; Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში (და არა Two Roots Travel Georgia-ს მფლობელს). ოპერაციები, ტრანსფერები და შიდა მარშრუტები თანხმდება პარტნიორთან დაკავშირების შემდეგ.
+            Great Times Tours &amp; Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში. ოპერაციები, ტრანსფერები და შიდა მარშრუტები თანხმდება პარტნიორთან დაკავშირების შემდეგ.
           </p>
           <p style="margin-top:1rem;">
             <a class="btn btn-gold" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">greattimestravel.co.ke ↗</a>
@@ -498,7 +517,7 @@
         pkgSeason: 'საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე',
         priceDisclaimer: 'მითითებული თანხები არის წინასწარი დაგეგმვის საორიენტაციო დიაპაზონი და არა გარანტირებული შეთავაზება.',
         partnerTitle: 'ადგილობრივი საოპერაციო პარტნიორი',
-        partnerDesc: 'Great Times Tours & Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში (და არა Two Roots Travel Georgia-ს მფლობელს).',
+        partnerDesc: 'Great Times Tours & Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში. ოპერაციები, ტრანსფერები და შიდა მარშრუტები თანხმდება პარტნიორთან დაკავშირების შემდეგ.',
         inqTitle: 'მოთხოვნა და კონტაქტი',
         lblPkg: 'პაკეტი',
         lblDates: 'სასურველი თარიღები',
@@ -529,7 +548,7 @@
         pkgSeason: 'Final pricing depends on season, accommodation, and confirmed operator quotation',
         priceDisclaimer: 'Indicative working ranges are for planning only and are not guaranteed offers.',
         partnerTitle: 'Local Operating Partner',
-        partnerDesc: 'Great Times Tours & Travel serves as the local operating partner in Kenya (not the owner of Two Roots Travel Georgia).',
+        partnerDesc: 'Great Times Tours & Travel serves as the local operating partner in Kenya.',
         inqTitle: 'Inquiry & Contact',
         lblPkg: 'Package',
         lblDates: 'Preferred Travel Dates',
@@ -560,7 +579,7 @@
         pkgSeason: 'Итоговая цена зависит от сезона, размещения и подтверждённой котировки оператора',
         priceDisclaimer: 'Указанные диапазоны носят предварительный характер и не являются гарантированным предложением.',
         partnerTitle: 'Местный операционный партнёр',
-        partnerDesc: 'Great Times Tours & Travel выступает местным операционным партнёром в Кении (а не владельцем Two Roots Travel Georgia).',
+        partnerDesc: 'Great Times Tours & Travel выступает местным операционным партнёром в Кении.',
         inqTitle: 'Запрос и контакты',
         lblPkg: 'Пакет',
         lblDates: 'Предпочитаемые даты',
@@ -591,7 +610,7 @@
         pkgSeason: 'يعتمد السعر النهائي على الموسم ومكان الإقامة وعرض السعر المؤكد',
         priceDisclaimer: 'الأسعار التقديرية هي لأغراض التخطيط فقط وليست عروضاً مضمونة.',
         partnerTitle: 'الشريك التشغيلي المحلي',
-        partnerDesc: 'تعمل Great Times Tours & Travel كشريك تشغيلي محلي في كينيا وليست مالكاً لـ Two Roots Travel Georgia.',
+        partnerDesc: 'تعمل Great Times Tours & Travel كشريك تشغيلي محلي في كينيا.',
         inqTitle: 'الاستفسار والتواصل',
         lblPkg: 'الباقة',
         lblDates: 'تواريخ السفر المفضلة',
