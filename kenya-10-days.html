@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ka" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KENYA — SAFARI &amp; OCEAN EXPERIENCE | Two Roots Travel Georgia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --tr-green: #0f2a22;
+      --tr-green-light: #183d32;
+      --tr-navy: #101d2c;
+      --tr-gold: #c9a24b;
+      --tr-gold-soft: #e2c57e;
+      --tr-cream: #f7f5f0;
+      --tr-white: #ffffff;
+      --tr-text: #1f2926;
+      --tr-muted: #5a6561;
+      --tr-border: rgba(201, 162, 75, 0.28);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans Georgian', 'Inter', sans-serif;
+      background: var(--tr-cream);
+      color: var(--tr-text);
+      line-height: 1.65;
+    }
+
+    /* Header & Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(16, 29, 44, 0.96);
+      border-bottom: 1px solid var(--tr-border);
+      backdrop-filter: blur(8px);
+    }
+    .nav-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      color: var(--tr-white);
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .brand span { color: var(--tr-gold); }
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .back-link {
+      color: var(--tr-gold-soft);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--tr-border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+    .back-link:hover { background: rgba(201, 162, 75, 0.15); }
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 4px;
+      padding: 2px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: #d6dce0;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.35rem 0.6rem;
+      cursor: pointer;
+      border-radius: 3px;
+    }
+    .lang-btn.active {
+      background: var(--tr-gold);
+      color: var(--tr-navy);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 76vh;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(135deg, rgba(15, 42, 34, 0.86), rgba(16, 29, 44, 0.78)),
+        url('https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      color: var(--tr-white);
+      padding: 4.5rem 1.25rem;
+    }
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .eyebrow {
+      color: var(--tr-gold-soft);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      line-height: 1.1;
+      margin-bottom: 0.75rem;
+    }
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: #e4ebe8;
+      margin-bottom: 2rem;
+      max-width: 680px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.85rem 1.5rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold { background: var(--tr-gold); color: var(--tr-navy); }
+    .btn-outline { border-color: var(--tr-gold-soft); color: var(--tr-white); background: transparent; }
+
+    /* Sections */
+    .section {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem;
+    }
+    .section-dark {
+      background: var(--tr-green);
+      color: var(--tr-white);
+      max-width: 100%;
+    }
+    .section-dark .section-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.1rem;
+      color: var(--tr-green);
+      margin-bottom: 0.5rem;
+    }
+    .section-dark .section-title { color: var(--tr-gold-soft); }
+    .section-lead {
+      color: var(--tr-muted);
+      margin-bottom: 2rem;
+      max-width: 780px;
+    }
+    .section-dark .section-lead { color: #d5e2dc; }
+
+    /* Itinerary Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--tr-white);
+      border-radius: 8px;
+      border: 1px solid #e2ddd0;
+      box-shadow: 0 8px 24px rgba(16, 29, 44, 0.05);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+    }
+    th, td {
+      padding: 1rem 1.2rem;
+      text-align: start;
+      border-bottom: 1px solid #ece8de;
+    }
+    th {
+      background: var(--tr-navy);
+      color: var(--tr-gold-soft);
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    td:first-child {
+      font-weight: 700;
+      color: var(--tr-green);
+      width: 90px;
+    }
+    .notice-box {
+      margin-top: 1.25rem;
+      padding: 1rem 1.25rem;
+      background: #efeadd;
+      border-inline-start: 4px solid var(--tr-gold);
+      font-size: 0.92rem;
+      color: var(--tr-navy);
+      border-radius: 4px;
+    }
+
+    /* Package Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--tr-white);
+      border: 1px solid var(--tr-border);
+      border-radius: 8px;
+      padding: 2rem;
+      box-shadow: 0 10px 28px rgba(15, 42, 34, 0.06);
+    }
+    .card.signature {
+      background: var(--tr-navy);
+      color: var(--tr-white);
+      border-color: var(--tr-gold);
+    }
+    .card h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      margin-bottom: 0.4rem;
+    }
+    .price {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--tr-gold);
+      margin: 0.75rem 0 1rem;
+    }
+    .card ul {
+      padding-inline-start: 1.2rem;
+      font-size: 0.94rem;
+    }
+    .card li { margin-bottom: 0.45rem; }
+
+    /* Partner Section */
+    .partner-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      align-items: center;
+      background: var(--tr-green-light);
+      padding: 2rem;
+      border-radius: 8px;
+      border: 1px solid var(--tr-border);
+    }
+    .partner-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    /* Inquiry Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--tr-navy);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid #cfc9ba;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--tr-white);
+    }
+    .full-width { grid-column: 1 / -1; }
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+      font-weight: 600;
+    }
+    .contact-bar a { color: var(--tr-green); text-decoration: none; }
+
+    /* Footer */
+    footer {
+      background: var(--tr-navy);
+      color: #c8d2d8;
+      text-align: center;
+      padding: 2rem 1.25rem;
+      font-size: 0.88rem;
+      border-top: 1px solid var(--tr-border);
+    }
+    footer a { color: var(--tr-gold-soft); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">TWO ROOTS <span>TRAVEL GEORGIA</span></a>
+      <div class="nav-actions">
+        <a class="back-link" href="great-experience-east-africa.html" data-i18n="returnLink">← DISCOVER THE GREATER EAST AFRICA EXPERIENCE</a>
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="ka">KA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="ar">AR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow" data-i18n="eyebrow">TWO ROOTS SIGNATURE KENYA</p>
+      <h1 data-i18n="heroTitle">KENYA — SAFARI &amp; OCEAN EXPERIENCE</h1>
+      <p class="hero-subtitle" data-i18n="heroSubtitle">10 დღე / 9 ღამე — Two Roots Signature Kenya. საფარი, კილიმანჯაროს ხედები და ინდოეთის ოკეანის სანაპირო ქართველი მოგზაურებისთვის.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#inquiry" data-i18n="ctaInquiry">მოითხოვეთ ინდივიდუალური შეთავაზება</a>
+        <a class="btn btn-outline" href="#itinerary" data-i18n="ctaProgram">იხილეთ 10-დღიანი პროგრამა</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="itinerary">
+    <h2 class="section-title" data-i18n="itinTitle">შემოთავაზებული 10-დღიანი პროგრამა</h2>
+    <p class="section-lead" data-i18n="itinLead">მარშრუტი აერთიანებს კენიის გამორჩეულ ეროვნულ პარკებსა და დიანის ოკეანის სანაპიროს.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="thDay">დღე</th>
+            <th data-i18n="thProg">პროგრამა</th>
+          </tr>
+        </thead>
+        <tbody id="itinerary-body">
+          <tr><td>1</td><td>Tbilisi – Nairobi, arrival and accommodation</td></tr>
+          <tr><td>2</td><td>Nairobi – Maasai Mara</td></tr>
+          <tr><td>3</td><td>Maasai Mara safari</td></tr>
+          <tr><td>4</td><td>Maasai Mara – Lake Nakuru</td></tr>
+          <tr><td>5</td><td>Lake Nakuru – Lake Naivasha</td></tr>
+          <tr><td>6</td><td>Naivasha – Amboseli</td></tr>
+          <tr><td>7</td><td>Amboseli safari, Kilimanjaro views</td></tr>
+          <tr><td>8</td><td>Amboseli – Diani Beach</td></tr>
+          <tr><td>9</td><td>Diani Beach, optional marine excursion</td></tr>
+          <tr><td>10</td><td>Diani – Nairobi – Tbilisi</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="notice-box" data-i18n="operatorNotice">
+      ეს არის შემოთავაზებული მარშრუტი. ტრანსფერები, შიდა ფრენები და სატრანსპორტო ლოგისტიკა საჭიროებს დადასტურებას ადგილობრივი ოპერატორის მიერ.
+    </div>
+  </section>
+
+  <section class="section" id="packages">
+    <h2 class="section-title" data-i18n="pkgTitle">განთავსების კატეგორიები</h2>
+    <p class="section-lead" data-i18n="pkgLead">წინასწარი საორიენტაციო დიაპაზონები — არ წარმოადგენს მომწოდებლის დადასტურებულ საბოლოო ფასს.</p>
+    <div class="grid-2">
+      <article class="card">
+        <h3>COMFORT</h3>
+        <div class="price">USD 2,700–3,500</div>
+        <ul>
+          <li data-i18n="pkgPerPerson">1 ადამიანზე (ორადგილიანი განთავსებისას)</li>
+          <li data-i18n="pkgNoFlights">საერთაშორისო ფრენები არ შედის</li>
+          <li data-i18n="pkgSeason">საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე</li>
+        </ul>
+      </article>
+      <article class="card signature">
+        <h3>SIGNATURE</h3>
+        <div class="price">USD 4,500–6,000</div>
+        <ul>
+          <li data-i18n="pkgPerPerson">1 ადამიანზე (ორადგილიანი განთავსებისას)</li>
+          <li data-i18n="pkgNoFlights">საერთაშორისო ფრენები არ შედის</li>
+          <li data-i18n="pkgSeason">საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე</li>
+        </ul>
+      </article>
+    </div>
+    <div class="notice-box" data-i18n="priceDisclaimer">
+      მითითებული თანხები არის წინასწარი დაგეგმვის საორიენტაციო დიაპაზონი და არა გარანტირებული შეთავაზება.
+    </div>
+  </section>
+
+  <section class="section section-dark" id="partner">
+    <div class="section-inner">
+      <h2 class="section-title" data-i18n="partnerTitle">ადგილობრივი საოპერაციო პარტნიორი</h2>
+      <div class="partner-box">
+        <div>
+          <h3 style="margin-bottom:0.6rem; color:var(--tr-gold-soft);">Great Times Tours &amp; Travel</h3>
+          <p data-i18n="partnerDesc">
+            Great Times Tours &amp; Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში (და არა Two Roots Travel Georgia-ს მფლობელს). ოპერაციები, ტრანსფერები და შიდა მარშრუტები თანხმდება პარტნიორთან დაკავშირების შემდეგ.
+          </p>
+          <p style="margin-top:1rem;">
+            <a class="btn btn-gold" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">greattimestravel.co.ke ↗</a>
+          </p>
+        </div>
+        <!-- Replace src with the authorized local Great Times safari vehicle photo path if available in assets/ -->
+        <img class="partner-img" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1000&q=80" alt="Kenya safari vehicle" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="inquiry">
+    <h2 class="section-title" data-i18n="inqTitle">მოთხოვნა და კონტაქტი</h2>
+    <div class="contact-bar">
+      <a href="https://wa.me/995599426782" target="_blank" rel="noopener">WhatsApp: +995 599 42 67 82</a>
+      <a href="mailto:tworoots.travel.georgia@gmail.com">Email: tworoots.travel.georgia@gmail.com</a>
+    </div>
+    <form id="kenya-inquiry-form" class="card">
+      <div class="form-grid">
+        <div>
+          <label for="pkg" data-i18n="lblPkg">პაკეტი</label>
+          <select id="pkg" name="pkg">
+            <option value="COMFORT (USD 2,700–3,500 indicative)">COMFORT (USD 2,700–3,500)</option>
+            <option value="SIGNATURE (USD 4,500–6,000 indicative)">SIGNATURE (USD 4,500–6,000)</option>
+          </select>
+        </div>
+        <div>
+          <label for="dates" data-i18n="lblDates">სასურველი თარიღები</label>
+          <input id="dates" name="dates" type="text" placeholder="e.g. Oct 2026" required />
+        </div>
+        <div>
+          <label for="guests" data-i18n="lblGuests">მოგზაურთა რაოდენობა</label>
+          <input id="guests" name="guests" type="number" min="1" value="2" required />
+        </div>
+        <div>
+          <label for="room" data-i18n="lblRoom">განთავსება</label>
+          <select id="room" name="room">
+            <option value="Double / Sharing">Double / Sharing</option>
+            <option value="Single">Single</option>
+          </select>
+        </div>
+        <div class="full-width">
+          <label for="ext" data-i18n="lblExt">დამატებითი სურვილები / გაგრძელება</label>
+          <textarea id="ext" name="ext" rows="3" placeholder="Optional marine excursion, Zanzibar extension, etc."></textarea>
+        </div>
+      </div>
+      <div class="cta-row" style="margin-top:1.25rem;">
+        <button type="button" class="btn btn-gold" id="send-wa" data-i18n="btnWa">გაგზავნა WhatsApp-ით</button>
+        <button type="button" class="btn btn-outline" style="color:var(--tr-navy); border-color:var(--tr-navy);" id="send-email" data-i18n="btnEmail">გაგზავნა Email-ით</button>
+      </div>
+      <p class="notice-box" style="margin-top:1rem;" data-i18n="inqNotice">
+        მოთხოვნის გაგზავნა არ ნიშნავს ჯავშნის დადასტურებას. საბოლოო შეთავაზება მზადდება ოპერატორთან გადამოწმების შემდეგ.
+      </p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© Two Roots Travel Georgia · <a href="great-experience-east-africa.html" data-i18n="returnLink">← DISCOVER THE GREATER EAST AFRICA EXPERIENCE</a></p>
+  </footer>
+
+  <script>
+    const translations = {
+      ka: {
+        dir: 'ltr',
+        returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
+        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
+        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
+        heroSubtitle: '10 დღე / 9 ღამე — Two Roots Signature Kenya. საფარი, კილიმანჯაროს ხედები და ინდოეთის ოკეანის სანაპირო ქართველი მოგზაურებისთვის.',
+        ctaInquiry: 'მოითხოვეთ ინდივიდუალური შეთავაზება',
+        ctaProgram: 'იხილეთ 10-დღიანი პროგრამა',
+        itinTitle: 'შემოთავაზებული 10-დღიანი პროგრამა',
+        itinLead: 'მარშრუტი აერთიანებს კენიის გამორჩეულ ეროვნულ პარკებსა და დიანის ოკეანის სანაპიროს.',
+        thDay: 'დღე',
+        thProg: 'პროგრამა',
+        operatorNotice: 'ეს არის შემოთავაზებული მარშრუტი. ტრანსფერები, შიდა ფრენები და სატრანსპორტო ლოგისტიკა საჭიროებს დადასტურებას ადგილობრივი ოპერატორის მიერ.',
+        pkgTitle: 'განთავსების კატეგორიები',
+        pkgLead: 'წინასწარი საორიენტაციო დიაპაზონები — არ წარმოადგენს მომწოდებლის დადასტურებულ საბოლოო ფასს.',
+        pkgPerPerson: '1 ადამიანზე (ორადგილიანი განთავსებისას)',
+        pkgNoFlights: 'საერთაშორისო ფრენები არ შედის',
+        pkgSeason: 'საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე',
+        priceDisclaimer: 'მითითებული თანხები არის წინასწარი დაგეგმვის საორიენტაციო დიაპაზონი და არა გარანტირებული შეთავაზება.',
+        partnerTitle: 'ადგილობრივი საოპერაციო პარტნიორი',
+        partnerDesc: 'Great Times Tours & Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში (და არა Two Roots Travel Georgia-ს მფლობელს).',
+        inqTitle: 'მოთხოვნა და კონტაქტი',
+        lblPkg: 'პაკეტი',
+        lblDates: 'სასურველი თარიღები',
+        lblGuests: 'მოგზაურთა რაოდენობა',
+        lblRoom: 'განთავსება',
+        lblExt: 'დამატებითი სურვილები / გაგრძელება',
+        btnWa: 'გაგზავნა WhatsApp-ით',
+        btnEmail: 'გაგზავნა Email-ით',
+        inqNotice: 'მოთხოვნის გაგზავნა არ ნიშნავს ჯავშნის დადასტურებას. საბოლოო შეთავაზება მზადდება ოპერატორთან გადამოწმების შემდეგ.'
+      },
+      en: {
+        dir: 'ltr',
+        returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
+        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
+        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
+        heroSubtitle: '10 Days / 9 Nights — Two Roots Signature Kenya. Safari, Kilimanjaro views, and the Indian Ocean coast for Georgian travellers.',
+        ctaInquiry: 'Request a Tailored Quote',
+        ctaProgram: 'View 10-Day Itinerary',
+        itinTitle: 'Proposed 10-Day Itinerary',
+        itinLead: 'A balanced route combining Kenya’s iconic parks with Diani Beach on the Indian Ocean.',
+        thDay: 'Day',
+        thProg: 'Programme',
+        operatorNotice: 'This is a proposed itinerary. Transfers, domestic flights, and transport arrangements require confirmation by the local operator.',
+        pkgTitle: 'Accommodation Categories',
+        pkgLead: 'Preliminary planning figures — NOT confirmed supplier prices.',
+        pkgPerPerson: 'Per person (based on two sharing)',
+        pkgNoFlights: 'International flights are excluded',
+        pkgSeason: 'Final pricing depends on season, accommodation, and confirmed operator quotation',
+        priceDisclaimer: 'Indicative working ranges are for planning only and are not guaranteed offers.',
+        partnerTitle: 'Local Operating Partner',
+        partnerDesc: 'Great Times Tours & Travel serves as the local operating partner in Kenya (not the owner of Two Roots Travel Georgia).',
+        inqTitle: 'Inquiry & Contact',
+        lblPkg: 'Package',
+        lblDates: 'Preferred Travel Dates',
+        lblGuests: 'Number of Travellers',
+        lblRoom: 'Accommodation',
+        lblExt: 'Optional Extensions',
+        btnWa: 'Send via WhatsApp',
+        btnEmail: 'Send via Email',
+        inqNotice: 'Submitting this inquiry does not confirm a booking. Final quotation requires operator verification.'
+      },
+      ru: {
+        dir: 'ltr',
+        returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
+        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
+        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
+        heroSubtitle: '10 дней / 9 ночей — Two Roots Signature Kenya. Сафари, виды на Килиманджаро и Индийский океан.',
+        ctaInquiry: 'Запросить расчёт',
+        ctaProgram: 'Смотреть программу',
+        itinTitle: 'Предлагаемая программа на 10 дней',
+        itinLead: 'Маршрут объединяет национальные парки Кении и побережье Диани.',
+        thDay: 'День',
+        thProg: 'Программа',
+        operatorNotice: 'Это предварительный маршрут. Трансферы, внутренние перелёты и транспорт требуют подтверждения местным оператором.',
+        pkgTitle: 'Категории размещения',
+        pkgLead: 'Предварительные ориентировочные суммы — НЕ подтверждённые цены поставщиков.',
+        pkgPerPerson: 'На человека (при двухместном размещении)',
+        pkgNoFlights: 'Международные перелёты не включены',
+        pkgSeason: 'Итоговая цена зависит от сезона, размещения и подтверждённой котировки оператора',
+        priceDisclaimer: 'Указанные диапазоны носят предварительный характер и не являются гарантированным предложением.',
+        partnerTitle: 'Местный операционный партнёр',
+        partnerDesc: 'Great Times Tours & Travel выступает местным операционным партнёром в Кении (а не владельцем Two Roots Travel Georgia).',
+        inqTitle: 'Запрос и контакты',
+        lblPkg: 'Пакет',
+        lblDates: 'Предпочитаемые даты',
+        lblGuests: 'Количество путешественников',
+        lblRoom: 'Размещение',
+        lblExt: 'Дополнительные опции',
+        btnWa: 'Отправить в WhatsApp',
+        btnEmail: 'Отправить на Email',
+        inqNotice: 'Отправка запроса не означает подтверждение бронирования.'
+      },
+      ar: {
+        dir: 'rtl',
+        returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
+        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
+        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
+        heroSubtitle: '10 أيام / 9 ليالٍ — رحلة سفاري كينيا وإطلالات كليمنجارو وشاطئ دياني.',
+        ctaInquiry: 'اطلب عرض سعر',
+        ctaProgram: 'عرض برنامج 10 أيام',
+        itinTitle: 'البرنامج المقترح لمدة 10 أيام',
+        itinLead: 'مسار يجمع بين أشهر محميات كينيا وساحل المحيط الهندي.',
+        thDay: 'اليوم',
+        thProg: 'البرنامج',
+        operatorNotice: 'هذا برنامج مقترح. تتطلب التنقلات والرحلات الداخلية تأكيداً من المشغل المحلي.',
+        pkgTitle: 'فئات الإقامة',
+        pkgLead: 'أرقام تخطيطية أولية وليست أسعاراً مؤكدة من الموردين.',
+        pkgPerPerson: 'للشخص الواحد (بناءً على إقامة لشخصين)',
+        pkgNoFlights: 'لا تشمل تذاكر الطيران الدولية',
+        pkgSeason: 'يعتمد السعر النهائي على الموسم ومكان الإقامة وعرض السعر المؤكد',
+        priceDisclaimer: 'الأسعار التقديرية هي لأغراض التخطيط فقط وليست عروضاً مضمونة.',
+        partnerTitle: 'الشريك التشغيلي المحلي',
+        partnerDesc: 'تعمل Great Times Tours & Travel كشريك تشغيلي محلي في كينيا وليست مالكاً لـ Two Roots Travel Georgia.',
+        inqTitle: 'الاستفسار والتواصل',
+        lblPkg: 'الباقة',
+        lblDates: 'تواريخ السفر المفضلة',
+        lblGuests: 'عدد المسافرين',
+        lblRoom: 'نوع الإقامة',
+        lblExt: 'إضافات اختيارية',
+        btnWa: 'إرسال عبر واتساب',
+        btnEmail: 'إرسال عبر البريد الإلكتروني',
+        inqNotice: 'إرسال هذا الطلب لا يعني تأكيد الحجز.'
+      }
+    };
+
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations.ka;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = dict.dir;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+    }
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    function buildMessage() {
+      const pkg = document.getElementById('pkg').value;
+      const dates = document.getElementById('dates').value || 'Not specified';
+      const guests = document.getElementById('guests').value || '2';
+      const room = document.getElementById('room').value;
+      const ext = document.getElementById('ext').value || 'None';
+      return `Kenya 10-Day Tour Inquiry (Two Roots Travel Georgia)\nPackage: ${pkg}\nDates: ${dates}\nTravellers: ${guests}\nAccommodation: ${room}\nExtensions: ${ext}\n\nNote: This is an inquiry, not a confirmed booking.`;
+    }
+
+    document.getElementById('send-wa').addEventListener('click', () => {
+      const url = 'https://wa.me/995599426782?text=' + encodeURIComponent(buildMessage());
+      window.open(url, '_blank', 'noopener');
+    });
+
+    document.getElementById('send-email').addEventListener('click', () => {
+      const subject = encodeURIComponent('Kenya 10-Day Tour Inquiry — Two Roots Travel Georgia');
+      const body = encodeURIComponent(buildMessage());
+      window.location.href = `mailto:tworoots.travel.georgia@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
