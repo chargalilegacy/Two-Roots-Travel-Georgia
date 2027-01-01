@@ -1,64 +1,68 @@
-# Two Roots Travel Georgia — East Africa & Kenya 10-Day Tour
+# Two Roots — International Advisory & Coordination
 
-**Project Website:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/  
-**Regional Page:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/great-experience-east-africa.html  
-**Dedicated Kenya Page:** https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/kenya-10-days.html
+**Georgia · East Africa · Middle East**  
+*Connecting Places, People & Opportunities*
 
----
-
-## Architecture Overview
-
-The East Africa offering is organized as two interconnected static HTML pages on GitHub Pages while preserving existing regional sections and localization:
-
-| File | Role | Status |
-|---|---|---|
-| `great-experience-east-africa.html` | Regional hub covering Kenya, Uganda, Tanzania, Zanzibar, partner details, FAQ, and the 4-step inquiry wizard | Preserved + Kenya 10-day CTA card in `SECTION 02` |
-| `kenya-10-days.html` | Dedicated 10-day / 9-night Kenya Safari & Ocean Experience page (`KA`, `EN`, `RU`, `AR` with RTL support for Arabic) | Added & updated (partner video + attribution) |
-| `Greattimes-Travel_20261223_3.mp4` | Local operating partner video displayed at the top of the partner section on `kenya-10-days.html` | Uploaded to repo root |
+GitHub Pages: `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
 
 ---
 
-## Navigation & Integration
+## Overview
 
-- **`great-experience-east-africa.html` (`SECTION 02`)** → links to `kenya-10-days.html` via **EXPLORE THE COMPLETE 10-DAY KENYA TOUR →**.
-- **`kenya-10-days.html` (Header & Footer)** → returns to `great-experience-east-africa.html` via **← DISCOVER THE GREATER EAST AFRICA EXPERIENCE**.
+**Two Roots International Advisory & Coordination** is an independent consultancy, research, and coordination platform connecting clients with independent third-party service providers across **Georgia**, **East Africa**, and the **Middle East**.
 
----
-
-## Package Categories & Pricing Disclaimer
-
-- **COMFORT:** Indicative working range **USD 2,700–3,500** per person.
-- **SIGNATURE:** Indicative working range **USD 4,500–6,000** per person.
-
-All figures are preliminary planning ranges — **not** confirmed supplier quotations or guaranteed offers:
-
-- Based on two people sharing accommodation.
-- International flights are excluded.
-- Final pricing depends on season, accommodation, permits/transfers, and confirmed local operator quotation.
+This repository contains the updated `index.html` transformation from the previous *Two Roots Travel Georgia* tourism-sales positioning to an independent advisory and coordination model.
 
 ---
 
-## Local Operating Partner
+## Scope of Services
 
-- **Great Times Tours & Travel:** https://greattimestravel.co.ke/
-- Acts as the local operating partner in Kenya and East Africa.
-- Transfers, domestic flights, gorilla permits, and optional excursions require operator confirmation.
-
----
-
-## Inquiry & Contact
-
-- **WhatsApp:** `+995 599 42 67 82`
-- **Email:** `tworoots.travel.georgia@gmail.com`
-
-Submitting an inquiry via WhatsApp or email does **not** confirm a booking.
+1. **Destination Advisory** — Destination information, regional research, travel planning consultancy, and tailored insights.
+2. **Business Travel Advisory** — Consultancy for business visits, regional business travel research, and coordination.
+3. **Corporate & MICE Advisory** — Research and preliminary coordination for corporate meetings, events, and engagements.
+4. **International Partner Network** — Information about independent local service providers and regional partners.
+5. **Private Aviation Advisory** — Independent consultancy, enquiry assistance, route research, and preliminary coordination with independent aviation operators.
+6. **Culture & Heritage Insights** — Cultural information, historical context, literary destinations (including Chargali & Vazha-Pshavela), and heritage research.
 
 ---
 
-## Post-Deploy Verification Checklist
+## Business & Payment Model Clarity
 
-1. Confirm `great-experience-east-africa.html`, `kenya-10-days.html`, and `Greattimes-Travel_20261223_3.mp4` are in the same directory level.
-2. Verify bidirectional links between both pages and existing navigation anchors (`#kenya`, `#uganda`, `#tanzania`, `#zanzibar`, `#partner`, `#faq`, `#inquiry`).
-3. Test `KA`, `EN`, `RU`, and `AR` language switchers (including RTL layout on Arabic).
-4. Confirm `Greattimes-Travel_20261223_3.mp4` loads and plays cleanly on desktop and mobile; replace any remaining placeholder media paths if needed.
-5. Verify mobile responsiveness and confirm Uganda, Tanzania, Zanzibar, FAQ, and the 4-step form remain intact.
+- **Separate Consultancy Scope:** Two Roots provides its own consultancy, research, and coordination services under separate client arrangements.
+- **Independent Providers:** Third-party service providers (accommodation, transport, guides, activity operators, aviation operators) operate independently and contract directly with clients.
+- **Direct Settlement:** Clients pay third-party providers directly for services purchased from them. No third-party tourism, activity, or aviation payments are collected through this website's enquiry form.
+- **No Operational or Regulatory Claims:** Two Roots does not operate tours, packages, safety supervision, or aircraft, and does not claim legal exemptions, licences, or regulatory approvals.
+
+---
+
+## Key Sections & Features in `index.html`
+
+- **SEO & Metadata:** Updated `<title>`, meta description, and Open Graph tags (`og:title`, `og:description`, `og:type`, `og:url`).
+- **Bilingual Support (`KA` / `EN`):** Preserves Georgian (`ka`) and English (`en`) UI switching without altering layout or typography.
+- **Georgia Section (`#tours`):** Retains Chargali & Vazha-Pshavela, Kazbegi, Supra & Culture, and neutral third-party informational references for horseback riding and river rafting.
+- **International Destinations (`#outbound`):** Covers Kenya, Uganda, Tanzania, Egypt, Dubai / UAE, and Jordan as regional information and independent partner networks.
+- **Private Aviation Advisory (`#charter`):** Informational subsections for Charter Information, Flight Enquiry Assistance, Route Research, and Ground Mobility Information.
+- **Advisory Consultation Request (`#booking`):** Replaces booking/charter-manifest fields with:
+  - Full Name
+  - Email / WhatsApp
+  - Area of Interest
+  - Country or Region
+  - Your Enquiry
+- **Integrations:** Preserves honeypot spam protection, Cloudflare Worker `contactEndpoint` routing (`ECOSYSTEM_INTEGRATION`), WhatsApp (`wa.me/995599426782`), and `mailto:` (`tworoots.travel.georgia@gmail.com`).
+- **Regional Partner Reference:** Preserves **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`) as *Independent Regional Partner — East Africa*.
+
+---
+
+## Preserved Assets & Structure
+
+- Existing visual identity, emerald/gold palette, `Cormorant Garamond`, `Plus Jakarta Sans`, and `Noto Sans Georgian` fonts.
+- Existing image/video filenames and relative paths (no external libraries added).
+- Existing ecosystem links (`Chargali Legacy`, `Two Roots Natakhtari`, `Chargali Select`, `great-experience-east-africa.html`).
+
+---
+
+## Deployment & Configuration
+
+1. Replace the existing `index.html` in the repository root (`chargalilegacy/Two-Roots-Travel-Georgia`).
+2. *(Optional)* Set `ECOSYSTEM_INTEGRATION.contactEndpoint` inside the `<script>` block to enable direct Cloudflare Worker JSON submissions.
+3. Verify `great-experience-east-africa.html` and all media assets remain present in the repository root.
