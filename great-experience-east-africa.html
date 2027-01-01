@@ -600,7 +600,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
     <a href="#tanzania" data-i18n="nav_tanzania">Tanzania</a>
     <a href="#zanzibar" data-i18n="nav_zanzibar">Zanzibar</a>
     <a href="#partner" data-i18n="nav_partner">პარტნიორი</a>
-    <a href="#faq">FAQ</a>
+    <a href="#faq" data-i18n="nav_faq">FAQ</a>
     <a href="#inquiry" data-i18n="nav_inquiry">კონსულტაცია</a>
   </nav>
 
@@ -798,19 +798,19 @@ footer a { color: var(--gold-400); font-weight: 600; }
 <section class="band ivory" id="faq">
   <div class="container">
     <div class="sec-head">
-      <small>ADVISORY FAQ</small>
+      <small data-i18n="faq_small">ADVISORY FAQ</small>
       <h2 data-i18n="faq_h2">ხშირად დასმული კითხვები</h2>
     </div>
 
     <div class="faq-list">
-      <details><summary data-i18n="fq1">What information does Two Roots provide about East Africa?</summary><p data-i18n="fa1">Two Roots provides independent destination research, regional travel insights, consultancy and coordination assistance across Kenya, Uganda, Tanzania and Zanzibar — not combined tour packages.</p></details>
-      <details><summary data-i18n="fq2">Can I request destination research for only one country?</summary><p data-i18n="fa2">Yes. In the advisory request form you can select a single country, multiple East African destinations or regional comparison.</p></details>
-      <details><summary data-i18n="fq3">Can I compare Kenya, Uganda and Tanzania?</summary><p data-i18n="fa3">Yes. Regional destination comparison is one of the advisory areas available for research enquiries.</p></details>
-      <details><summary data-i18n="fq4">How can I obtain information about gorilla permits?</summary><p data-i18n="fa4">Two Roots can share general informational context, while permit availability, pricing and issuance must be verified directly with independent authorized providers.</p></details>
-      <details><summary data-i18n="fq5">How are independent local providers identified?</summary><p data-i18n="fa5">They are referenced as independent third-party resources for informational purposes; independent providers are responsible for their own services.</p></details>
-      <details><summary data-i18n="fq6">Who confirms accommodation and transport arrangements?</summary><p data-i18n="fa6">Clients contract with and confirm accommodation, transport and operational arrangements directly with independent providers.</p></details>
-      <details><summary data-i18n="fq7">Can I request information about Zanzibar?</summary><p data-i18n="fa7">Yes. Zanzibar is covered as an informational coastal destination reference; any activities are delivered by independent providers.</p></details>
-      <details><summary data-i18n="fq8">How does the advisory consultation process work?</summary><p data-i18n="fa8">You submit your advisory requirements via WhatsApp or email, clarify scope and coordination needs, and handle direct provider contracting separately.</p></details>
+      <details><summary data-i18n="fq1"></summary><p data-i18n="fa1"></p></details>
+      <details><summary data-i18n="fq2"></summary><p data-i18n="fa2"></p></details>
+      <details><summary data-i18n="fq3"></summary><p data-i18n="fa3"></p></details>
+      <details><summary data-i18n="fq4"></summary><p data-i18n="fa4"></p></details>
+      <details><summary data-i18n="fq5"></summary><p data-i18n="fa5"></p></details>
+      <details><summary data-i18n="fq6"></summary><p data-i18n="fa6"></p></details>
+      <details><summary data-i18n="fq7"></summary><p data-i18n="fa7"></p></details>
+      <details><summary data-i18n="fq8"></summary><p data-i18n="fa8"></p></details>
     </div>
   </div>
 </section>
@@ -912,8 +912,8 @@ footer a { color: var(--gold-400); font-weight: 600; }
 </section>
 
 <footer>
-  <span data-i18n="footer_copy">© 2026 Two Roots — International Advisory &amp; Coordination · GREAT EXPERIENCE EAST AFRICA</span> ·
-  <a href="index.html">← index.html</a> ·
+  <span data-i18n="footer_copy">© 2026 Two Roots — საერთაშორისო კონსალტინგი და კოორდინაცია · GREAT EXPERIENCE EAST AFRICA</span> ·
+  <a href="index.html" data-i18n="footer_home">← მთავარი</a> ·
   <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">Great Times Tours &amp; Travel</a>
 </footer>
 
@@ -934,7 +934,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
   const I18N = {
     ka: {
       nav_home: "მთავარი", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
-      nav_zanzibar: "Zanzibar", nav_partner: "პარტნიორი", nav_inquiry: "კონსულტაცია",
+      nav_zanzibar: "Zanzibar", nav_partner: "პარტნიორი", nav_faq: "FAQ", nav_inquiry: "კონსულტაცია",
       hero_badge: "SECTION 01 · Two Roots Regional Advisory",
       hero_sub: "აღმოსავლეთ აფრიკა — რეგიონული მოგზაურობისა და მიმართულებების გზამკვლევი",
       hero_lead: "ოთხი მიმართულება — აღმოსავლეთ აფრიკის ბუნება, კულტურა და მოგზაურობის შესაძლებლობები.",
@@ -984,15 +984,24 @@ footer a { color: var(--gold-400); font-weight: 600; }
       pt_small: "INDEPENDENT REGIONAL PARTNER", pt_h2: "INDEPENDENT REGIONAL PARTNER",
       pt_p1: "დამოუკიდებელი რეგიონული პარტნიორი აღმოსავლეთ აფრიკაში. კომპანია საქმიანობს საკუთარი პასუხისმგებლობით და უშუალოდ წარმოადგენს მის მიერ შეთავაზებული ადგილობრივი მომსახურებების მომწოდებელს.",
       pt_p2: "Independent Regional Partner — East Africa. All services offered by the partner are provided under its own responsibility and separate commercial arrangements.",
+      faq_small: "საკონსულტაციო FAQ",
       faq_h2: "ხშირად დასმული კითხვები",
-      fq1: "What information does Two Roots provide about East Africa?", fa1: "Two Roots provides independent destination research, regional travel insights, consultancy and coordination assistance across Kenya, Uganda, Tanzania and Zanzibar — not combined tour packages.",
-      fq2: "Can I request destination research for only one country?", fa2: "Yes. In the advisory request form you can select a single country, multiple East African destinations or regional comparison.",
-      fq3: "Can I compare Kenya, Uganda and Tanzania?", fa3: "Yes. Regional destination comparison is one of the advisory areas available for research enquiries.",
-      fq4: "How can I obtain information about gorilla permits?", fa4: "Two Roots can share general informational context, while permit availability, pricing and issuance must be verified directly with independent authorized providers.",
-      fq5: "How are independent local providers identified?", fa5: "They are referenced as independent third-party resources for informational purposes; independent providers are responsible for their own services.",
-      fq6: "Who confirms accommodation and transport arrangements?", fa6: "Clients contract with and confirm accommodation, transport and operational arrangements directly with independent providers.",
-      fq7: "Can I request information about Zanzibar?", fa7: "Yes. Zanzibar is covered as an informational coastal destination reference; any activities are delivered by independent providers.",
-      fq8: "How does the advisory consultation process work?", fa8: "You submit your advisory requirements via WhatsApp or email, clarify scope and coordination needs, and handle direct provider contracting separately.",
+      fq1: "რა ინფორმაციას აწვდის Two Roots აღმოსავლეთ აფრიკაზე?",
+      fa1: "Two Roots გთავაზობთ დამოუკიდებელ კვლევას, რეგიონულ ანალიტიკას, კონსალტინგსა და კოორდინაციის დახმარებას კენიაში, უგანდაში, ტანზანიასა და ზანზიბარში — გაერთიანებული ტურისტული პაკეტების გაყიდვის გარეშე.",
+      fq2: "შესაძლებელია თუ არა მხოლოდ ერთი ქვეყნის კვლევის მოთხოვნა?",
+      fa2: "დიახ. საკონსულტაციო ფორმაში შეგიძლიათ აირჩიოთ ერთი ქვეყანა, რამდენიმე მიმართულება ან რეგიონული შედარება.",
+      fq3: "შესაძლებელია თუ არა კენიის, უგანდისა და ტანზანიის შედარება?",
+      fa3: "დიახ. რეგიონული მიმართულებების შედარება ხელმისაწვდომია კვლევითი მოთხოვნების ფარგლებში.",
+      fq4: "როგორ მივიღო ინფორმაცია გორილების ნებართვების შესახებ?",
+      fa4: "Two Roots გაწვდით ზოგად საინფორმაციო კონტექსტს, ხოლო ნებართვების ხელმისაწვდომობა, ფასები და გაცემა პირდაპირ უფლებამოსილ მომწოდებლებთან უნდა გადამოწმდეს.",
+      fq5: "როგორ ხდება დამოუკიდებელი ადგილობრივი პროვაიდერების მითითება?",
+      fa5: "ისინი წარმოდგენილია როგორც დამოუკიდებელი მესამე მხარის საინფორმაციო რესურსები და საკუთარ მომსახურებებზე თავად არიან პასუხისმგებელნი.",
+      fq6: "ვინ ადასტურებს განთავსებასა და ტრანსპორტირებას?",
+      fa6: "კლიენტები ხელშეკრულებას დებენ და განთავსებას, ტრანსპორტსა და ოპერაციულ დეტალებს პირდაპირ დამოუკიდებელ მომწოდებლებთან ადასტურებენ.",
+      fq7: "შესაძლებელია თუ არა ზანზიბარის შესახებ ინფორმაციის მოთხოვნა?",
+      fa7: "დიახ. ზანზიბარი წარმოდგენილია როგორც საინფორმაციო სანაპირო მიმართულება; აქტივობებს დამოუკიდებელი პროვაიდერები ახორციელებენ.",
+      fq8: "როგორ მუშაობს საკონსულტაციო პროცესი?",
+      fa8: "თქვენ აგზავნით მოთხოვნას WhatsApp-ით ან ელფოსტით, აზუსტებთ კოორდინაციის ჩარჩოს, ხოლო პროვაიდერებთან პირდაპირი შეთანხმება ცალკე ხდება.",
       in_h2: "რეგიონული საკონსულტაციო მოთხოვნა",
       in_p: "მრავალეტაპიანი საკონსულტაციო ფორმა მონაცემების გადამოწმებით. მოთხოვნა არ ინახება სერვერზე ან მონაცემთა ბაზაში და არ წარმოადგენს დაჯავშნას.",
       tab1: "Step 1 · Contact", tab2: "Step 2 · Interest", tab3: "Step 3 · Requirements", tab4: "Step 4 · Review",
@@ -1010,11 +1019,12 @@ footer a { color: var(--gold-400); font-weight: 600; }
       btn_prev: "← უკან", btn_next: "შემდეგი →",
       err_req: "გთხოვთ შეავსოთ სავალდებულო ველები: სახელი, ელფოსტა და ტელეფონი / WhatsApp (*).",
       err_confirm: "გთხოვთ დაადასტუროთ, რომ მოთხოვნა ეხება მხოლოდ საკონსულტაციო და საინფორმაციო მომსახურებას.",
-      footer_copy: "© 2026 Two Roots — International Advisory & Coordination · GREAT EXPERIENCE EAST AFRICA"
+      footer_copy: "© 2026 Two Roots — საერთაშორისო კონსალტინგი და კოორდინაცია · GREAT EXPERIENCE EAST AFRICA",
+      footer_home: "← მთავარი"
     },
     en: {
       nav_home: "Home", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
-      nav_zanzibar: "Zanzibar", nav_partner: "Partner", nav_inquiry: "Advisory",
+      nav_zanzibar: "Zanzibar", nav_partner: "Partner", nav_faq: "FAQ", nav_inquiry: "Advisory",
       hero_badge: "SECTION 01 · Two Roots Regional Advisory",
       hero_sub: "East Africa Regional Travel & Destination Advisory",
       hero_lead: "Four destinations — East Africa's nature, culture and travel possibilities.",
@@ -1064,6 +1074,7 @@ footer a { color: var(--gold-400); font-weight: 600; }
       pt_small: "INDEPENDENT REGIONAL PARTNER", pt_h2: "INDEPENDENT REGIONAL PARTNER",
       pt_p1: "Independent Regional Partner — East Africa. The company operates under its own responsibility and directly supplies its own local services.",
       pt_p2: "All services offered by the partner are provided under its own responsibility and separate commercial arrangements, independent of Two Roots ownership or control.",
+      faq_small: "ADVISORY FAQ",
       faq_h2: "Frequently Asked Questions",
       fq1: "What information does Two Roots provide about East Africa?", fa1: "Two Roots provides independent destination research, regional travel insights, consultancy and coordination assistance across Kenya, Uganda, Tanzania and Zanzibar — not combined tour packages.",
       fq2: "Can I request destination research for only one country?", fa2: "Yes. In the advisory request form you can select a single country, multiple East African destinations or regional comparison.",
@@ -1090,11 +1101,12 @@ footer a { color: var(--gold-400); font-weight: 600; }
       btn_prev: "← Back", btn_next: "Next →",
       err_req: "Please complete required fields: Full Name, Email, and Phone / WhatsApp (*).",
       err_confirm: "Please confirm that this request concerns advisory and information services, not a booking.",
-      footer_copy: "© 2026 Two Roots — International Advisory & Coordination · GREAT EXPERIENCE EAST AFRICA"
+      footer_copy: "© 2026 Two Roots — International Advisory & Coordination · GREAT EXPERIENCE EAST AFRICA",
+      footer_home: "← Home"
     },
     ru: {
       nav_home: "Главная", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
-      nav_zanzibar: "Zanzibar", nav_partner: "Партнёр", nav_inquiry: "Консультация",
+      nav_zanzibar: "Zanzibar", nav_partner: "Партнёр", nav_faq: "FAQ", nav_inquiry: "Консультация",
       hero_badge: "SECTION 01 · Two Roots Regional Advisory",
       hero_sub: "Восточная Африка — региональный консалтинг и обзор направлений",
       hero_lead: "Четыре направления — природа, культура и возможности поездок в Восточной Африке.",
@@ -1144,15 +1156,24 @@ footer a { color: var(--gold-400); font-weight: 600; }
       pt_small: "INDEPENDENT REGIONAL PARTNER", pt_h2: "INDEPENDENT REGIONAL PARTNER",
       pt_p1: "Независимый региональный партнёр в Восточной Африке. Компания действует под собственную ответственность и напрямую оказывает свои местные услуги.",
       pt_p2: "Independent Regional Partner — East Africa. Все услуги партнёра предоставляются под его ответственность и по отдельным коммерческим договорённостям.",
+      faq_small: "КОНСУЛЬТАЦИОННЫЙ FAQ",
       faq_h2: "Частые вопросы",
-      fq1: "What information does Two Roots provide about East Africa?", fa1: "Two Roots предоставляет независимые исследования направлений, обзоры, консультации и координационную помощь по Кении, Уганде, Танзании и Занзибару — не турпакеты.",
-      fq2: "Can I request destination research for only one country?", fa2: "Да. В форме можно выбрать одну страну, несколько направлений или сравнение регионов.",
-      fq3: "Can I compare Kenya, Uganda and Tanzania?", fa3: "Да. Сравнение направлений Восточной Африки доступно среди консультационных задач.",
-      fq4: "How can I obtain information about gorilla permits?", fa4: "Two Roots даёт общий справочный контекст; наличие, стоимость и оформление проверяются напрямую у уполномоченных поставщиков.",
-      fq5: "How are independent local providers identified?", fa5: "Они приводятся как сторонние информационные ресурсы и несут самостоятельную ответственность за услуги.",
-      fq6: "Who confirms accommodation and transport arrangements?", fa6: "Клиенты заключают договоры и подтверждают размещение, транспорт и логистику напрямую с независимыми поставщиками.",
-      fq7: "Can I request information about Zanzibar?", fa7: "Да. Занзибар представлен как справочное прибрежное направление; активности оказывают независимые провайдеры.",
-      fq8: "How does the advisory consultation process work?", fa8: "Вы направляете запрос через WhatsApp или email, уточняете задачи координации и далее взаимодействуете с поставщиками напрямую.",
+      fq1: "Какую информацию по Восточной Африке предоставляет Two Roots?",
+      fa1: "Two Roots предоставляет независимые исследования направлений, региональную аналитику, консультации и координационную помощь по Кении, Уганде, Танзании и Занзибару — не турпакеты.",
+      fq2: "Можно ли запросить исследование только по одной стране?",
+      fa2: "Да. В форме консультационного запроса можно выбрать одну страну, несколько направлений или сравнение регионов.",
+      fq3: "Можно ли сравнить Кению, Уганду и Танзанию?",
+      fa3: "Да. Сравнение направлений Восточной Африки доступно среди задач исследовательского запроса.",
+      fq4: "Как получить информацию о разрешениях на горилл?",
+      fa4: "Two Roots даёт общий справочный контекст; наличие, стоимость и оформление проверяются напрямую у уполномоченных поставщиков.",
+      fq5: "Как определяются независимые местные провайдеры?",
+      fa5: "Они указываются как сторонние информационные ресурсы и несут самостоятельную ответственность за свои услуги.",
+      fq6: "Кто подтверждает размещение и транспорт?",
+      fa6: "Клиенты заключают договоры и подтверждают размещение, транспорт и логистику напрямую с независимыми поставщиками.",
+      fq7: "Можно ли запросить информацию о Занзибаре?",
+      fa7: "Да. Занзибар представлен как справочное прибрежное направление; активности оказывают независимые провайдеры.",
+      fq8: "Как проходит процесс консультации?",
+      fa8: "Вы направляете запрос через WhatsApp или email, уточняете задачи координации и далее взаимодействуете с поставщиками напрямую.",
       in_h2: "Региональный консультационный запрос",
       in_p: "Многошаговая форма консультационного запроса с проверкой данных. Запросы не хранятся на сервере или в базе данных и не являются бронированием.",
       tab1: "Step 1 · Contact", tab2: "Step 2 · Interest", tab3: "Step 3 · Requirements", tab4: "Step 4 · Review",
@@ -1170,11 +1191,12 @@ footer a { color: var(--gold-400); font-weight: 600; }
       btn_prev: "← Назад", btn_next: "Далее →",
       err_req: "Пожалуйста, заполните обязательные поля: Full Name, Email и Phone / WhatsApp (*).",
       err_confirm: "Пожалуйста, подтвердите, что запрос касается консультационных и информационных услуг.",
-      footer_copy: "© 2026 Two Roots — International Advisory & Coordination · GREAT EXPERIENCE EAST AFRICA"
+      footer_copy: "© 2026 Two Roots — Международный консалтинг и координация · GREAT EXPERIENCE EAST AFRICA",
+      footer_home: "← Главная"
     },
     ar: {
       nav_home: "الرئيسية", nav_kenya: "Kenya", nav_uganda: "Uganda", nav_tanzania: "Tanzania",
-      nav_zanzibar: "Zanzibar", nav_partner: "الشريك", nav_inquiry: "الاستشارة",
+      nav_zanzibar: "Zanzibar", nav_partner: "الشريك", nav_faq: "FAQ", nav_inquiry: "الاستشارة",
       hero_badge: "SECTION 01 · Two Roots Regional Advisory",
       hero_sub: "دليل واستشارات شرق أفريقيا الإقليمية للوجهات والسفر",
       hero_lead: "أربع وجهات — طبيعة شرق أفريقيا وثقافتها وإمكانات السفر فيها.",
@@ -1224,15 +1246,24 @@ footer a { color: var(--gold-400); font-weight: 600; }
       pt_small: "INDEPENDENT REGIONAL PARTNER", pt_h2: "INDEPENDENT REGIONAL PARTNER",
       pt_p1: "شريك إقليمي مستقل في شرق أفريقيا. تعمل الشركة تحت مسؤوليتها الخاصة وتقدم خدماتها المحلية مباشرة.",
       pt_p2: "Independent Regional Partner — East Africa. جميع الخدمات التي يقدمها الشريك تخضع لمسؤوليته وترتيبات تجارية مستقلة.",
+      faq_small: "الأسئلة الاستشارية",
       faq_h2: "الأسئلة الشائعة",
-      fq1: "What information does Two Roots provide about East Africa?", fa1: "تقدم Two Roots أبحاثاً مستقلة للوجهات ورؤى إقليمية واستشارات ومساعدة تنسيقية في كينيا وأوغندا وتنزانيا وزنجبار — وليس باقات سياحية مجمعة.",
-      fq2: "Can I request destination research for only one country?", fa2: "نعم، يمكنك في النموذج اختيار دولة واحدة أو عدة وجهات أو مقارنة إقليمية.",
-      fq3: "Can I compare Kenya, Uganda and Tanzania?", fa3: "نعم، تتوفر مقارنة الوجهات الإقليمية ضمن مجالات الاستفسار البحثي.",
-      fq4: "How can I obtain information about gorilla permits?", fa4: "تقدم Two Roots سياقاً معلوماتياً عاماً، بينما يُتحقق من التوافر والأسعار والتصاريح مباشرة لدى المزودين المعتمدين.",
-      fq5: "How are independent local providers identified?", fa5: "يُشار إليها كموارد طرف ثالث مستقلة لأغراض معلوماتية وتتحمل مسؤولية خدماتها.",
-      fq6: "Who confirms accommodation and transport arrangements?", fa6: "يتعاقد العملاء ويؤكدون الإقامة والنقل والترتيبات التشغيلية مباشرة مع المزودين المستقلين.",
-      fq7: "Can I request information about Zanzibar?", fa7: "نعم، تُغطى زنجبار كمرجع ساحلي معلوماتي وتُنفذ الأنشطة عبر مزودين مستقلين.",
-      fq8: "How does the advisory consultation process work?", fa8: "ترسل متطلباتك الاستشارية عبر واتساب أو البريد لتوضيح النطاق والتنسيق، ويتم التعاقد مع المزودين بشكل مستقل.",
+      fq1: "ما المعلومات التي تقدمها Two Roots عن شرق أفريقيا؟",
+      fa1: "تقدم Two Roots أبحاثاً مستقلة للوجهات ورؤى إقليمية واستشارات ومساعدة تنسيقية في كينيا وأوغندا وتنزانيا وزنجبار — وليس باقات سياحية مجمعة.",
+      fq2: "هل يمكنني طلب بحث عن وجهة واحدة فقط؟",
+      fa2: "نعم. يمكنك في نموذج الطلب الاستشاري اختيار دولة واحدة أو عدة وجهات أو مقارنة إقليمية.",
+      fq3: "هل يمكنني مقارنة كينيا وأوغندا وتنزانيا؟",
+      fa3: "نعم. تتوفر مقارنة الوجهات الإقليمية ضمن مجالات الاستفسار البحثي.",
+      fq4: "كيف يمكنني الحصول على معلومات حول تصاريح الغوريلا؟",
+      fa4: "تقدم Two Roots سياقاً معلوماتياً عاماً، بينما يُتحقق من التوافر والأسعار والتصاريح مباشرة لدى المزودين المعتمدين.",
+      fq5: "كيف يتم تحديد المزودين المحليين المستقلين؟",
+      fa5: "يُشار إليها كموارد طرف ثالث مستقلة لأغراض معلوماتية وتتحمل مسؤولية خدماتها.",
+      fq6: "من يؤكد ترتيبات الإقامة والنقل؟",
+      fa6: "يتعاقد العملاء ويؤكدون الإقامة والنقل والترتيبات التشغيلية مباشرة مع المزودين المستقلين.",
+      fq7: "هل يمكنني طلب معلومات عن زنجبار؟",
+      fa7: "نعم. تُغطى زنجبار كمرجع ساحلي معلوماتي وتُنفذ الأنشطة عبر مزودين مستقلين.",
+      fq8: "كيف تعمل عملية الاستشارة؟",
+      fa8: "ترسل متطلباتك الاستشارية عبر واتساب أو البريد لتوضيح النطاق والتنسيق، ويتم التعاقد مع المزودين بشكل مستقل.",
       in_h2: "طلب استشارة إقليمية",
       in_p: "نموذج استشاري متعدد الخطوات مع التحقق. لا يتم حفظ الطلبات على خادم أو قاعدة بيانات ولا تمثل حجوزات.",
       tab1: "Step 1 · Contact", tab2: "Step 2 · Interest", tab3: "Step 3 · Requirements", tab4: "Step 4 · Review",
@@ -1250,7 +1281,8 @@ footer a { color: var(--gold-400); font-weight: 600; }
       btn_prev: "→ السابق", btn_next: "التالي ←",
       err_req: "يرجى تعبئة الحقول الإلزامية: Full Name و Email و Phone / WhatsApp (*).",
       err_confirm: "يرجى تأكيد أن الطلب يتعلق بالخدمات الاستشارية والمعلوماتية وليس حجزاً.",
-      footer_copy: "© 2026 Two Roots — International Advisory & Coordination · GREAT EXPERIENCE EAST AFRICA"
+      footer_copy: "© 2026 Two Roots — الاستشارات والتنسيق الدولي · GREAT EXPERIENCE EAST AFRICA",
+      footer_home: "← الرئيسية"
     }
   };
 
