@@ -53,11 +53,10 @@ This repository contains the updated `index.html` transformation from the previo
 
 ---
 
-## Preserved Assets & Structure
+## Recent Media Updates
 
-- Existing visual identity, emerald/gold palette, `Cormorant Garamond`, `Plus Jakarta Sans`, and `Noto Sans Georgian` fonts.
-- Existing image/video filenames and relative paths (no external libraries added).
-- Existing ecosystem links (`Chargali Legacy`, `Two Roots Natakhtari`, `Chargali Select`, `great-experience-east-africa.html`).
+- Removed the outbound feature banner (`file_00000000f1a08211803ee8b1c248bcfe.png`) below the *International Destinations* section heading.
+- Removed all references to `file_00000000e4b482119c3bd53e837c4a6c.png` (replaced in the Middle East pillar and Dubai / UAE card with `file_00000000a33c8211894fcb81bf6c32e8.png`, and updated the Jordan image fallback to `Screenshot_20261209_000150_ChatGPT.jpg`).
 
 ---
 
@@ -65,4 +64,4 @@ This repository contains the updated `index.html` transformation from the previo
 
 1. Replace the existing `index.html` in the repository root (`chargalilegacy/Two-Roots-Travel-Georgia`).
 2. *(Optional)* Set `ECOSYSTEM_INTEGRATION.contactEndpoint` inside the `<script>` block to enable direct Cloudflare Worker JSON submissions.
-3. Verify `great-experience-east-africa.html` and all media assets remain present in the repository root.
+3. Verify `great-experience-east-africa.html` and all active media assets remain present in the repository root.
