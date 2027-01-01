@@ -3,10 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KENYA — SAFARI &amp; OCEAN EXPERIENCE | Two Roots Travel Georgia</title>
+  <title>Kenya Destination Advisory | Two Roots</title>
+  <meta name="description" content="Kenya destination research and travel advisory covering Nairobi, Maasai Mara, Lake Nakuru, Naivasha, Amboseli and Diani Beach." />
+  <meta property="og:title" content="Kenya Destination Advisory | Two Roots" />
+  <meta property="og:description" content="Kenya destination research and travel advisory covering Nairobi, Maasai Mara, Lake Nakuru, Naivasha, Amboseli and Diani Beach." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/kenya-10-days.html" />
+  <meta name="theme-color" content="#101d2c" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --tr-green: #0f2a22;
@@ -29,6 +36,9 @@
       color: var(--tr-text);
       line-height: 1.65;
     }
+    [lang="ar"] body, [lang="ar"] {
+      font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+    }
 
     /* Header & Nav */
     .site-header {
@@ -49,15 +59,38 @@
       justify-content: space-between;
       gap: 1rem;
     }
+    .brand-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+    }
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--tr-gold-soft);
+      background: var(--tr-green);
+      flex-shrink: 0;
+    }
     .brand {
       color: var(--tr-white);
       text-decoration: none;
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       letter-spacing: 0.06em;
       font-weight: 700;
+      line-height: 1.1;
     }
-    .brand span { color: var(--tr-gold); }
+    .brand span {
+      display: block;
+      color: var(--tr-gold);
+      font-family: 'Inter', 'Noto Sans Georgian', sans-serif;
+      font-size: 0.66rem;
+      letter-spacing: 0.14em;
+      font-weight: 600;
+    }
     .nav-actions {
       display: flex;
       flex-wrap: wrap;
@@ -130,8 +163,14 @@
     .hero-subtitle {
       font-size: 1.15rem;
       color: #e4ebe8;
+      margin-bottom: 0.75rem;
+      max-width: 760px;
+    }
+    .hero-note {
+      font-size: 0.96rem;
+      color: var(--tr-gold-soft);
       margin-bottom: 2rem;
-      max-width: 680px;
+      max-width: 760px;
     }
     .cta-row {
       display: flex;
@@ -180,11 +219,11 @@
     .section-lead {
       color: var(--tr-muted);
       margin-bottom: 2rem;
-      max-width: 780px;
+      max-width: 820px;
     }
     .section-dark .section-lead { color: #d5e2dc; }
 
-    /* Itinerary Table */
+    /* Route Research Table */
     .table-wrap {
       overflow-x: auto;
       background: var(--tr-white);
@@ -212,7 +251,7 @@
     td:first-child {
       font-weight: 700;
       color: var(--tr-green);
-      width: 90px;
+      width: 84px;
     }
     .notice-box {
       margin-top: 1.25rem;
@@ -224,7 +263,7 @@
       border-radius: 4px;
     }
 
-    /* Package Cards */
+    /* Advisory & Cards */
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -237,7 +276,7 @@
       padding: 2rem;
       box-shadow: 0 10px 28px rgba(15, 42, 34, 0.06);
     }
-    .card.signature {
+    .card.advisory-dark {
       background: var(--tr-navy);
       color: var(--tr-white);
       border-color: var(--tr-gold);
@@ -245,14 +284,9 @@
     .card h3 {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 1.65rem;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.5rem;
     }
-    .price {
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: var(--tr-gold);
-      margin: 0.75rem 0 1rem;
-    }
+    .card p { font-size: 0.95rem; margin-bottom: 0.75rem; }
     .card ul {
       padding-inline-start: 1.2rem;
       font-size: 0.94rem;
@@ -290,6 +324,11 @@
       object-fit: cover;
       border-radius: 6px;
     }
+    .partner-caption {
+      margin-top: 0.55rem;
+      font-size: 0.85rem;
+      color: #d5e2dc;
+    }
 
     /* Inquiry Form */
     .form-grid {
@@ -313,6 +352,7 @@
       font-family: inherit;
       font-size: 0.95rem;
       background: var(--tr-white);
+      color: var(--tr-text);
     }
     .full-width { grid-column: 1 / -1; }
     .contact-bar {
@@ -333,13 +373,17 @@
       font-size: 0.88rem;
       border-top: 1px solid var(--tr-border);
     }
+    footer p + p { margin-top: 0.65rem; max-width: 920px; margin-inline: auto; font-size: 0.82rem; color: #aebbc2; }
     footer a { color: var(--tr-gold-soft); }
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="nav-wrap">
-      <a class="brand" href="index.html">TWO ROOTS <span>TRAVEL GEORGIA</span></a>
+      <a class="brand-wrap" href="index.html">
+        <img class="brand-logo" src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots logo" onerror="this.style.display='none';" />
+        <div class="brand">TWO ROOTS <span data-i18n="brandSub">INTERNATIONAL ADVISORY &amp; COORDINATION</span></div>
+      </a>
       <div class="nav-actions">
         <a class="back-link" href="great-experience-east-africa.html" data-i18n="returnLink">← DISCOVER THE GREATER EAST AFRICA EXPERIENCE</a>
         <div class="lang-switcher" role="group" aria-label="Language switcher">
@@ -352,79 +396,80 @@
     </div>
   </header>
 
-  <section class="hero">
+  <section class="hero" id="top">
     <div class="hero-inner">
-      <p class="eyebrow" data-i18n="eyebrow">TWO ROOTS SIGNATURE KENYA</p>
-      <h1 data-i18n="heroTitle">KENYA — SAFARI &amp; OCEAN EXPERIENCE</h1>
-      <p class="hero-subtitle" data-i18n="heroSubtitle">10 დღე / 9 ღამე — Two Roots Signature Kenya. საფარი, კილიმანჯაროს ხედები და ინდოეთის ოკეანის სანაპირო ქართველი მოგზაურებისთვის.</p>
+      <p class="eyebrow" data-i18n="eyebrow">KENYA DESTINATION ADVISORY</p>
+      <h1 data-i18n="heroTitle">KENYA — SAFARI, WILDLIFE &amp; OCEAN DESTINATIONS</h1>
+      <p class="hero-subtitle" data-i18n="heroSubtitle">კენიის ბუნებრივი და კულტურული მიმართულებების მიმოხილვა — ნაირობი, მასაი მარა, ნაკურუს ტბა, ნაივაშა, ამბოსელი და დიანის სანაპირო.</p>
+      <p class="hero-note" data-i18n="heroNote">კენიის მიმართულებების კვლევა, რეგიონული მოგზაურობის ინფორმაცია და დამოუკიდებელი ადგილობრივი რესურსების მიმოხილვა.</p>
       <div class="cta-row">
-        <a class="btn btn-gold" href="#inquiry" data-i18n="ctaInquiry">მოითხოვეთ ინდივიდუალური შეთავაზება</a>
-        <a class="btn btn-outline" href="#itinerary" data-i18n="ctaProgram">იხილეთ 10-დღიანი პროგრამა</a>
+        <a class="btn btn-gold" href="#destinations" data-i18n="ctaDestinations">Explore Kenya Destinations</a>
+        <a class="btn btn-outline" href="#inquiry" data-i18n="ctaInquiry">Request Advisory Consultation</a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="itinerary">
-    <h2 class="section-title" data-i18n="itinTitle">შემოთავაზებული 10-დღიანი პროგრამა</h2>
-    <p class="section-lead" data-i18n="itinLead">მარშრუტი აერთიანებს კენიის გამორჩეულ ეროვნულ პარკებსა და დიანის ოკეანის სანაპიროს.</p>
+  <section class="section" id="destinations">
+    <h2 class="section-title" data-i18n="routeTitle">KENYA — DESTINATION ROUTE RESEARCH</h2>
+    <p class="section-lead" data-i18n="routeLead">ქვემოთ წარმოდგენილია კენიის რამდენიმე მნიშვნელოვანი მიმართულების საინფორმაციო მიმოხილვა. მათი გაერთიანება ერთ მოგზაურობაში დამოკიდებულია მოგზაურის ინტერესებზე, სეზონზე, გეოგრაფიულ პირობებსა და დამოუკიდებელი მომწოდებლების შესაძლებლობებზე.</p>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th data-i18n="thDay">დღე</th>
-            <th data-i18n="thProg">პროგრამა</th>
+            <th data-i18n="thRef">№</th>
+            <th data-i18n="thDest">მიმართულება და კონტექსტი</th>
           </tr>
         </thead>
-        <tbody id="itinerary-body">
-          <tr><td>1</td><td>Tbilisi – Nairobi, arrival and accommodation</td></tr>
-          <tr><td>2</td><td>Nairobi – Maasai Mara</td></tr>
-          <tr><td>3</td><td>Maasai Mara safari</td></tr>
-          <tr><td>4</td><td>Maasai Mara – Lake Nakuru</td></tr>
-          <tr><td>5</td><td>Lake Nakuru – Lake Naivasha</td></tr>
-          <tr><td>6</td><td>Naivasha – Amboseli</td></tr>
-          <tr><td>7</td><td>Amboseli safari, Kilimanjaro views</td></tr>
-          <tr><td>8</td><td>Amboseli – Diani Beach</td></tr>
-          <tr><td>9</td><td>Diani Beach, optional marine excursion</td></tr>
-          <tr><td>10</td><td>Diani – Nairobi – Tbilisi</td></tr>
+        <tbody id="destinations-body">
+          <tr><td>01</td><td data-i18n="r1">Tbilisi – Nairobi: საერთაშორისო გადაადგილებისა და ჩასვლის ზოგადი ინფორმაცია.</td></tr>
+          <tr><td>02</td><td data-i18n="r2">Nairobi: დედაქალაქი, ურბანული მიმართულებები და ჟირაფების ცენტრი.</td></tr>
+          <tr><td>03</td><td data-i18n="r3">Maasai Mara: ველური ბუნების ნაკრძალი და საფარის მიმართულება.</td></tr>
+          <tr><td>04</td><td data-i18n="r4">Lake Nakuru: ტბა, ფრინველთა სამყარო და ბუნებრივი ლანდშაფტები.</td></tr>
+          <tr><td>05</td><td data-i18n="r5">Lake Naivasha: მტკნარი წყლის ტბა და მიმდებარე ბუნებრივი გარემო.</td></tr>
+          <tr><td>06</td><td data-i18n="r6">Amboseli: ველური ბუნება და კილიმანჯაროს ხედები.</td></tr>
+          <tr><td>07</td><td data-i18n="r7">Diani Beach: ინდოეთის ოკეანის სანაპირო ზოლი და სანაპირო მიმართულებები.</td></tr>
+          <tr><td>08</td><td data-i18n="r8">Marine excursions: ინფორმაცია აქტივობების შესახებ, რომლებიც ხელმისაწვდომია დამოუკიდებელი ადგილობრივი პროვაიდერების მეშვეობით.</td></tr>
+          <tr><td>09</td><td data-i18n="r9">Regional mobility: ზოგადი ინფორმაცია მარშრუტებისა და გადაადგილების ვარიანტების შესახებ.</td></tr>
+          <tr><td>10</td><td data-i18n="r10">International return connections: საერთაშორისო დაბრუნების მარშრუტების ზოგადი ინფორმაცია.</td></tr>
         </tbody>
       </table>
     </div>
-    <div class="notice-box" data-i18n="operatorNotice">
-      ეს არის შემოთავაზებული მარშრუტი. ტრანსფერები, შიდა ფრენები და სატრანსპორტო ლოგისტიკა საჭიროებს დადასტურებას ადგილობრივი ოპერატორის მიერ.
+    <div class="notice-box" data-i18n="routeNotice">
+      ეს ჩამონათვალი წარმოადგენს საინფორმაციო მიმოხილვას და არა ფიქსირებულ ტურისტულ პროგრამას ან გარანტირებულ გრაფიკს. ტრანსფერები, შიდა ფრენები და ლოგისტიკა დამოუკიდებელ მომწოდებლებთან ცალკე შეთანხმებას საჭიროებს.
     </div>
   </section>
 
-  <section class="section" id="packages">
-    <h2 class="section-title" data-i18n="pkgTitle">განთავსების კატეგორიები</h2>
-    <p class="section-lead" data-i18n="pkgLead">წინასწარი საორიენტაციო დიაპაზონები — არ წარმოადგენს მომწოდებლის დადასტურებულ საბოლოო ფასს.</p>
+  <section class="section" id="research">
+    <h2 class="section-title" data-i18n="resTitle">ACCOMMODATION &amp; LOCAL SERVICE RESEARCH</h2>
+    <p class="section-lead" data-i18n="resLead">კენიის მიმართულებით განთავსების, ტრანსპორტისა და ადგილობრივი მომსახურების შესახებ საინფორმაციო კვლევა შესაძლებელია კონკრეტული მოთხოვნის შესაბამისად. შესაბამისი მომსახურების პირობები და ფასები განისაზღვრება უშუალოდ დამოუკიდებელ მომწოდებლებთან.</p>
     <div class="grid-2">
       <article class="card">
-        <h3>COMFORT</h3>
-        <div class="price">USD 2,700–3,500</div>
+        <h3 data-i18n="resCard1Title">დამოუკიდებელი კვლევა და კოორდინაცია</h3>
+        <p data-i18n="resCard1Desc">Two Roots აწვდის დამოუკიდებელ კვლევას, რეგიონულ ინფორმაციასა და საკომუნიკაციო/კოორდინაციის დახმარებას.</p>
         <ul>
-          <li data-i18n="pkgPerPerson">1 ადამიანზე (ორადგილიანი განთავსებისას)</li>
-          <li data-i18n="pkgNoFlights">საერთაშორისო ფრენები არ შედის</li>
-          <li data-i18n="pkgSeason">საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე</li>
+          <li data-i18n="resL1">მიმართულებების შედარება და სეზონური კონტექსტი</li>
+          <li data-i18n="resL2">განთავსებისა და ლოგისტიკის საინფორმაციო მიმოხილვა</li>
+          <li data-i18n="resL3">დამოუკიდებელი ადგილობრივი რესურსების მითითება</li>
         </ul>
       </article>
-      <article class="card signature">
-        <h3>SIGNATURE</h3>
-        <div class="price">USD 4,500–6,000</div>
+      <article class="card advisory-dark">
+        <h3 style="color:var(--tr-gold-soft);" data-i18n="resCard2Title">კონტრაქტისა და ანგარიშსწორების პრინციპი</h3>
+        <p data-i18n="resCard2Desc">Two Roots არ ყიდის გაერთიანებულ ტურისტულ პაკეტებს და არ აგროვებს თანხებს ტურისტული პროვაიდერების სახელით.</p>
         <ul>
-          <li data-i18n="pkgPerPerson">1 ადამიანზე (ორადგილიანი განთავსებისას)</li>
-          <li data-i18n="pkgNoFlights">საერთაშორისო ფრენები არ შედის</li>
-          <li data-i18n="pkgSeason">საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე</li>
+          <li data-i18n="resR1">კლიენტები პირდაპირ აფორმებენ ხელშეკრულებას და იხდიან დამოუკიდებელ მომწოდებლებთან</li>
+          <li data-i18n="resR2">Two Roots-მა შესაძლოა მიიღოს ცალკე ანაზღაურება საკუთარი საკონსულტაციო და კოორდინაციის სამუშაოსთვის</li>
+          <li data-i18n="resR3">ხელმისაწვდომობა, პირობები და ფასები დგინდება უშუალოდ მომწოდებლებთან</li>
         </ul>
       </article>
     </div>
-    <div class="notice-box" data-i18n="priceDisclaimer">
-      მითითებული თანხები არის წინასწარი დაგეგმვის საორიენტაციო დიაპაზონი და არა გარანტირებული შეთავაზება.
+    <div class="notice-box" data-i18n="resDisclaimer">
+      Two Roots არ ახორციელებს სასტუმროების პირდაპირ გაყიდვას, დაჯავშნას, საფარის ოპერირებას ან სატრანსპორტო მომსახურებას.
     </div>
   </section>
 
   <section class="section section-dark" id="partner">
     <div class="section-inner">
-      <h2 class="section-title" data-i18n="partnerTitle">ადგილობრივი საოპერაციო პარტნიორი</h2>
+      <h2 class="section-title" data-i18n="partnerTitle">INDEPENDENT LOCAL PROVIDER — KENYA</h2>
       <div class="partner-video-wrap">
         <video class="partner-video" controls playsinline preload="metadata" poster="IMG-20260624-WA0010.jpg">
           <source src="Greattimes-Travel_20261223_3.mp4" type="video/mp4" />
@@ -434,20 +479,23 @@
         <div>
           <h3 style="margin-bottom:0.6rem; color:var(--tr-gold-soft);">Great Times Tours &amp; Travel</h3>
           <p data-i18n="partnerDesc">
-            Great Times Tours &amp; Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში. ოპერაციები, ტრანსფერები და შიდა მარშრუტები თანხმდება პარტნიორთან დაკავშირების შემდეგ.
+            Great Times Tours &amp; Travel არის დამოუკიდებელი ადგილობრივი ტურისტული მომსახურების მიმწოდებელი კენიაში. კომპანია საკუთარი პასუხისმგებლობით სთავაზობს კლიენტებს მის მომსახურებებს. Two Roots-ის როლი შემოიფარგლება დამოუკიდებელი საკონსულტაციო, საინფორმაციო და საჭიროების შემთხვევაში საკომუნიკაციო/კოორდინაციის მომსახურებით.
           </p>
           <p style="margin-top:1rem;">
             <a class="btn btn-gold" href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">greattimestravel.co.ke ↗</a>
           </p>
         </div>
-        <!-- Replace src with the authorized local Great Times safari vehicle photo path if available in assets/ -->
-        <img class="partner-img" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1000&q=80" alt="Kenya safari vehicle" />
+        <div>
+          <img class="partner-img" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1000&q=80" alt="Illustrative photograph of an independent local provider's safari vehicle" />
+          <p class="partner-caption" data-i18n="partnerCaption">Illustrative photograph of an independent local provider's safari vehicle.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" id="inquiry">
-    <h2 class="section-title" data-i18n="inqTitle">მოთხოვნა და კონტაქტი</h2>
+    <h2 class="section-title" data-i18n="inqTitle">KENYA DESTINATION ADVISORY REQUEST</h2>
+    <p class="section-lead" data-i18n="inqLead">მოგვწერეთ კენიის მიმართულებით თქვენთვის საინტერესო საკითხის შესახებ. Two Roots დაგეხმარებათ შესაბამისი საინფორმაციო კვლევის, მიმართულებების მიმოხილვისა და დამოუკიდებელი ადგილობრივი რესურსების შესახებ ინფორმაციის მომზადებაში.</p>
     <div class="contact-bar">
       <a href="https://wa.me/995599426782" target="_blank" rel="noopener">WhatsApp: +995 599 42 67 82</a>
       <a href="mailto:tworoots.travel.georgia@gmail.com">Email: tworoots.travel.georgia@gmail.com</a>
@@ -455,171 +503,289 @@
     <form id="kenya-inquiry-form" class="card">
       <div class="form-grid">
         <div>
-          <label for="pkg" data-i18n="lblPkg">პაკეტი</label>
-          <select id="pkg" name="pkg">
-            <option value="COMFORT (USD 2,700–3,500 indicative)">COMFORT (USD 2,700–3,500)</option>
-            <option value="SIGNATURE (USD 4,500–6,000 indicative)">SIGNATURE (USD 4,500–6,000)</option>
-          </select>
+          <label for="fullName" data-i18n="lblName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Your full name" />
         </div>
         <div>
-          <label for="dates" data-i18n="lblDates">სასურველი თარიღები</label>
-          <input id="dates" name="dates" type="text" placeholder="e.g. Oct 2026" required />
+          <label for="email" data-i18n="lblEmail">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" />
         </div>
         <div>
-          <label for="guests" data-i18n="lblGuests">მოგზაურთა რაოდენობა</label>
-          <input id="guests" name="guests" type="number" min="1" value="2" required />
+          <label for="phone" data-i18n="lblPhone">Phone / WhatsApp</label>
+          <input id="phone" name="phone" type="text" placeholder="+995 ..." />
         </div>
         <div>
-          <label for="room" data-i18n="lblRoom">განთავსება</label>
-          <select id="room" name="room">
-            <option value="Double / Sharing">Double / Sharing</option>
-            <option value="Single">Single</option>
+          <label for="area" data-i18n="lblArea">Area of Interest</label>
+          <select id="area" name="area">
+            <option value="Nairobi" data-i18n="areaNairobi">Nairobi</option>
+            <option value="Maasai Mara" data-i18n="areaMara">Maasai Mara</option>
+            <option value="Lake Nakuru" data-i18n="areaNakuru">Lake Nakuru</option>
+            <option value="Lake Naivasha" data-i18n="areaNaivasha">Lake Naivasha</option>
+            <option value="Amboseli" data-i18n="areaAmboseli">Amboseli</option>
+            <option value="Diani Beach" data-i18n="areaDiani">Diani Beach</option>
+            <option value="Kenya regional travel research" data-i18n="areaRegional">Kenya regional travel research</option>
+            <option value="Multiple destinations" data-i18n="areaMultiple">Multiple destinations</option>
           </select>
         </div>
         <div class="full-width">
-          <label for="ext" data-i18n="lblExt">დამატებითი სურვილები / გაგრძელება</label>
-          <textarea id="ext" name="ext" rows="3" placeholder="Optional marine excursion, Zanzibar extension, etc."></textarea>
+          <label for="advisoryType" data-i18n="lblType">Type of Advisory</label>
+          <select id="advisoryType" name="advisoryType">
+            <option value="Destination Research" data-i18n="typeResearch">Destination Research</option>
+            <option value="Regional Travel Information" data-i18n="typeTravel">Regional Travel Information</option>
+            <option value="Accommodation Information" data-i18n="typeAccommodation">Accommodation Information</option>
+            <option value="Transport and Mobility Research" data-i18n="typeMobility">Transport and Mobility Research</option>
+            <option value="Independent Local Provider Information" data-i18n="typeProvider">Independent Local Provider Information</option>
+            <option value="Cultural and Natural Attractions" data-i18n="typeAttractions">Cultural and Natural Attractions</option>
+            <option value="Other" data-i18n="typeOther">Other</option>
+          </select>
+        </div>
+        <div class="full-width">
+          <label for="ext" data-i18n="lblExt">Additional Information</label>
+          <textarea id="ext" name="ext" rows="3" placeholder="Share your research questions (you may voluntarily mention intended dates or number of travellers if relevant)."></textarea>
         </div>
       </div>
       <div class="cta-row" style="margin-top:1.25rem;">
-        <button type="button" class="btn btn-gold" id="send-wa" data-i18n="btnWa">გაგზავნა WhatsApp-ით</button>
-        <button type="button" class="btn btn-outline" style="color:var(--tr-navy); border-color:var(--tr-navy);" id="send-email" data-i18n="btnEmail">გაგზავნა Email-ით</button>
+        <button type="button" class="btn btn-gold" id="send-wa" data-i18n="btnWa">Request Consultation via WhatsApp</button>
+        <button type="button" class="btn btn-outline" style="color:var(--tr-navy); border-color:var(--tr-navy);" id="send-email" data-i18n="btnEmail">Send Enquiry by Email</button>
       </div>
       <p class="notice-box" style="margin-top:1rem;" data-i18n="inqNotice">
-        მოთხოვნის გაგზავნა არ ნიშნავს ჯავშნის დადასტურებას. საბოლოო შეთავაზება მზადდება ოპერატორთან გადამოწმების შემდეგ.
+        ეს მოთხოვნა წარმოადგენს საკონსულტაციო და საინფორმაციო მიმართვას და არ არის დაჯავშნა ან ტურისტული პაკეტის შეძენა.
       </p>
     </form>
   </section>
 
   <footer>
-    <p>© Two Roots Travel Georgia · <a href="great-experience-east-africa.html" data-i18n="returnLink">← DISCOVER THE GREATER EAST AFRICA EXPERIENCE</a></p>
+    <p>© Two Roots · International Advisory &amp; Coordination · <a href="great-experience-east-africa.html" data-i18n="returnLink">← DISCOVER THE GREATER EAST AFRICA EXPERIENCE</a></p>
+    <p data-i18n="footerDisclaimer">
+      ეს გვერდი წარმოადგენს კენიის მიმართულებების საინფორმაციო და საკონსულტაციო რესურსს. Two Roots არ ყიდის ტურისტულ პაკეტებს და არ ახორციელებს საფარის, ტრანსპორტის ან განთავსების მომსახურებას. დამოუკიდებელი მომწოდებლების მომსახურების პირობები, ხელმისაწვდომობა და ფასები დგინდება უშუალოდ შესაბამის მომწოდებლებთან.
+    </p>
   </footer>
 
   <script>
     const translations = {
       ka: {
         dir: 'ltr',
+        brandSub: 'INTERNATIONAL ADVISORY & COORDINATION',
         returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
-        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
-        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
-        heroSubtitle: '10 დღე / 9 ღამე — Two Roots Signature Kenya. საფარი, კილიმანჯაროს ხედები და ინდოეთის ოკეანის სანაპირო ქართველი მოგზაურებისთვის.',
-        ctaInquiry: 'მოითხოვეთ ინდივიდუალური შეთავაზება',
-        ctaProgram: 'იხილეთ 10-დღიანი პროგრამა',
-        itinTitle: 'შემოთავაზებული 10-დღიანი პროგრამა',
-        itinLead: 'მარშრუტი აერთიანებს კენიის გამორჩეულ ეროვნულ პარკებსა და დიანის ოკეანის სანაპიროს.',
-        thDay: 'დღე',
-        thProg: 'პროგრამა',
-        operatorNotice: 'ეს არის შემოთავაზებული მარშრუტი. ტრანსფერები, შიდა ფრენები და სატრანსპორტო ლოგისტიკა საჭიროებს დადასტურებას ადგილობრივი ოპერატორის მიერ.',
-        pkgTitle: 'განთავსების კატეგორიები',
-        pkgLead: 'წინასწარი საორიენტაციო დიაპაზონები — არ წარმოადგენს მომწოდებლის დადასტურებულ საბოლოო ფასს.',
-        pkgPerPerson: '1 ადამიანზე (ორადგილიანი განთავსებისას)',
-        pkgNoFlights: 'საერთაშორისო ფრენები არ შედის',
-        pkgSeason: 'საბოლოო ფასი დამოკიდებულია სეზონზე, განთავსებასა და ოპერატორის დადასტურებულ კვოტაზე',
-        priceDisclaimer: 'მითითებული თანხები არის წინასწარი დაგეგმვის საორიენტაციო დიაპაზონი და არა გარანტირებული შეთავაზება.',
-        partnerTitle: 'ადგილობრივი საოპერაციო პარტნიორი',
-        partnerDesc: 'Great Times Tours & Travel წარმოადგენს Two Roots Travel Georgia-ს ადგილობრივ საოპერაციო პარტნიორს კენიაში. ოპერაციები, ტრანსფერები და შიდა მარშრუტები თანხმდება პარტნიორთან დაკავშირების შემდეგ.',
-        inqTitle: 'მოთხოვნა და კონტაქტი',
-        lblPkg: 'პაკეტი',
-        lblDates: 'სასურველი თარიღები',
-        lblGuests: 'მოგზაურთა რაოდენობა',
-        lblRoom: 'განთავსება',
-        lblExt: 'დამატებითი სურვილები / გაგრძელება',
-        btnWa: 'გაგზავნა WhatsApp-ით',
-        btnEmail: 'გაგზავნა Email-ით',
-        inqNotice: 'მოთხოვნის გაგზავნა არ ნიშნავს ჯავშნის დადასტურებას. საბოლოო შეთავაზება მზადდება ოპერატორთან გადამოწმების შემდეგ.'
+        eyebrow: 'KENYA DESTINATION ADVISORY',
+        heroTitle: 'KENYA — SAFARI, WILDLIFE & OCEAN DESTINATIONS',
+        heroSubtitle: 'კენიის ბუნებრივი და კულტურული მიმართულებების მიმოხილვა — ნაირობი, მასაი მარა, ნაკურუს ტბა, ნაივაშა, ამბოსელი და დიანის სანაპირო.',
+        heroNote: 'კენიის მიმართულებების კვლევა, რეგიონული მოგზაურობის ინფორმაცია და დამოუკიდებელი ადგილობრივი რესურსების მიმოხილვა.',
+        ctaDestinations: 'Explore Kenya Destinations',
+        ctaInquiry: 'Request Advisory Consultation',
+        routeTitle: 'KENYA — DESTINATION ROUTE RESEARCH',
+        routeLead: 'ქვემოთ წარმოდგენილია კენიის რამდენიმე მნიშვნელოვანი მიმართულების საინფორმაციო მიმოხილვა. მათი გაერთიანება ერთ მოგზაურობაში დამოკიდებულია მოგზაურის ინტერესებზე, სეზონზე, გეოგრაფიულ პირობებსა და დამოუკიდებელი მომწოდებლების შესაძლებლობებზე.',
+        thRef: '№',
+        thDest: 'მიმართულება და კონტექსტი',
+        r1: 'Tbilisi – Nairobi: საერთაშორისო გადაადგილებისა და ჩასვლის ზოგადი ინფორმაცია.',
+        r2: 'Nairobi: დედაქალაქი, ურბანული მიმართულებები და ჟირაფების ცენტრი.',
+        r3: 'Maasai Mara: ველური ბუნების ნაკრძალი და საფარის მიმართულება.',
+        r4: 'Lake Nakuru: ტბა, ფრინველთა სამყარო და ბუნებრივი ლანდშაფტები.',
+        r5: 'Lake Naivasha: მტკნარი წყლის ტბა და მიმდებარე ბუნებრივი გარემო.',
+        r6: 'Amboseli: ველური ბუნება და კილიმანჯაროს ხედები.',
+        r7: 'Diani Beach: ინდოეთის ოკეანის სანაპირო ზოლი და სანაპირო მიმართულებები.',
+        r8: 'Marine excursions: ინფორმაცია აქტივობების შესახებ, რომლებიც ხელმისაწვდომია დამოუკიდებელი ადგილობრივი პროვაიდერების მეშვეობით.',
+        r9: 'Regional mobility: ზოგადი ინფორმაცია მარშრუტებისა და გადაადგილების ვარიანტების შესახებ.',
+        r10: 'International return connections: საერთაშორისო დაბრუნების მარშრუტების ზოგადი ინფორმაცია.',
+        routeNotice: 'ეს ჩამონათვალი წარმოადგენს საინფორმაციო მიმოხილვას და არა ფიქსირებულ ტურისტულ პროგრამას ან გარანტირებულ გრაფიკს. ტრანსფერები, შიდა ფრენები და ლოგისტიკა დამოუკიდებელ მომწოდებლებთან ცალკე შეთანხმებას საჭიროებს.',
+        resTitle: 'ACCOMMODATION & LOCAL SERVICE RESEARCH',
+        resLead: 'კენიის მიმართულებით განთავსების, ტრანსპორტისა და ადგილობრივი მომსახურების შესახებ საინფორმაციო კვლევა შესაძლებელია კონკრეტული მოთხოვნის შესაბამისად. შესაბამისი მომსახურების პირობები და ფასები განისაზღვრება უშუალოდ დამოუკიდებელ მომწოდებლებთან.',
+        resCard1Title: 'დამოუკიდებელი კვლევა და კოორდინაცია',
+        resCard1Desc: 'Two Roots აწვდის დამოუკიდებელ კვლევას, რეგიონულ ინფორმაციასა და საკომუნიკაციო/კოორდინაციის დახმარებას.',
+        resL1: 'მიმართულებების შედარება და სეზონური კონტექსტი',
+        resL2: 'განთავსებისა და ლოგისტიკის საინფორმაციო მიმოხილვა',
+        resL3: 'დამოუკიდებელი ადგილობრივი რესურსების მითითება',
+        resCard2Title: 'კონტრაქტისა და ანგარიშსწორების პრინციპი',
+        resCard2Desc: 'Two Roots არ ყიდის გაერთიანებულ ტურისტულ პაკეტებს და არ აგროვებს თანხებს ტურისტული პროვაიდერების სახელით.',
+        resR1: 'კლიენტები პირდაპირ აფორმებენ ხელშეკრულებას და იხდიან დამოუკიდებელ მომწოდებლებთან',
+        resR2: 'Two Roots-მა შესაძლოა მიიღოს ცალკე ანაზღაურება საკუთარი საკონსულტაციო და კოორდინაციის სამუშაოსთვის',
+        resR3: 'ხელმისაწვდომობა, პირობები და ფასები დგინდება უშუალოდ მომწოდებლებთან',
+        resDisclaimer: 'Two Roots არ ახორციელებს სასტუმროების პირდაპირ გაყიდვას, დაჯავშნას, საფარის ოპერირებას ან სატრანსპორტო მომსახურებას.',
+        partnerTitle: 'INDEPENDENT LOCAL PROVIDER — KENYA',
+        partnerDesc: 'Great Times Tours & Travel არის დამოუკიდებელი ადგილობრივი ტურისტული მომსახურების მიმწოდებელი კენიაში. კომპანია საკუთარი პასუხისმგებლობით სთავაზობს კლიენტებს მის მომსახურებებს. Two Roots-ის როლი შემოიფარგლება დამოუკიდებელი საკონსულტაციო, საინფორმაციო და საჭიროების შემთხვევაში საკომუნიკაციო/კოორდინაციის მომსახურებით.',
+        partnerCaption: 'Illustrative photograph of an independent local provider\'s safari vehicle.',
+        inqTitle: 'KENYA DESTINATION ADVISORY REQUEST',
+        inqLead: 'მოგვწერეთ კენიის მიმართულებით თქვენთვის საინტერესო საკითხის შესახებ. Two Roots დაგეხმარებათ შესაბამისი საინფორმაციო კვლევის, მიმართულებების მიმოხილვისა და დამოუკიდებელი ადგილობრივი რესურსების შესახებ ინფორმაციის მომზადებაში.',
+        lblName: 'Full Name', lblEmail: 'Email', lblPhone: 'Phone / WhatsApp', lblArea: 'Area of Interest',
+        areaNairobi: 'Nairobi', areaMara: 'Maasai Mara', areaNakuru: 'Lake Nakuru', areaNaivasha: 'Lake Naivasha',
+        areaAmboseli: 'Amboseli', areaDiani: 'Diani Beach', areaRegional: 'Kenya regional travel research', areaMultiple: 'Multiple destinations',
+        lblType: 'Type of Advisory',
+        typeResearch: 'Destination Research', typeTravel: 'Regional Travel Information', typeAccommodation: 'Accommodation Information',
+        typeMobility: 'Transport and Mobility Research', typeProvider: 'Independent Local Provider Information',
+        typeAttractions: 'Cultural and Natural Attractions', typeOther: 'Other',
+        lblExt: 'Additional Information',
+        btnWa: 'Request Consultation via WhatsApp',
+        btnEmail: 'Send Enquiry by Email',
+        inqNotice: 'ეს მოთხოვნა წარმოადგენს საკონსულტაციო და საინფორმაციო მიმართვას და არ არის დაჯავშნა ან ტურისტული პაკეტის შეძენა.',
+        footerDisclaimer: 'ეს გვერდი წარმოადგენს კენიის მიმართულებების საინფორმაციო და საკონსულტაციო რესურსს. Two Roots არ ყიდის ტურისტულ პაკეტებს და არ ახორციელებს საფარის, ტრანსპორტის ან განთავსების მომსახურებას. დამოუკიდებელი მომწოდებლების მომსახურების პირობები, ხელმისაწვდომობა და ფასები დგინდება უშუალოდ შესაბამის მომწოდებლებთან.'
       },
       en: {
         dir: 'ltr',
+        brandSub: 'INTERNATIONAL ADVISORY & COORDINATION',
         returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
-        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
-        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
-        heroSubtitle: '10 Days / 9 Nights — Two Roots Signature Kenya. Safari, Kilimanjaro views, and the Indian Ocean coast for Georgian travellers.',
-        ctaInquiry: 'Request a Tailored Quote',
-        ctaProgram: 'View 10-Day Itinerary',
-        itinTitle: 'Proposed 10-Day Itinerary',
-        itinLead: 'A balanced route combining Kenya’s iconic parks with Diani Beach on the Indian Ocean.',
-        thDay: 'Day',
-        thProg: 'Programme',
-        operatorNotice: 'This is a proposed itinerary. Transfers, domestic flights, and transport arrangements require confirmation by the local operator.',
-        pkgTitle: 'Accommodation Categories',
-        pkgLead: 'Preliminary planning figures — NOT confirmed supplier prices.',
-        pkgPerPerson: 'Per person (based on two sharing)',
-        pkgNoFlights: 'International flights are excluded',
-        pkgSeason: 'Final pricing depends on season, accommodation, and confirmed operator quotation',
-        priceDisclaimer: 'Indicative working ranges are for planning only and are not guaranteed offers.',
-        partnerTitle: 'Local Operating Partner',
-        partnerDesc: 'Great Times Tours & Travel serves as the local operating partner in Kenya.',
-        inqTitle: 'Inquiry & Contact',
-        lblPkg: 'Package',
-        lblDates: 'Preferred Travel Dates',
-        lblGuests: 'Number of Travellers',
-        lblRoom: 'Accommodation',
-        lblExt: 'Optional Extensions',
-        btnWa: 'Send via WhatsApp',
-        btnEmail: 'Send via Email',
-        inqNotice: 'Submitting this inquiry does not confirm a booking. Final quotation requires operator verification.'
+        eyebrow: 'KENYA DESTINATION ADVISORY',
+        heroTitle: 'KENYA — SAFARI, WILDLIFE & OCEAN DESTINATIONS',
+        heroSubtitle: 'Explore Kenya through destination research, regional insights and independent local-provider information.',
+        heroNote: 'Independent destination research and travel advisory covering Kenya\'s wildlife reserves, landscapes, regional mobility and Indian Ocean coastline.',
+        ctaDestinations: 'Explore Kenya Destinations',
+        ctaInquiry: 'Request Advisory Consultation',
+        routeTitle: 'KENYA — DESTINATION ROUTE RESEARCH',
+        routeLead: 'Below is an informational overview of key destinations in Kenya. Combining them into a single trip depends on traveller interests, seasonality, geography and independent-provider capacity.',
+        thRef: 'Ref',
+        thDest: 'Destination & Context',
+        r1: 'Tbilisi – Nairobi: international travel and arrival information.',
+        r2: 'Nairobi: capital city, urban attractions and Giraffe Centre.',
+        r3: 'Maasai Mara: wildlife reserve and safari destination.',
+        r4: 'Lake Nakuru: lake, birdlife and natural landscapes.',
+        r5: 'Lake Naivasha: freshwater lake and surrounding natural environment.',
+        r6: 'Amboseli: wildlife and views of Mount Kilimanjaro.',
+        r7: 'Diani Beach: Indian Ocean coastline and coastal destinations.',
+        r8: 'Marine excursions: information about activities available through independent local providers.',
+        r9: 'Regional mobility: general information about routes and transport options.',
+        r10: 'International return connections: general travel information.',
+        routeNotice: 'This reference list is informational only and is not a fixed tour programme or guaranteed schedule. Transfers, domestic flights and logistics require separate arrangements with independent providers.',
+        resTitle: 'ACCOMMODATION & LOCAL SERVICE RESEARCH',
+        resLead: 'Accommodation, transport and local-service information can be researched according to individual requirements. Availability, terms and prices are confirmed directly with the relevant independent providers.',
+        resCard1Title: 'Independent Research & Coordination',
+        resCard1Desc: 'Two Roots provides independent destination research, consultancy and communication/coordination assistance.',
+        resL1: 'Destination comparison and seasonal context',
+        resL2: 'Informational overview of accommodation and logistics',
+        resL3: 'References to independent local resources',
+        resCard2Title: 'Contracting & Payment Model',
+        resCard2Desc: 'Two Roots does not sell combined tourism packages or collect payments on behalf of tourism providers.',
+        resR1: 'Clients contract with and pay independent providers directly',
+        resR2: 'Two Roots may receive separate remuneration for its own consultancy, research and coordination work',
+        resR3: 'Availability, terms and prices are established directly with the relevant providers',
+        resDisclaimer: 'Two Roots does not sell or reserve accommodation, operate safaris or act as a direct transport supplier.',
+        partnerTitle: 'INDEPENDENT LOCAL PROVIDER — KENYA',
+        partnerDesc: 'Great Times Tours & Travel is an independent local tourism-service provider in Kenya. Its services are offered under its own responsibility and separate commercial arrangements. Two Roots provides independent advisory, research and, where requested, communication and coordination assistance.',
+        partnerCaption: 'Illustrative photograph of an independent local provider\'s safari vehicle.',
+        inqTitle: 'KENYA DESTINATION ADVISORY REQUEST',
+        inqLead: 'Share your research questions about Kenya. Two Roots assists with destination research, regional overviews and information on independent local resources.',
+        lblName: 'Full Name', lblEmail: 'Email', lblPhone: 'Phone / WhatsApp', lblArea: 'Area of Interest',
+        areaNairobi: 'Nairobi', areaMara: 'Maasai Mara', areaNakuru: 'Lake Nakuru', areaNaivasha: 'Lake Naivasha',
+        areaAmboseli: 'Amboseli', areaDiani: 'Diani Beach', areaRegional: 'Kenya regional travel research', areaMultiple: 'Multiple destinations',
+        lblType: 'Type of Advisory',
+        typeResearch: 'Destination Research', typeTravel: 'Regional Travel Information', typeAccommodation: 'Accommodation Information',
+        typeMobility: 'Transport and Mobility Research', typeProvider: 'Independent Local Provider Information',
+        typeAttractions: 'Cultural and Natural Attractions', typeOther: 'Other',
+        lblExt: 'Additional Information',
+        btnWa: 'Request Consultation via WhatsApp',
+        btnEmail: 'Send Enquiry by Email',
+        inqNotice: 'This request concerns advisory and information services and is not a booking or purchase of a tourism package.',
+        footerDisclaimer: 'This page is an informational and advisory resource about destinations in Kenya. Two Roots does not sell tourism packages or operate safari, transport or accommodation services. The availability, terms and prices of independent providers\' services are established directly with the relevant providers.'
       },
       ru: {
         dir: 'ltr',
+        brandSub: 'INTERNATIONAL ADVISORY & COORDINATION',
         returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
-        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
-        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
-        heroSubtitle: '10 дней / 9 ночей — Two Roots Signature Kenya. Сафари, виды на Килиманджаро и Индийский океан.',
-        ctaInquiry: 'Запросить расчёт',
-        ctaProgram: 'Смотреть программу',
-        itinTitle: 'Предлагаемая программа на 10 дней',
-        itinLead: 'Маршрут объединяет национальные парки Кении и побережье Диани.',
-        thDay: 'День',
-        thProg: 'Программа',
-        operatorNotice: 'Это предварительный маршрут. Трансферы, внутренние перелёты и транспорт требуют подтверждения местным оператором.',
-        pkgTitle: 'Категории размещения',
-        pkgLead: 'Предварительные ориентировочные суммы — НЕ подтверждённые цены поставщиков.',
-        pkgPerPerson: 'На человека (при двухместном размещении)',
-        pkgNoFlights: 'Международные перелёты не включены',
-        pkgSeason: 'Итоговая цена зависит от сезона, размещения и подтверждённой котировки оператора',
-        priceDisclaimer: 'Указанные диапазоны носят предварительный характер и не являются гарантированным предложением.',
-        partnerTitle: 'Местный операционный партнёр',
-        partnerDesc: 'Great Times Tours & Travel выступает местным операционным партнёром в Кении.',
-        inqTitle: 'Запрос и контакты',
-        lblPkg: 'Пакет',
-        lblDates: 'Предпочитаемые даты',
-        lblGuests: 'Количество путешественников',
-        lblRoom: 'Размещение',
-        lblExt: 'Дополнительные опции',
-        btnWa: 'Отправить в WhatsApp',
-        btnEmail: 'Отправить на Email',
-        inqNotice: 'Отправка запроса не означает подтверждение бронирования.'
+        eyebrow: 'KENYA DESTINATION ADVISORY',
+        heroTitle: 'KENYA — SAFARI, WILDLIFE & OCEAN DESTINATIONS',
+        heroSubtitle: 'Обзор направлений Кении: исследования, региональная аналитика и информация о независимых местных ресурсах.',
+        heroNote: 'Независимое исследование направлений и консультации по заповедникам, ландшафтам, региональной мобильности и побережью Индийского океана.',
+        ctaDestinations: 'Explore Kenya Destinations',
+        ctaInquiry: 'Request Advisory Consultation',
+        routeTitle: 'KENYA — DESTINATION ROUTE RESEARCH',
+        routeLead: 'Ниже приведён информационный обзор ключевых направлений Кении. Объединение точек зависит от интересов путешественника, сезона, географии и возможностей независимых поставщиков.',
+        thRef: '№',
+        thDest: 'Направление и контекст',
+        r1: 'Tbilisi – Nairobi: общая информация о международном перелёте и прибытии.',
+        r2: 'Nairobi: столица, городские локации и Центр жирафов.',
+        r3: 'Maasai Mara: природный заповедник и направление сафари.',
+        r4: 'Lake Nakuru: озеро, орнитофауна и природные ландшафты.',
+        r5: 'Lake Naivasha: пресноводное озеро и окружающая природная среда.',
+        r6: 'Amboseli: дикая природа и виды на Килиманджаро.',
+        r7: 'Diani Beach: побережье Индийского океана и прибрежные направления.',
+        r8: 'Marine excursions: информация об активностях, доступных через независимых местных провайдеров.',
+        r9: 'Regional mobility: общие сведения о маршрутах и вариантах перемещения.',
+        r10: 'International return connections: общая информация об обратных маршрутах.',
+        routeNotice: 'Перечень носит информационный характер и не является фиксированным турпакетом или гарантированным расписанием. Трансферы и логистика согласуются с независимыми поставщиками.',
+        resTitle: 'ACCOMMODATION & LOCAL SERVICE RESEARCH',
+        resLead: 'Информация о размещении, транспорте и местных услугах исследуется под индивидуальный запрос. Наличие, условия и цены подтверждаются напрямую у независимых поставщиков.',
+        resCard1Title: 'Независимое исследование и координация',
+        resCard1Desc: 'Two Roots оказывает исследовательскую, консультационную и коммуникационно-координационную поддержку.',
+        resL1: 'Сравнение направлений и сезонный контекст',
+        resL2: 'Информационный обзор размещения и логистики',
+        resL3: 'Ссылки на независимые местные ресурсы',
+        resCard2Title: 'Модель контрактов и расчётов',
+        resCard2Desc: 'Two Roots не продаёт объединённые турпакеты и не принимает оплату от имени поставщиков туристических услуг.',
+        resR1: 'Клиенты заключают договоры и оплачивают услуги напрямую независимым поставщикам',
+        resR2: 'Two Roots может получать отдельное вознаграждение за собственные консалтинг, исследования и координацию',
+        resR3: 'Наличие, условия и цены определяются напрямую с поставщиками',
+        resDisclaimer: 'Two Roots не продаёт и не бронирует размещение, не организует сафари и не выступает прямым перевозчиком.',
+        partnerTitle: 'INDEPENDENT LOCAL PROVIDER — KENYA',
+        partnerDesc: 'Great Times Tours & Travel — независимый местный поставщик туристических услуг в Кении, действующий под собственную ответственность и по отдельным коммерческим договорённостям. Роль Two Roots ограничивается консультациями, исследованиями и координационной помощью.',
+        partnerCaption: 'Illustrative photograph of an independent local provider\'s safari vehicle.',
+        inqTitle: 'KENYA DESTINATION ADVISORY REQUEST',
+        inqLead: 'Опишите интересующие вопросы по Кении. Two Roots поможет подготовить исследование направлений, обзор и сведения о независимых местных ресурсах.',
+        lblName: 'Full Name', lblEmail: 'Email', lblPhone: 'Phone / WhatsApp', lblArea: 'Area of Interest',
+        areaNairobi: 'Nairobi', areaMara: 'Maasai Mara', areaNakuru: 'Lake Nakuru', areaNaivasha: 'Lake Naivasha',
+        areaAmboseli: 'Amboseli', areaDiani: 'Diani Beach', areaRegional: 'Kenya regional travel research', areaMultiple: 'Multiple destinations',
+        lblType: 'Type of Advisory',
+        typeResearch: 'Destination Research', typeTravel: 'Regional Travel Information', typeAccommodation: 'Accommodation Information',
+        typeMobility: 'Transport and Mobility Research', typeProvider: 'Independent Local Provider Information',
+        typeAttractions: 'Cultural and Natural Attractions', typeOther: 'Other',
+        lblExt: 'Additional Information',
+        btnWa: 'Request Consultation via WhatsApp',
+        btnEmail: 'Send Enquiry by Email',
+        inqNotice: 'Запрос касается консультационных и информационных услуг и не является бронированием или покупкой турпакета.',
+        footerDisclaimer: 'Страница является информационно-консультационным ресурсом по направлениям Кении. Two Roots не продаёт турпакеты и не оказывает услуги сафари, транспорта или размещения. Условия, наличие и цены определяются напрямую у независимых поставщиков.'
       },
       ar: {
         dir: 'rtl',
+        brandSub: 'INTERNATIONAL ADVISORY & COORDINATION',
         returnLink: '← DISCOVER THE GREATER EAST AFRICA EXPERIENCE',
-        eyebrow: 'TWO ROOTS SIGNATURE KENYA',
-        heroTitle: 'KENYA — SAFARI & OCEAN EXPERIENCE',
-        heroSubtitle: '10 أيام / 9 ليالٍ — رحلة سفاري كينيا وإطلالات كليمنجارو وشاطئ دياني.',
-        ctaInquiry: 'اطلب عرض سعر',
-        ctaProgram: 'عرض برنامج 10 أيام',
-        itinTitle: 'البرنامج المقترح لمدة 10 أيام',
-        itinLead: 'مسار يجمع بين أشهر محميات كينيا وساحل المحيط الهندي.',
-        thDay: 'اليوم',
-        thProg: 'البرنامج',
-        operatorNotice: 'هذا برنامج مقترح. تتطلب التنقلات والرحلات الداخلية تأكيداً من المشغل المحلي.',
-        pkgTitle: 'فئات الإقامة',
-        pkgLead: 'أرقام تخطيطية أولية وليست أسعاراً مؤكدة من الموردين.',
-        pkgPerPerson: 'للشخص الواحد (بناءً على إقامة لشخصين)',
-        pkgNoFlights: 'لا تشمل تذاكر الطيران الدولية',
-        pkgSeason: 'يعتمد السعر النهائي على الموسم ومكان الإقامة وعرض السعر المؤكد',
-        priceDisclaimer: 'الأسعار التقديرية هي لأغراض التخطيط فقط وليست عروضاً مضمونة.',
-        partnerTitle: 'الشريك التشغيلي المحلي',
-        partnerDesc: 'تعمل Great Times Tours & Travel كشريك تشغيلي محلي في كينيا.',
-        inqTitle: 'الاستفسار والتواصل',
-        lblPkg: 'الباقة',
-        lblDates: 'تواريخ السفر المفضلة',
-        lblGuests: 'عدد المسافرين',
-        lblRoom: 'نوع الإقامة',
-        lblExt: 'إضافات اختيارية',
-        btnWa: 'إرسال عبر واتساب',
-        btnEmail: 'إرسال عبر البريد الإلكتروني',
-        inqNotice: 'إرسال هذا الطلب لا يعني تأكيد الحجز.'
+        eyebrow: 'KENYA DESTINATION ADVISORY',
+        heroTitle: 'KENYA — SAFARI, WILDLIFE & OCEAN DESTINATIONS',
+        heroSubtitle: 'استكشف كينيا عبر أبحاث الوجهات والرؤى الإقليمية ومعلومات المزودين المحليين المستقلين.',
+        heroNote: 'أبحاث مستقلة للوجهات واستشارات سفر تغطي محميات كينيا ومناظرها والتنقل الإقليمي وساحل المحيط الهندي.',
+        ctaDestinations: 'Explore Kenya Destinations',
+        ctaInquiry: 'Request Advisory Consultation',
+        routeTitle: 'KENYA — DESTINATION ROUTE RESEARCH',
+        routeLead: 'فيما يلي نظرة معلوماتية على وجهات رئيسية في كينيا، ويعتمد الجمع بينها على اهتمامات المسافر والموسم والجغرافيا وقدرات المزودين المستقلين.',
+        thRef: 'الرقم',
+        thDest: 'الوجهة والسياق',
+        r1: 'Tbilisi – Nairobi: معلومات عامة عن السفر الدولي والوصول.',
+        r2: 'Nairobi: العاصمة والمعالم الحضرية ومركز الزرافات.',
+        r3: 'Maasai Mara: محمية حياة برية ووجهة سفاري.',
+        r4: 'Lake Nakuru: بحيرة وطيور ومناظر طبيعية.',
+        r5: 'Lake Naivasha: بحيرة عذبة والبيئة الطبيعية المحيطة.',
+        r6: 'Amboseli: حياة برية وإطلالات على جبل كليمنجارو.',
+        r7: 'Diani Beach: ساحل المحيط الهندي والوجهات الساحلية.',
+        r8: 'Marine excursions: معلومات عن الأنشطة المتاحة عبر مزودين محليين مستقلين.',
+        r9: 'Regional mobility: معلومات عامة عن المسارات وخيارات التنقل.',
+        r10: 'International return connections: معلومات عامة عن مسارات العودة الدولية.',
+        routeNotice: 'هذه القائمة مرجعية معلوماتية وليست برنامجاً سياحياً ثابتاً أو جدولاً مضموناً، وتتطلب التنقلات واللوجستيات اتفاقاً مستقلاً مع المزودين.',
+        resTitle: 'ACCOMMODATION & LOCAL SERVICE RESEARCH',
+        resLead: 'يمكن البحث في معلومات الإقامة والنقل والخدمات المحلية وفق المتطلبات الفردية، ويتم تأكيد التوافر والشروط والأسعار مباشرة مع المزودين المستقلين.',
+        resCard1Title: 'بحث وتنسيق مستقل',
+        resCard1Desc: 'تقدم Two Roots أبحاثاً مستقلة للوجهات واستشارات ومساعدة في التواصل والتنسيق.',
+        resL1: 'مقارنة الوجهات والسياق الموسمي',
+        resL2: 'نظرة معلوماتية على الإقامة واللوجستيات',
+        resL3: 'مراجع للموارد المحلية المستقلة',
+        resCard2Title: 'نموذج التعاقد والدفع',
+        resCard2Desc: 'لا تبيع Two Roots باقات سياحية مجمعة ولا تجمع مدفوعات نيابة عن مزودي الخدمات السياحية.',
+        resR1: 'يتعاقد العملاء ويدفعون مباشرة للمزودين المستقلين',
+        resR2: 'قد تتقاضى Two Roots مقابلاً منفصلاً عن أعمال الاستشارة والبحث والتنسيق الخاصة بها',
+        resR3: 'يُحدد التوافر والشروط والأسعار مباشرة مع المزودين المعنيين',
+        resDisclaimer: 'لا تبيع Two Roots الإقامة أو تحجزها ولا تشغل رحلات السفاري أو خدمات النقل المباشرة.',
+        partnerTitle: 'INDEPENDENT LOCAL PROVIDER — KENYA',
+        partnerDesc: 'تُعد Great Times Tours & Travel مزوداً محلياً مستقلاً للخدمات السياحية في كينيا وتعمل تحت مسؤوليتها الخاصة وترتيبات تجارية مستقلة، بينما يقتصر دور Two Roots على الاستشارة والبحث والمساعدة التنسيقية.',
+        partnerCaption: 'Illustrative photograph of an independent local provider\'s safari vehicle.',
+        inqTitle: 'KENYA DESTINATION ADVISORY REQUEST',
+        inqLead: 'شاركنا استفساراتك البحثية حول كينيا لتساعدك Two Roots في إعداد نظرة على الوجهات ومعلومات الموارد المحلية المستقلة.',
+        lblName: 'Full Name', lblEmail: 'Email', lblPhone: 'Phone / WhatsApp', lblArea: 'Area of Interest',
+        areaNairobi: 'Nairobi', areaMara: 'Maasai Mara', areaNakuru: 'Lake Nakuru', areaNaivasha: 'Lake Naivasha',
+        areaAmboseli: 'Amboseli', areaDiani: 'Diani Beach', areaRegional: 'Kenya regional travel research', areaMultiple: 'Multiple destinations',
+        lblType: 'Type of Advisory',
+        typeResearch: 'Destination Research', typeTravel: 'Regional Travel Information', typeAccommodation: 'Accommodation Information',
+        typeMobility: 'Transport and Mobility Research', typeProvider: 'Independent Local Provider Information',
+        typeAttractions: 'Cultural and Natural Attractions', typeOther: 'Other',
+        lblExt: 'Additional Information',
+        btnWa: 'Request Consultation via WhatsApp',
+        btnEmail: 'Send Enquiry by Email',
+        inqNotice: 'يتعلق هذا الطلب بالخدمات الاستشارية والمعلوماتية وليس حجزاً أو شراء باقة سياحية.',
+        footerDisclaimer: 'هذه الصفحة مورد معلوماتي واستشاري حول وجهات كينيا. لا تبيع Two Roots باقات سياحية ولا تشغل خدمات السفاري أو النقل أو الإقامة، ويُحدد التوافر والشروط والأسعار مباشرة مع المزودين المعنيين.'
       }
     };
 
@@ -641,12 +807,13 @@
     });
 
     function buildMessage() {
-      const pkg = document.getElementById('pkg').value;
-      const dates = document.getElementById('dates').value || 'Not specified';
-      const guests = document.getElementById('guests').value || '2';
-      const room = document.getElementById('room').value;
-      const ext = document.getElementById('ext').value || 'None';
-      return `Kenya 10-Day Tour Inquiry (Two Roots Travel Georgia)\nPackage: ${pkg}\nDates: ${dates}\nTravellers: ${guests}\nAccommodation: ${room}\nExtensions: ${ext}\n\nNote: This is an inquiry, not a confirmed booking.`;
+      const fullName = document.getElementById('fullName').value.trim() || 'Not specified';
+      const email = document.getElementById('email').value.trim() || 'Not specified';
+      const phone = document.getElementById('phone').value.trim() || 'Not specified';
+      const area = document.getElementById('area').value;
+      const advisoryType = document.getElementById('advisoryType').value;
+      const ext = document.getElementById('ext').value.trim() || 'None';
+      return `Kenya Destination Advisory Request (Two Roots — International Advisory & Coordination)\nFull Name: ${fullName}\nEmail: ${email}\nPhone / WhatsApp: ${phone}\nArea of Interest: ${area}\nType of Advisory: ${advisoryType}\nAdditional Information: ${ext}\n\nNote: Advisory and information request only; not a booking or tourism package purchase.`;
     }
 
     document.getElementById('send-wa').addEventListener('click', () => {
@@ -655,7 +822,7 @@
     });
 
     document.getElementById('send-email').addEventListener('click', () => {
-      const subject = encodeURIComponent('Kenya 10-Day Tour Inquiry — Two Roots Travel Georgia');
+      const subject = encodeURIComponent('Kenya Destination Advisory Request — Two Roots');
       const body = encodeURIComponent(buildMessage());
       window.location.href = `mailto:tworoots.travel.georgia@gmail.com?subject=${subject}&body=${body}`;
     });
