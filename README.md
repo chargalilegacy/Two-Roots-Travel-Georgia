@@ -56,13 +56,16 @@ This repository contains the updated `index.html` transformation from the previo
 ## Recent Updates
 
 - Updated the header partner badge text from **„პარტნიორი ნატახტარი“** to **„პარტნიორი Two Roots“** (English: `PARTNER` / `TWO ROOTS`).
+- Refined the **Direct Settlement** wording in both Georgian and English to clearly state that third-party service fees are paid directly to providers and not collected by Two Roots.
+- Updated the **Dubai / UAE** card image to `Screenshot_20270101_170217_Gallery.jpg` and the **Middle East** pillar image to `Screenshot_20270101_170157_Gallery.jpg`[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
 - Removed the outbound feature banner (`file_00000000f1a08211803ee8b1c248bcfe.png`) below the *International Destinations* section heading.
-- Removed all references to `file_00000000e4b482119c3bd53e837c4a6c.png` (replaced in the Middle East pillar and Dubai / UAE card with `file_00000000a33c8211894fcb81bf6c32e8.png`, and updated the Jordan image fallback to `Screenshot_20261209_000150_ChatGPT.jpg`).
+- Removed all references to `file_00000000e4b482119c3bd53e837c4a6c.png` (and updated the Jordan image fallback to `Screenshot_20261209_000150_ChatGPT.jpg`).
 
 ---
 
 ## Deployment & Configuration
 
 1. Replace the existing `index.html` in the repository root (`chargalilegacy/Two-Roots-Travel-Georgia`).
-2. *(Optional)* Set `ECOSYSTEM_INTEGRATION.contactEndpoint` inside the `<script>` block to enable direct Cloudflare Worker JSON submissions.
-3. Verify `great-experience-east-africa.html` and all active media assets remain present in the repository root.
+2. Upload the referenced media assets (including `Screenshot_20270101_170217_Gallery.jpg` and `Screenshot_20270101_170157_Gallery.jpg`) to the repository root[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
+3. *(Optional)* Set `ECOSYSTEM_INTEGRATION.contactEndpoint` inside the `<script>` block to enable direct Cloudflare Worker JSON submissions.
+4. Verify `great-experience-east-africa.html` and all active media assets remain present in the repository root.
