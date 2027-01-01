@@ -53,8 +53,9 @@ This repository contains the updated `index.html` transformation from the previo
 
 ---
 
-## Recent Media Updates
+## Recent Updates
 
+- Updated the header partner badge text from **„პარტნიორი ნატახტარი“** to **„პარტნიორი Two Roots“** (English: `PARTNER` / `TWO ROOTS`).
 - Removed the outbound feature banner (`file_00000000f1a08211803ee8b1c248bcfe.png`) below the *International Destinations* section heading.
 - Removed all references to `file_00000000e4b482119c3bd53e837c4a6c.png` (replaced in the Middle East pillar and Dubai / UAE card with `file_00000000a33c8211894fcb81bf6c32e8.png`, and updated the Jordan image fallback to `Screenshot_20261209_000150_ChatGPT.jpg`).
 
