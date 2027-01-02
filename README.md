@@ -1,42 +1,39 @@
 # Two Roots — International Advisory & Coordination
 
-დამოუკიდებელი საერთაშორისო საკონსულტაციო და კოორდინაციის ვებ-პლატფორმა, რომელიც აკავშირებს კლიენტებს, ინფორმაციასა და დამოუკიდებელ მომსახურების მომწოდებლებს **საქართველოში**, **აღმოსავლეთ აფრიკასა** და **ახლო აღმოსავლეთში**.
+Independent travel, destination, business and aviation consultancy platform connecting **Georgia**, **East Africa** and the **Middle East**.
 
-**Live URL:** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
+- **Live GitHub Pages:** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
+- **Partner Portal:** `https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/`
+- **Regional Partner (East Africa):** [Great Times Tours & Travel](https://greattimestravel.co.ke/)
 
----
+## Overview
 
-## ძირითადი მიმართულებები
+**Two Roots** operates as an independent advisory and coordination hub rather than a direct tour operator, airline, yacht owner or booking engine. The site maintains clear separation between:
+- **Advisory & Coordination** (research, planning guidance, preliminary introductions)
+- **Independent Third-Party Providers** (direct contracting and settlement with licensed local operators)
 
-* **საქართველო:** ჩარგალი და ვაჟა-ფშაველა, ყაზბეგი, ტრადიციული სუფრა და ინფორმაცია მესამე პირის აქტივობებზე.
-* **საერთაშორისო მიმართულებები:** კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი / UAE, იორდანია.
-* **კერძო ავიაციის კონსულტაცია:** საინფორმაციო მიმოხილვა, მარშრუტების კვლევა და კოორდინაცია (Two Roots არ ახორციელებს ფრენების ოპერირებას).
-* **07 — ექსკლუზიური გამოცდილებები და სპეციალური წვდომა:**
-  * ვერტმფრენით ფრენა და საჰაერო გამოცდილებები
-  * კერძო იახტა და საზღვაო გამოცდილებები (ინდოეთის ოკეანე, ხმელთაშუა ზღვა)
-  * განსაკუთრებული ბუნებრივი თავგადასავლები
-  * სპორტული თევზაობა (ინდოეთის ოკეანე და ვიქტორიას ტბა)
-* **რეგიონული მიმოხილვები (`#news`):** ბმული გვერდზე `great-experience-east-africa.html`.
+## Key Sections & Features
 
----
+- **Multilingual UI (`KA` / `EN` / `RU`):** Client-side language switcher updating metadata, labels, placeholders, image `alt` attributes and editorial cards.
+- **Georgia Destination Insights:** Chargali & Vazha-Pshavela, Kazbegi & Highlands, Traditional Supra, plus third-party activity notes.
+- **International Destinations:** Kenya, Uganda, Tanzania, Egypt, Dubai / UAE and Jordan (including `Jordan%20.png` asset handling).
+- **Private Aviation Advisory:** Charter information, ground mobility notes and route research disclosures.
+- **Exclusive Experiences & Special Access (07):**
+  - Helicopter experiences
+  - Private yacht & marine experiences
+  - Exclusive nature & adventure
+  - Sport fishing (Indian Ocean & Lake Victoria) with dynamic form fields in `#bookingForm`
+- **Editorial Selection (`#news`):** Links to `great-experience-east-africa.html`.
+- **Advisory Consultation Request (`#booking`):** Client-side validation, honeypot field, optional Cloudflare Worker endpoint (`ECOSYSTEM_INTEGRATION.contactEndpoint`), plus **WhatsApp** and **Email** fallback dispatch.
 
-## ტექნიკური მახასიათებლები
-
-* **მრავალენოვანი მხარდაჭერა:** `KA` (ნაგულისხმევი), `EN`, `RU` (`UI_STRINGS` სისტემით).
-* **საკონსულტაციო ფორმა (`#booking`):** დინამიკური ველები სპორტული თევზაობისთვის, honeypot-დაცვა, WhatsApp (`wa.me`) და `mailto:` გაგზავნა, ასევე მზა hook (`ECOSYSTEM_INTEGRATION.contactEndpoint`) Cloudflare Worker-ისთვის.
-* **სტატიკური არქიტექტურა:** ერთფაილიანი HTML/CSS/JS (`index.html`), მზად GitHub Pages-ზე ან Cloudflare Pages-ზე გასაშვებად.
-
----
-
-## ფაილების სტრუქტურა (მოლოდინის მიხედვით)
+## Repository Structure
 
 ```text
 .
 ├── index.html
 ├── great-experience-east-africa.html
 ├── README.md
-├── Screenshot_20261130_091925_ChatGPT.jpg
-├── Screenshot_20261209_000414_ChatGPT.jpg
+├── Jordan .png                 # Note: prefer renaming to Jordan.png to avoid URL spaces
 ├── Ugandaa.png
 ├── Greattimes-Travel_20261222_3.mp4
-└── ... (სხვა სურათები და ვიდეო ფაილები)
+└── *.jpg / *.png               # Visual assets & editorial imagery
