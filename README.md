@@ -1,48 +1,59 @@
-# Two Roots International Advisory & Coordination
+# Two Roots — International Advisory, Coordination & Exclusive Experiences
 
-სტატიკური საერთაშორისო საკონსულტაციო და კოორდინაციის ვებპლატფორმა, რომელიც აერთიანებს მიმართულებების კვლევას, ბიზნეს- და ავიაციის კონსულტაციასა და რეგიონულ ინფორმაციას **საქართველოში, აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში**.
+Independent travel, destination, business and aviation advisory platform connecting **Georgia**, **East Africa**, and **the Middle East**, with dedicated sections for **Exclusive Experiences & Special Access** (helicopter flights, private yachts, nature expeditions, and sport fishing).
 
-- **Live URL (GitHub Pages):** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
-- **Secondary Portal:** `https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/`
-- **East Africa Page:** `great-experience-east-africa.html`
-
----
-
-## ძირითადი მიმართულებები (`#home`)
-
-1. **Destination Advisory** — რეგიონული კვლევა და დაგეგმვის კონსულტაცია.
-2. **Business Travel Advisory** — საქმიანი ვიზიტებისა და რეგიონული კონტექსტის კონსულტაცია.
-3. **Corporate & MICE Advisory** — კვლევა და წინასწარი კოორდინაცია.
-4. **International Partner Network** — ინფორმაცია დამოუკიდებელ ადგილობრივ მომწოდებლებზე.
-5. **Private Aviation Advisory (`#charter`)** — ინფორმაცია, მოთხოვნებში დახმარება და კოორდინაცია დამოუკიდებელ ოპერატორებთან.
-6. **Culture & Heritage Insights (`#tours`)** — საქართველოს კულტურული, ისტორიული და ლიტერატურული კონტექსტი (ჩარგალი, ყაზბეგი, სუფრა).
-7. **Exclusive Experiences & Special Access (`#exclusive-experiences`)** — ინდივიდუალური კვლევა და წინასწარი კოორდინაცია უფლებამოსილ ადგილობრივ ოპერატორებთან:
-   - ვერტმფრენით ფრენა და საჰაერო გამოცდილებები
-   - კერძო იახტა და საზღვაო გამოცდილებები (ინდოეთის ოკეანე, ხმელთაშუა ზღვა)
-   - განსაკუთრებული ბუნებრივი თავგადასავლები
-   - სპორტული თევზაობა (ინდოეთის ოკეანე: კენია, ტანზანია, ზანზიბარი; ვიქტორიას ტბა: კენია, უგანდა, ტანზანია)
+- **Live Site (GitHub Pages):** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
+- **Languages:** Georgian (`KA`), English (`EN`), Russian (`RU`)
+- **Contact Email:** `tworoots.travel.georgia@gmail.com`
+- **WhatsApp / Phone:** `+995 599 42 67 82`
 
 ---
 
-## ტექნიკური სტრუქტურა
+## Key Sections & Features
 
-- **ფორმატი:** Single-file სტატიკური `index.html` (CSS + Vanilla JS, სერვერული ბაზის გარეშე).
-- **ენები:** `KA` (ნაგულისხმევი), `EN`, `RU` — დინამიკური გადართვით (`UI_STRINGS`, `hreflang`, `alt` და `meta` ტეგების განახლებით).
-- **მოთხოვნების მარშრუტიზაცია (`#booking`):**
-  - დინამიკური დამატებითი ველები `Sport Fishing & Fishing Expeditions` არჩევისას.
-  - `ECOSYSTEM_INTEGRATION.contactEndpoint` (Cloudflare Worker — საჭიროებისამებრ ჩასასმელი URL).
-  - სარეზერვო არხები: **WhatsApp** (`+995 599 42 67 82`) და **Email** (`mailto:tworoots.travel.georgia@gmail.com`).
+- **Advisory Pillars (`01–07`):** Destination Advisory, Business Travel Advisory, Corporate & MICE Advisory, International Partner Network, Private Aviation Advisory, Culture & Heritage Insights, and Exclusive Experiences & Special Access.
+- **Georgia Overview (`#tours`):** Chargali & Vazha-Pshavela, Kazbegi & Mountain Regions, Traditional Supra, plus third-party activity notes.
+- **International Destinations (`#outbound`):** Kenya, Uganda, Tanzania, Egypt, Dubai / UAE, and Jordan.
+- **Private Aviation Advisory (`#charter`):** Informational overview and preliminary enquiry assistance (non-operator disclaimer).
+- **Exclusive Experiences (`#exclusive-experiences`):**
+  - `01` Helicopter Experiences
+  - `02` Private Yacht & Marine Experiences (`file_1798916646999.jpg`)
+  - `03` Exclusive Nature & Adventure
+  - `04` Sport Fishing — Indian Ocean & Lake Victoria (`file_1798916517835.jpg`) with dynamic fishing parameters inside the consultation form.
+- **Editorial Selection (`#news`):** Links to `great-experience-east-africa.html`.
+- **Consultation Form (`#booking`):** Supports client-side validation, honeypot trap, optional Cloudflare Worker endpoint (`ECOSYSTEM_INTEGRATION.contactEndpoint`), WhatsApp deep-link, and `mailto:` fallback.
 
 ---
 
-## რეპოზიტორიის ფაილები (მოლოდინი)
+## Repository Media Assets (Referenced in `index.html`)
 
-```text
-├── index.html
-├── great-experience-east-africa.html
-├── README.md
-├── Screenshot_20261130_091925_ChatGPT.jpg
-├── Screenshot_20261209_000414_ChatGPT.jpg
-├── Screenshot_20261211_005721_Chrome.jpg
-├── Greattimes-Travel_20261222_3.mp4
-└── file_*.png / Screenshot_*.jpg   # სექციების ვიზუალური აქტივები
+| Asset File | Usage |
+| :--- | :--- |
+| `Screenshot_20261130_091925_ChatGPT.jpg` | Header & Ecosystem logo |
+| `Screenshot_20261209_000414_ChatGPT.jpg` | Hero banner, Charter hero & Contact video poster |
+| `file_1798916646999.jpg` | `02` Private Yacht & Marine Experiences |
+| `file_1798916517835.jpg` | `04` Sport Fishing (Indian Ocean & Lake Victoria) |
+| `Greattimes-Travel_20261222_3.mp4` | East Africa / Kenya destination video |
+
+---
+
+## Configuration
+
+Update `ECOSYSTEM_INTEGRATION.contactEndpoint` inside `<script>` in `index.html` when wiring the form to a Cloudflare Worker:
+
+```javascript
+const ECOSYSTEM_INTEGRATION = {
+  contactEndpoint: "[https://your-worker.workers.dev/contact](https://your-worker.workers.dev/contact)",
+  directionRouting: {
+    "Destination Research": "advisory-destination",
+    "Business Travel Advisory": "advisory-business",
+    "Corporate & MICE Advisory": "advisory-mice",
+    "Private Aviation Advisory": "advisory-aviation",
+    "Helicopter Experiences": "advisory-helicopter",
+    "Private Yacht & Marine Experiences": "advisory-yacht-marine",
+    "Exclusive Nature & Adventure": "advisory-nature-adventure",
+    "Sport Fishing & Fishing Expeditions": "advisory-sport-fishing",
+    "Cultural & Heritage Insights": "advisory-culture",
+    "Regional Business Connections": "advisory-connections"
+  }
+};
