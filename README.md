@@ -1,34 +1,42 @@
 # Two Roots — International Advisory & Coordination
 
-Lightweight static web landing page for **Two Roots**, an independent travel, business, destination consultancy, and coordination platform connecting **Georgia**, **East Africa**, and the **Middle East**.
+დამოუკიდებელი საერთაშორისო საკონსულტაციო და კოორდინაციის ვებ-პლატფორმა, რომელიც აკავშირებს კლიენტებს, ინფორმაციასა და დამოუკიდებელ მომსახურების მომწოდებლებს **საქართველოში**, **აღმოსავლეთ აფრიკასა** და **ახლო აღმოსავლეთში**.
 
-> **Scope & Disclaimer:** Two Roots operates as an independent advisory and coordination platform. Third-party providers (aviation, maritime, sport fishing, hospitality, ground transport, and regional tour operators) operate independently and contract/settle directly with clients.
-
----
-
-## Key Features
-
-- **Multilingual UI (`KA` / `EN` / `RU`):** Instant client-side switching with localized titles, meta tags, alt texts, placeholders, and editorial cards.
-- **Advisory Pillars & Sections:**
-  - **Georgia Destination Insights:** Chargali & Vazha-Pshavela, Kazbegi & Highlands, Traditional Supra, and third-party activity notes.
-  - **International Destinations:** Kenya, Uganda, Tanzania, Egypt, Dubai / UAE, and Jordan.
-  - **Private Aviation Advisory:** Charter information, ground mobility context, and route research (`file_1798919164824.jpg` on the `01 · Charter Information` card).
-  - **Exclusive Experiences & Special Access:** Helicopter experiences, private yachts, nature expeditions, and sport fishing (Indian Ocean & Lake Victoria) with dynamic extra fields in the inquiry form.
-  - **Editorial Selection (`#news`):** Regional overview linking to `great-experience-east-africa.html`.
-- **Inquiry Workflows:**
-  - Optional Cloudflare Worker endpoint (`ECOSYSTEM_INTEGRATION.contactEndpoint`) with honeypot spam check.
-  - Direct **WhatsApp** (`+995 599 42 67 82`) and **Email** (`tworoots.travel.georgia@gmail.com`) pre-filled inquiry generators.
+**Live URL:** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
 
 ---
 
-## Repository Structure
+## ძირითადი მიმართულებები
+
+* **საქართველო:** ჩარგალი და ვაჟა-ფშაველა, ყაზბეგი, ტრადიციული სუფრა და ინფორმაცია მესამე პირის აქტივობებზე.
+* **საერთაშორისო მიმართულებები:** კენია, უგანდა, ტანზანია, ეგვიპტე, დუბაი / UAE, იორდანია.
+* **კერძო ავიაციის კონსულტაცია:** საინფორმაციო მიმოხილვა, მარშრუტების კვლევა და კოორდინაცია (Two Roots არ ახორციელებს ფრენების ოპერირებას).
+* **07 — ექსკლუზიური გამოცდილებები და სპეციალური წვდომა:**
+  * ვერტმფრენით ფრენა და საჰაერო გამოცდილებები
+  * კერძო იახტა და საზღვაო გამოცდილებები (ინდოეთის ოკეანე, ხმელთაშუა ზღვა)
+  * განსაკუთრებული ბუნებრივი თავგადასავლები
+  * სპორტული თევზაობა (ინდოეთის ოკეანე და ვიქტორიას ტბა)
+* **რეგიონული მიმოხილვები (`#news`):** ბმული გვერდზე `great-experience-east-africa.html`.
+
+---
+
+## ტექნიკური მახასიათებლები
+
+* **მრავალენოვანი მხარდაჭერა:** `KA` (ნაგულისხმევი), `EN`, `RU` (`UI_STRINGS` სისტემით).
+* **საკონსულტაციო ფორმა (`#booking`):** დინამიკური ველები სპორტული თევზაობისთვის, honeypot-დაცვა, WhatsApp (`wa.me`) და `mailto:` გაგზავნა, ასევე მზა hook (`ECOSYSTEM_INTEGRATION.contactEndpoint`) Cloudflare Worker-ისთვის.
+* **სტატიკური არქიტექტურა:** ერთფაილიანი HTML/CSS/JS (`index.html`), მზად GitHub Pages-ზე ან Cloudflare Pages-ზე გასაშვებად.
+
+---
+
+## ფაილების სტრუქტურა (მოლოდინის მიხედვით)
 
 ```text
 .
-├── index.html                              # Main multilingual landing page
-├── great-experience-east-africa.html       # East Africa editorial overview page
-├── file_1798919164824.jpg                  # Charter Information card media
-├── Screenshot_20261130_091925_ChatGPT.jpg    # Brand logo
-├── Screenshot_20261209_000414_ChatGPT.jpg    # Hero & aviation advisory banner
-├── Greattimes-Travel_20261222_3.mp4        # Regional highlights media
-└── README.md
+├── index.html
+├── great-experience-east-africa.html
+├── README.md
+├── Screenshot_20261130_091925_ChatGPT.jpg
+├── Screenshot_20261209_000414_ChatGPT.jpg
+├── Ugandaa.png
+├── Greattimes-Travel_20261222_3.mp4
+└── ... (სხვა სურათები და ვიდეო ფაილები)
