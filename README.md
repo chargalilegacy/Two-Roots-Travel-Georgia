@@ -1,71 +1,47 @@
 # Two Roots — International Advisory & Coordination
 
-**Georgia · East Africa · Middle East**  
-*Connecting Places, People & Opportunities*
+**Repository / Website:** `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
 
-GitHub Pages: `https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/`
-
----
-
-## Overview
-
-**Two Roots International Advisory & Coordination** is an independent consultancy, research, and coordination platform connecting clients with independent third-party service providers across **Georgia**, **East Africa**, and the **Middle East**.
-
-This repository contains the updated `index.html` transformation from the previous *Two Roots Travel Georgia* tourism-sales positioning to an independent advisory and coordination model.
+საერთაშორისო საკონსულტაციო და კოორდინაციის პლატფორმის სტატიკური ვებსაიტი, რომელიც აკავშირებს **საქართველოს**, **აღმოსავლეთ აფრიკასა** და **ახლო აღმოსავლეთს**. პროექტი აგებულია როგორც 4-ენოვანი (`ka`, `en`, `ru`, `ar`, `RTL` მხარდაჭერით არაბულისთვის) GitHub Pages-ზე გასაშვები `index.html` ფაილი.
 
 ---
 
-## Scope of Services
+## პოზიციონირება და სამართლებრივი ჩარჩო
 
-1. **Destination Advisory** — Destination information, regional research, travel planning consultancy, and tailored insights.
-2. **Business Travel Advisory** — Consultancy for business visits, regional business travel research, and coordination.
-3. **Corporate & MICE Advisory** — Research and preliminary coordination for corporate meetings, events, and engagements.
-4. **International Partner Network** — Information about independent local service providers and regional partners.
-5. **Private Aviation Advisory** — Independent consultancy, enquiry assistance, route research, and preliminary coordination with independent aviation operators.
-6. **Culture & Heritage Insights** — Cultural information, historical context, literary destinations (including Chargali & Vazha-Pshavela), and heritage research.
-
----
-
-## Business & Payment Model Clarity
-
-- **Separate Consultancy Scope:** Two Roots provides its own consultancy, research, and coordination services under separate client arrangements.
-- **Independent Providers:** Third-party service providers (accommodation, transport, guides, activity operators, aviation operators) operate independently and contract directly with clients.
-- **Direct Settlement:** Clients pay third-party providers directly for services purchased from them. No third-party tourism, activity, or aviation payments are collected through this website's enquiry form.
-- **No Operational or Regulatory Claims:** Two Roots does not operate tours, packages, safety supervision, or aircraft, and does not claim legal exemptions, licences, or regulatory approvals.
+**Two Roots** ფუნქციონირებს მხოლოდ როგორც **დამოუკიდებელი კვლევის, საკონსულტაციო და წინასწარი კოორდინაციის პლატფორმა**:
+* არ წარმოადგენს პირდაპირ ტუროპერატორს, ავიაკომპანიას, საიახტო/სანაოსნო კომპანიას ან სათევზაო ბაზის ოპერატორს.
+* არ ფლობს და არ მართავს საჰაერო ხომალდებს, იახტებს, ნავებს, სათევზაო ბაზებს ან სპეციალიზებულ აღჭურვილობას.
+* არ გასცემს ლიცენზიებს ან ნებართვებს, არ ყიდის კომბინირებულ ტურისტულ პაკეტებს და არ აგროვებს გადახდებს მესამე მხარის სახელით.
+* კლიენტები ხელშეკრულებებსა და ანგარიშსწორებას ახორციელებენ უშუალოდ დამოუკიდებელ, შესაბამისად უფლებამოსილ მიმწოდებლებთან.
 
 ---
 
-## Key Sections & Features in `index.html`
+## ძირითადი სექციები (`index.html`)
 
-- **SEO & Metadata:** Updated `<title>`, meta description, and Open Graph tags (`og:title`, `og:description`, `og:type`, `og:url`).
-- **Bilingual Support (`KA` / `EN`):** Preserves Georgian (`ka`) and English (`en`) UI switching without altering layout or typography.
-- **Georgia Section (`#tours`):** Retains Chargali & Vazha-Pshavela, Kazbegi, Supra & Culture, and neutral third-party informational references for horseback riding and river rafting.
-- **International Destinations (`#outbound`):** Covers Kenya, Uganda, Tanzania, Egypt, Dubai / UAE, and Jordan as regional information and independent partner networks.
-- **Private Aviation Advisory (`#charter`):** Informational subsections for Charter Information, Flight Enquiry Assistance, Route Research, and Ground Mobility Information.
-- **Advisory Consultation Request (`#booking`):** Replaces booking/charter-manifest fields with:
-  - Full Name
-  - Email / WhatsApp
-  - Area of Interest
-  - Country or Region
-  - Your Enquiry
-- **Integrations:** Preserves honeypot spam protection, Cloudflare Worker `contactEndpoint` routing (`ECOSYSTEM_INTEGRATION`), WhatsApp (`wa.me/995599426782`), and `mailto:` (`tworoots.travel.georgia@gmail.com`).
-- **Regional Partner Reference:** Preserves **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`) as *Independent Regional Partner — East Africa*.
-
----
-
-## Recent Updates
-
-- Updated the header partner badge text from **„პარტნიორი ნატახტარი“** to **„პარტნიორი Two Roots“** (English: `PARTNER` / `TWO ROOTS`).
-- Refined the **Direct Settlement** wording in both Georgian and English to clearly state that third-party service fees are paid directly to providers and not collected by Two Roots.
-- Updated the **Dubai / UAE** card image to `Screenshot_20270101_170217_Gallery.jpg` and the **Middle East** pillar image to `Screenshot_20270101_170157_Gallery.jpg`[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
-- Removed the outbound feature banner (`file_00000000f1a08211803ee8b1c248bcfe.png`) below the *International Destinations* section heading.
-- Removed all references to `file_00000000e4b482119c3bd53e837c4a6c.png` (and updated the Jordan image fallback to `Screenshot_20261209_000150_ChatGPT.jpg`).
+1. **Header & Navigation** — ლოგო, სექციების ნავიგაცია, მობილური მენიუ, პარტნიორის ბმული და ენების გადამრთველი (`KA`, `EN`, `RU`, `AR` + `RTL` არაბულისთვის).
+2. **Hero & 7 Service Pillars** — ძირითადი პოზიციონირება და 7 საკონსულტაციო მიმართულება (`01`–`06` არსებული სერვისები და `07 · EXCLUSIVE EXPERIENCES & SPECIAL ACCESS`).
+3. **About & Independent Framework (`#about`)** — დამოუკიდებელი ადგილობრივი ინფორმაციის, ტრანსპორტისა და პარტნიორების ჩარჩო.
+4. **Georgia (`#tours`)** — რეგიონული ბარათები (ჩარგალი, ყაზბეგი, სუფრა) და მესამე პირის აქტივობების საინფორმაციო ბლოკი.
+5. **International Destinations (`#outbound`)** — აღმოსავლეთ აფრიკისა და ახლო აღმოსავლეთის მიმოხილვა და ქვეყნების ბარათები (`#destGrid` / ქვეყნების სწრაფი არჩევა).
+6. **Private Aviation Advisory (`#charter`)** — კერძო ავიაციის საკონსულტაციო ჩარჩო და პირდაპირი კავშირი.
+7. **Exclusive Experiences & Special Access (`#exclusive-experiences`)** — განთავსებულია Private Aviation Advisory-ის შემდეგ და How We Work-ის წინ:
+   * `01` — ვერტმფრენით ფრენები
+   * `02` — კერძო იახტები და საზღვაო გამოცდილებები (ინდოეთის ოკეანე, ხმელთაშუა ზღვა და სხვა აკვატორიები)
+   * `03` — ექსკლუზიური ბუნებრივი და სათავგადასავლო გამოცდილებები (საქართველო, კენია, უგანდა, ტანზანია და სხვა)
+   * `04` — სპორტული თევზაობა და ექსკლუზიური სათევზაო ექსპედიციები (ინდოეთის ოკეანის აფრიკის სანაპირო და ვიქტორიას ტბა)
+   * 4-ენოვანი სამართლებრივი და საოპერაციო განმარტება (ლიცენზირება, სეზონები, დაცული ტერიტორიები, Catch & Release და კონსერვაციული მოთხოვნები)
+8. **How We Work** — ბიზნესმოდელის, პირდაპირი ანგარიშსწორებისა და მომსახურების ფარგლების განმარტება.
+9. **Regional Research & Editorial Selection (`#news`)** — აღმოსავლეთ აფრიკის რეგიონული მიმოხილვა და ბმული `great-experience-east-africa.html`-ზე.
+10. **Advisory Consultation Request (`#booking`)** — საკონსულტაციო ფორმა (სპეციალიზებული კატეგორიების ჩათვლით), Cloudflare Worker, WhatsApp და Email გაგზავნის სკრიპტები.
+11. **Contact & Ecosystem (`#contact`, `.ecosystem`)** — პირდაპირი კონტაქტები, ვიდეო და ეკოსისტემის ბმულები (**Great Times Tours & Travel**-ის ჩათვლით).
 
 ---
 
-## Deployment & Configuration
+## ფაილური სტრუქტურა (მოსალოდნელი რეპოზიტორიუმში)
 
-1. Replace the existing `index.html` in the repository root (`chargalilegacy/Two-Roots-Travel-Georgia`).
-2. Upload the referenced media assets (including `Screenshot_20270101_170217_Gallery.jpg` and `Screenshot_20270101_170157_Gallery.jpg`) to the repository root[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
-3. *(Optional)* Set `ECOSYSTEM_INTEGRATION.contactEndpoint` inside the `<script>` block to enable direct Cloudflare Worker JSON submissions.
-4. Verify `great-experience-east-africa.html` and all active media assets remain present in the repository root.
+```text
+├── index.html
+├── great-experience-east-africa.html
+├── Greattimes-Travel_20261222_3.mp4
+├── Screenshot_*.jpg
+└── file_*.png
