@@ -12,7 +12,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -41,20 +41,6 @@
 [lang="ka"] {
   --font-display: 'Noto Sans Georgian', 'Cormorant Garamond', sans-serif;
   --font-sans: 'Noto Sans Georgian', 'Plus Jakarta Sans', sans-serif;
-}
-
-[dir="rtl"] body {
-  font-family: 'Noto Naskh Arabic', var(--font-sans);
-  line-height: 1.82;
-}
-
-[dir="rtl"] h1,
-[dir="rtl"] h2,
-[dir="rtl"] h3,
-[dir="rtl"] h4,
-[dir="rtl"] .brand {
-  font-family: 'Noto Naskh Arabic', var(--font-display);
-  letter-spacing: 0;
 }
 
 * {
@@ -167,7 +153,7 @@ header.scrolled {
 
 nav {
   display: flex;
-  gap: 13px;
+  gap: 14px;
   align-items: center;
 }
 
@@ -182,8 +168,7 @@ nav a {
   white-space: nowrap;
 }
 
-[lang="ka"] nav a,
-[dir="rtl"] nav a {
+[lang="ka"] nav a {
   text-transform: none;
   letter-spacing: 0;
   font-size: 12.5px;
@@ -216,7 +201,7 @@ nav a:hover {
   color: rgba(255, 255, 255, 0.8);
   font-size: 11px;
   font-weight: 700;
-  padding: 5px 8px;
+  padding: 5px 9px;
   border-radius: 50px;
   cursor: pointer;
   font-family: inherit;
@@ -299,8 +284,7 @@ nav a:hover {
   background: rgba(10, 31, 29, 0.55);
 }
 
-[lang="ka"] .eyebrow,
-[dir="rtl"] .eyebrow {
+[lang="ka"] .eyebrow {
   text-transform: none;
   letter-spacing: 0.4px;
   font-size: 13px;
@@ -322,8 +306,7 @@ nav a:hover {
   margin-top: 10px;
 }
 
-[lang="ka"] .hero h1 span,
-[dir="rtl"] .hero h1 span {
+[lang="ka"] .hero h1 span {
   font-style: normal;
 }
 
@@ -352,8 +335,7 @@ nav a:hover {
   margin-bottom: 12px;
 }
 
-[lang="ka"] .hero-lead,
-[dir="rtl"] .hero-lead {
+[lang="ka"] .hero-lead {
   font-style: normal;
 }
 
@@ -410,8 +392,7 @@ nav a:hover {
   text-transform: uppercase;
 }
 
-[lang="ka"] .pillar-pill small,
-[dir="rtl"] .pillar-pill small {
+[lang="ka"] .pillar-pill small {
   text-transform: none;
   letter-spacing: 0;
 }
@@ -457,11 +438,7 @@ nav a:hover {
 [lang="ka"] .button,
 [lang="ka"] .button-outline,
 [lang="ka"] .button-whatsapp,
-[lang="ka"] .button-email,
-[dir="rtl"] .button,
-[dir="rtl"] .button-outline,
-[dir="rtl"] .button-whatsapp,
-[dir="rtl"] .button-email {
+[lang="ka"] .button-email {
   text-transform: none;
   letter-spacing: 0;
   font-size: 14px;
@@ -509,8 +486,7 @@ section {
   margin-bottom: 10px;
 }
 
-[lang="ka"] .section-heading small,
-[dir="rtl"] .section-heading small {
+[lang="ka"] .section-heading small {
   text-transform: none;
   letter-spacing: 0.4px;
   font-size: 12.5px;
@@ -676,8 +652,7 @@ section {
   font-family: inherit;
 }
 
-[lang="ka"] .tour-link,
-[dir="rtl"] .tour-link {
+[lang="ka"] .tour-link {
   text-transform: none;
   letter-spacing: 0;
   font-size: 13.5px;
@@ -711,8 +686,7 @@ section {
   font-weight: 600;
 }
 
-[lang="ka"] .signature-divider span,
-[dir="rtl"] .signature-divider span {
+[lang="ka"] .signature-divider span {
   font-style: normal;
 }
 
@@ -798,8 +772,7 @@ section {
   margin-bottom: 8px;
 }
 
-[lang="ka"] .outbound-pillar-badge,
-[dir="rtl"] .outbound-pillar-badge {
+[lang="ka"] .outbound-pillar-badge {
   text-transform: none;
   letter-spacing: 0;
   font-size: 12px;
@@ -881,8 +854,7 @@ section {
   z-index: 2;
 }
 
-[lang="ka"] .region-tag,
-[dir="rtl"] .region-tag {
+[lang="ka"] .region-tag {
   letter-spacing: 0;
   font-size: 11.5px;
 }
@@ -926,8 +898,7 @@ section {
   margin-bottom: 10px;
 }
 
-[lang="ka"] .brand-statement,
-[dir="rtl"] .brand-statement {
+[lang="ka"] .brand-statement {
   font-style: normal;
 }
 
@@ -958,8 +929,7 @@ section {
   font-style: italic;
 }
 
-[lang="ka"] .charter-section .section-heading p,
-[dir="rtl"] .charter-section .section-heading p {
+[lang="ka"] .charter-section .section-heading p {
   font-style: normal;
 }
 
@@ -1113,8 +1083,7 @@ section {
   color: var(--gold-400);
 }
 
-[lang="ka"] .charter-taglines p,
-[dir="rtl"] .charter-taglines p {
+[lang="ka"] .charter-taglines p {
   font-style: normal;
 }
 
@@ -1152,8 +1121,7 @@ section {
   margin-bottom: 10px;
 }
 
-[lang="ka"] .exclusive-head small,
-[dir="rtl"] .exclusive-head small {
+[lang="ka"] .exclusive-head small {
   text-transform: none;
   letter-spacing: 0.4px;
   font-size: 12.5px;
@@ -1487,8 +1455,7 @@ section {
   margin-bottom: 6px;
 }
 
-[lang="ka"] .editorial-kicker,
-[dir="rtl"] .editorial-kicker {
+[lang="ka"] .editorial-kicker {
   text-transform: none;
   letter-spacing: 0;
   font-size: 12px;
@@ -1714,8 +1681,7 @@ textarea {
   margin-bottom: 4px;
 }
 
-[lang="ka"] .contact-pill span,
-[dir="rtl"] .contact-pill span {
+[lang="ka"] .contact-pill span {
   text-transform: none;
   letter-spacing: 0;
   font-size: 12.5px;
@@ -1809,8 +1775,7 @@ textarea {
   flex-shrink: 0;
 }
 
-[lang="ka"] .ecosystem-links a,
-[dir="rtl"] .ecosystem-links a {
+[lang="ka"] .ecosystem-links a {
   letter-spacing: 0;
   font-size: 13.5px;
 }
@@ -1855,7 +1820,7 @@ footer strong {
 
 @media (max-width: 1200px) {
   nav {
-    gap: 8px;
+    gap: 9px;
   }
   nav a {
     font-size: 10.5px;
@@ -1962,7 +1927,6 @@ footer strong {
       <button type="button" class="lang-btn active" data-lang="ka">KA</button>
       <button type="button" class="lang-btn" data-lang="en">EN</button>
       <button type="button" class="lang-btn" data-lang="ru">RU</button>
-      <button type="button" class="lang-btn" data-lang="ar">AR</button>
     </div>
 
     <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" class="partner">
@@ -2762,15 +2726,6 @@ footer strong {
         readFull: "Читать полностью",
         readDrawer: "Открыть обзор",
         bookLabel: "Запросить исследование"
-      },
-      ar: {
-        kicker: "نشرة إقليمية · شرق أفريقيا",
-        title: "نظرة إقليمية على شرق أفريقيا",
-        subtitle: "كينيا • أوغندا • تنزانيا • زنجبار",
-        excerpt: "نظرة تعريفية من السافانا المفتوحة والمحميات المرتفعة إلى ساحل المحيط الهندي مع الإشارة إلى الشريك الإقليمي المستقل Great Times Tours & Travel.",
-        readFull: "قراءة النظرة الكاملة",
-        readDrawer: "فتح الصفحة",
-        bookLabel: "طلب بحث الوجهة"
       }
     }
   ];
@@ -2889,7 +2844,7 @@ footer strong {
       const researchLink = document.createElement("a");
       researchLink.href = "#booking";
       researchLink.className = "tour-link";
-      researchLink.textContent = currentLang === "ar" ? `← ${loc.bookLabel}` : `${loc.bookLabel} →`;
+      researchLink.textContent = `${loc.bookLabel} →`;
       researchLink.addEventListener("click", () => applyPresetToBooking(feature.preset, feature.country));
 
       actions.appendChild(fullLink);
@@ -3281,128 +3236,6 @@ footer strong {
       fb_worker_ok: "Спасибо! Запрос на консультацию отправлен.",
       fb_worker_err: "Ошибка отправки. Попробуйте WhatsApp или email.",
       fb_wa: "Открывается WhatsApp...", fb_em: "Открывается почтовый клиент... (tworoots.travel.georgia@gmail.com)"
-    },
-    ar: {
-      brand_eco: "الاستشارات والتنسيق الدولي",
-      partner_small: "شريك", partner_strong: "Two Roots",
-      nav_home: "الرئيسية", nav_tours: "جورجيا", nav_outbound: "دولي",
-      nav_ea: "شرق أفريقيا", nav_charter: "استشارات الطيران", nav_exp: "تجارب حصرية", nav_news: "رؤى", nav_about: "عن المنصة", nav_contact: "اتصل بنا",
-      hero_eyebrow: "جورجيا · شرق أفريقيا · الشرق الأوسط",
-      hero_h1_main: "Travel, Business & Destination Advisory",
-      hero_h1_sub: "استشارات وتنسيق مستقل عبر جورجيا وشرق أفريقيا والشرق الأوسط.",
-      hero_lead: "Connecting Places, People & Opportunities",
-      hero_desc: "تقدم Two Roots أبحاثاً مستقلة واستشارات وتنسيقاً مهنياً للأفراد والمسافرين بغرض الأعمال والمؤسسات.",
-      hero_desc_sec: "نربط العملاء بمزودي الخدمات المستقلين مع الحفاظ على فصل واضح بين خدماتنا الاستشارية وخدمات الأطراف الثالثة.",
-      p1_small: "01 · DESTINATION ADVISORY", p1_title: "استشارات الوجهات", p1_desc: "معلومات الوجهات والأبحاث الإقليمية واستشارات التخطيط",
-      p2_small: "02 · BUSINESS TRAVEL ADVISORY", p2_title: "استشارات سفر الأعمال", p2_desc: "استشارات الزيارات التجارية والتحليل الإقليمي والتنسيق",
-      p3_small: "03 · CORPORATE & MICE ADVISORY", p3_title: "الاستشارات المؤسسية وMICE", p3_desc: "أبحاث وتنسيق أولي للاجتماعات والفعاليات المؤسسية",
-      p4_small: "04 · INTERNATIONAL PARTNER NETWORK", p4_title: "شبكة الشركاء الدوليين", p4_desc: "معلومات عن المزودين والشركاء المحليين المستقلين",
-      p5_small: "05 · PRIVATE AVIATION ADVISORY", p5_title: "استشارات الطيران الخاص", p5_desc: "معلومات ومساعدة في الاستفسارات والتنسيق مع المشغلين المستقلين",
-      p6_small: "06 · CULTURE & HERITAGE INSIGHTS", p6_title: "الثقافة والتراث", p6_desc: "سياق ثقافي وتاريخي ووجهات أدبية",
-      p7_small: "07 · EXCLUSIVE EXPERIENCES & SPECIAL ACCESS", p7_title: "تجارب حصرية وإمكانية الوصول الخاص", p7_desc: "رحلات المروحية واليخوت الخاصة والبعثات الطبيعية والصيد الرياضي — بحث فردي وتنسيق أولي مع مشغلين مستقلين معتمدين.",
-      cta_book: "طلب استشارة", cta_contact: "اتصل بنا",
-      intro_quote: "«تعمل Two Roots كمنصة استشارية وتنسيقية مستقلة تربط العملاء بمزودي الخدمات المستقلين في جورجيا وشرق أفريقيا والشرق الأوسط.»",
-      lt1_t: "معلومات محلية مستقلة", lt1_d: "أبحاث السياق التاريخي والثقافي ومراجع المتخصصين.",
-      lt2_t: "مزودو النقل المستقلون", lt2_d: "معلومات عن مشغلي النقل المستقلين للمسارات الجبلية والطرق.",
-      lt3_t: "روابط الأعمال الدولية", lt3_d: "معلومات عن الشركاء الإقليميين والتعارف الأولي.",
-      lt4_t: "تنسيق مهني", lt4_d: "إطار استشاري يتوافق مع اهتماماتك البحثية والتجارية.",
-      tours_small: "جورجيا", tours_h2: "معلومات الوجهات: جورجيا", tours_p: "رؤى ثقافية ووجهات تاريخية وأدبية وأبحاث سفر مستقلة.",
-      t1_pill: "تشارغالي · بشافي", t1_h3: "تشارغالي وفاجا بشافيلا", t1_p: "معلومات عن موطن فاجا بشافيلا والتراث الأدبي وطبيعة بشافي.",
-      t2_pill: "المرتفعات", t2_h3: "كازبيغي والمناطق الجبلية", t2_p: "نظرة عامة على المرتفعات الشمالية والجغرافيا والتخطيط المستقل.",
-      t3_pill: "الضيافة والثقافة", t3_h3: "الضيافة التقليدية والثقافة", t3_p: "سياق ثقافي حول تقاليد الضيافة الجورجية والمطبخ المحلي.",
-      req_route: "← استكشاف الرؤى الثقافية", req_dest_research: "← طلب بحث الوجهة", discover_insights: "← استكشاف الرؤى الثقافية", req_consult_link: "← طلب استشارة",
-      inquire_btn: "← طلب معلومات", plan_trip: "← طلب بحث الوجهة",
-      sig_div: "معلومات عن مزودي الأنشطة المستقلين",
-      s1_h3: "ركوب الخيل (خدمة طرف ثالث)", s1_p: "معلومات عن مزودي الفروسية المستقلين في المناطق الجبلية.",
-      s1_l1: "يُدار بواسطة أطراف ثالثة مستقلة", s1_l2: "نظرة تعريفية على المسارات الإقليمية",
-      s2_h3: "التجديف والوديان (خدمة طرف ثالث)", s2_p: "معلومات عن مزودي الأنشطة النهرية المستقلين.",
-      s2_l1: "لا توفر Two Roots معدات أو مدربين", s2_l2: "يتم التعاقد مباشرة مع المزود",
-      s3_h3: "أبحاث إقليمية واستشارات تخطيط", s3_p: "أبحاث ثقافية وطبيعية وإقليمية.",
-      s3_l1: "مراجع المزودين المستقلين", s3_l2: "تواصل استشاري مباشر",
-      out_small: "الوجهات الدولية", out_h2: "شرق أفريقيا والشرق الأوسط", out_p: "معلومات إقليمية وشبكة شركاء مستقلين.",
-      op1_badge: "شرق أفريقيا", op1_h3: "شرق أفريقيا", op1_p: "أبحاث الوجهات والحياة البرية ومعلومات الشركاء المحليين.",
-      op2_badge: "الشرق الأوسط", op2_h3: "الشرق الأوسط", op2_p: "أبحاث إقليمية وسفر الأعمال وروابط الشركاء.",
-      op3_badge: "التنسيق", op3_h3: "شبكة الشركاء المستقلين", op3_p: "تبادل المعلومات والتنسيق الأولي مع المشغلين المستقلين.",
-      dest_h3: "الوجهات الإقليمية", dest_p: "اختر دولة للانتقال إلى نموذج الاستشارة.",
-      reg_ea: "شرق أفريقيا", reg_na: "شمال أفريقيا", reg_me: "الشرق الأوسط",
-      d_ken: "كينيا", d_ken_p: "أبحاث الوجهة وشبكة الشركاء المستقلين.",
-      d_uga: "أوغندا", d_uga_p: "معلومات عن المناظر الطبيعية والبحيرات والشركاء.",
-      d_tan: "تنزانيا", d_tan_p: "أبحاث السافانا والحياة البرية والساحل.",
-      d_egy: "مصر", d_egy_p: "سياق تاريخي ومعلومات إقليمية.",
-      d_dub: "دبي / الإمارات", d_dub_p: "سفر الأعمال والسياق الإقليمي والشركاء.",
-      d_jor: "الأردن", d_jor_p: "سياق ثقافي ومواقع تاريخية.",
-      out_statement: "خبرة محلية وروابط دولية.", out_close_p: "شاركنا المنطقة التي تهمك للبحث والتنسيق.", req_custom: "طلب استشارة",
-      ch_small: "PRIVATE AVIATION ADVISORY", ch_h2: "استشارات الطيران الخاص", ch_p: "استشارات وتنسيق أولي لطلبات الطيران الخاص.",
-      ch_intro: "استشارات وتنسيق أولي لطلبات الطيران الخاص. لا تشغل Two Roots طائرات ولا تبيع رحلات عارضة.",
-      cs1_h3: "معلومات الرحلات العارضة", cs1_p: "معلومات عامة عن مشغلي الطيران المستقلين.",
-      cs2_h3: "التنقل البري", cs2_p: "معلومات عن خدمات النقل البرية المستقلة.",
-      cs3_h3: "بحث المسارات", cs3_p: "تحليل أولي لمتطلبات المسارات.",
-      chw_h3: "المساعدة في الاستفسار", chw_p: "تقتصر الاستشارة على جمع المعلومات والربط بالمشغلين المستقلين.",
-      chw_l1: "معلومات الرحلات العارضة", chw_l2: "المساعدة في استفسارات الطيران", chw_l3: "بحث المسارات",
-      chd_h3: "تواصل مباشر", chd_p: "لاستفسارات الطيران الخاص تواصل معنا:",
-      lbl_wa_short: "واتساب / هاتف", lbl_em_short: "البريد الإلكتروني",
-      ch_cta: "طلب استشارة طيران", ch_tag: "Connecting Places, People & Opportunities",
-      exp_small: "INTERNATIONAL ADVISORY & COORDINATION",
-      exp_h2: "تجارب حصرية وإمكانية الوصول الخاص",
-      exp_p: "تعمل Two Roots كمنصة استشارية وتنسيقية دولية للتجارب المدروسة فردياً، ولا تعمل كمنظم رحلات مباشر ولا تمتلك أو تشغل طائرات أو يخوتاً أو قوارب أو مرافق صيد.",
-      exp1_h3: "تجارب الطيران بالمروحية",
-      exp1_p: "رحلات مروحية خاصة وتجارب جوية بانورامية وبحث المسارات والتنسيق الأولي مع مشغلي طيران مستقلين مرخصين.",
-      exp1_l1: "بحث المسارات الجوية والإحاطات البانورامية",
-      exp1_l2: "تنسيق أولي مع مشغلين مرخصين مستقلين",
-      exp2_h3: "اليخوت الخاصة والتجارب البحرية",
-      exp2_p: "تجارب اليخوت الخاصة والمسارات البحرية الحصرية والرحلات الساحلية والتنسيق مع مشغلين بحريين مستقلين معتمدين.",
-      exp2_l1: "المحيط الهندي: ساحل كينيا وساحل تنزانيا وزنجبار",
-      exp2_l2: "وجهات البحر المتوسط ومناطق بحرية مناسبة أخرى",
-      exp3_h3: "الطبيعة والمغامرات الحصرية",
-      exp3_p: "بعثات طبيعية مدروسة فردياً وتجارب خارجية حصرية ومسارات جبلية وبرية والوصول إلى متخصصين محليين مستقلين.",
-      exp3_l1: "جورجيا وكينيا وأوغندا وتنزانيا ووجهات مناسبة أخرى",
-      exp3_l2: "التواصل مع متخصصين ميدانيين وثقافيين مستقلين",
-      exp4_h3: "الصيد الرياضي ورحلات الصيد الحصرية",
-      exp4_p: "من السواحل الأفريقية للمحيط الهندي إلى بحيرة فيكتوريا — بحث مسارات الصيد الفردية والتنسيق مع مشغلين محليين مستقلين، بما في ذلك صيد أعماق البحار والرحلات الخاصة بالقوارب واليخوت وصيد المياه العذبة.",
-      f_io_h4: "أ. المحيط الهندي — الساحل الأفريقي",
-      f_io_p: "ساحل كينيا وساحل تنزانيا وزنجبار ووجهات مناسبة أخرى في المحيط الهندي.",
-      f_io_l1: "صيد أعماق البحار الرياضي",
-      f_io_l2: "رحلات خاصة بقوارب الصيد واليخوت",
-      f_io_l3: "متخصصون محليون مستقلون والصيد والإطلاق حيثما يُسمح قانوناً",
-      f_lv_h4: "ب. بحيرة فيكتوريا — شرق أفريقيا",
-      f_lv_p: "كينيا وأوغندا وتنزانيا.",
-      f_lv_l1: "صيد المياه العذبة وفرخ النيل حيثما يُسمح قانوناً",
-      f_lv_l2: "رحلات قوارب خاصة ومسارات مدروسة فردياً",
-      f_lv_l3: "مرشدون محليون والصيد والإطلاق حيثما يُسمح",
-      exp_cta: "طلب استشارة",
-      exp_disc_h3: "إخلاء مسؤولية قانوني وتشغيلي",
-      exp_disc_p1: "تقدم Two Roots أبحاثاً مستقلة وخدمات استشارية ودعماً للتنسيق الأولي. تُنفَّذ جميع الأنشطة المتخصصة مباشرة عبر مزودي خدمات مستقلين ومعتمدين وتخضع للتشريعات الوطنية والمحلية ومتطلبات الترخيص والتصاريح والتوافر ومعايير السلامة.",
-      exp_disc_p2: "لا تمتلك Two Roots أو تشغل طائرات أو يخوتاً أو قوارب أو مرافق صيد أو معدات متخصصة أخرى، ولا تصدر تصاريح أو تراخيص.",
-      exp_disc_p3: "يبرم العملاء اتفاقياتهم مباشرة مع مزودي الخدمات المستقلين ويدفعون لهم مباشرة، ولا تبيع Two Roots باقات سفر مجمعة ولا تحصل مدفوعات نيابة عن المشغلين المستقلين.",
-      exp_disc_p4: "يخضع توفر أي تجربة للتحقق القانوني والتشغيلي والسلامة المسبق. يجب أن تلتزم جميع أنشطة الصيد بالقوانين المحلية والتراخيص والمواسم والأنواع المسموحة وحدود الصيد والمناطق المحمية ومتطلبات الحفظ، ولا يُعد الصيد مسموحاً تلقائياً في كل وجهة.",
-      ab_small: "نموذج العمل والمعيار", ab_h2: "كيف نعمل", ab_p: "فصل واضح بين خدماتنا الاستشارية ومزودي الخدمات المستقلين.",
-      av1_h3: "استشارات مستقلة", av1_p: "تقدم Two Roots خدمات الاستشارة والتنسيق بموجب ترتيبات منفصلة.",
-      av2_h3: "مزودون مستقلون", av2_p: "يعمل المزودون المستقلون ويتعاقدون مباشرة مع العملاء.",
-      av3_h3: "تسوية مباشرة", av3_p: "تُدفع خدمات الطرف الثالث مباشرة للمزود ولا تحصل Two Roots مدفوعاتها.",
-      pm_title: "نموذج الدفع ونطاق الخدمات",
-      pm_text: "تقدم Two Roots خدماتها الاستشارية والتنسيقية المستقلة، ويدفع العملاء لمزودي الأطراف الثالثة مباشرة.",
-      ed_small: "مواد تحريرية", ed_h2: "Regional Research & Editorial Selection", ed_p: "مختارات تحريرية من مكتب Two Roots.",
-      bk_small: "ADVISORY CONSULTATION REQUEST", bk_h2: "طلب استشارة", bk_p: "أخبرنا باهتماماتك والاستشارة المطلوبة.",
-      f_name_lbl: "الاسم الكامل *", f_name_ph: "الاسم الكامل",
-      f_contact_lbl: "البريد الإلكتروني / واتساب *", f_contact_ph: "+995 ... أو name@example.com",
-      f_dir_lbl: "مجال الاهتمام *", opt_0: "اختر مجال الاهتمام",
-      opt_dest: "Destination Research", opt_biz: "Business Travel Advisory", opt_mice: "Corporate & MICE Advisory",
-      opt_ch: "Private Aviation Advisory", opt_heli: "تجارب الطيران بالمروحية", opt_yacht: "اليخوت الخاصة والتجارب البحرية",
-      opt_nature: "الطبيعة والمغامرات الحصرية", opt_fish: "الصيد الرياضي ورحلات الصيد",
-      opt_cult: "Cultural & Heritage Insights", opt_conn: "Regional Business Connections",
-      f_country_lbl: "الدولة أو المنطقة", f_country_ph: "مثال: جورجيا، كينيا، دبي / الإمارات...",
-      f_notes_lbl: "استفسارك *", f_notes_ph: "صف المعلومات أو البحث أو التنسيق المطلوب...",
-      form_disclaimer: "هذا النموذج مخصص للاستفسارات الاستشارية فقط ولا يقبل حجوزات أو مدفوعات باقات سياحية.",
-      send_worker: "طلب استشارة (Worker)", send_wa: "إرسال عبر واتساب", send_em: "إرسال بالبريد الإلكتروني",
-      ct_small: "تواصل مباشر", ct_h2: "تواصل معنا", ct_p: "تواصل مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
-      open_wa: "فتح واتساب", open_em: "إرسال بريد إلكتروني",
-      eco_p: "Connecting Places, People & Opportunities — جورجيا · شرق أفريقيا · الشرق الأوسط.",
-      eco_ea_partner: "Independent Regional Partner — East Africa: Great Times Tours & Travel →",
-      fb_req: "يرجى تعبئة الاسم الكامل ووسيلة التواصل ومجال الاهتمام والاستفسار (*).",
-      fb_no_worker: "تم التحقق من الاستفسار، لكن contactEndpoint غير محدد بعد. يمكنك الإرسال عبر واتساب أو البريد.",
-      fb_worker_ok: "شكراً لك. تم إرسال طلب الاستشارة.",
-      fb_worker_err: "حدث خطأ أثناء الإرسال. يرجى المحاولة عبر واتساب أو البريد.",
-      fb_wa: "جاري فتح واتساب...", fb_em: "جاري فتح البريد الإلكتروني... (tworoots.travel.georgia@gmail.com)"
     }
   };
 
@@ -3410,7 +3243,7 @@ footer strong {
     currentLang = UI_STRINGS[lang] ? lang : "ka";
     const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
     document.documentElement.lang = currentLang;
-    document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+    document.documentElement.dir = "ltr";
 
     document.querySelectorAll(".lang-btn").forEach(btn => {
       btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
